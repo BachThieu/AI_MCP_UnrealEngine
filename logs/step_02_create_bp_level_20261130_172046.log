@@ -1,0 +1,5 @@
+[17:20:46] [INFO] Bắt đầu step_02_create_bp_level (dry-run), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[17:20:46] [INFO] Template /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, biến 'Levels Name', persistent /Game/Maps/L_Main
+[17:20:46] [INFO] Đang mở /Game/Maps/L_Main
+[17:20:46] [ERROR] DỪNG: isinstance() arg 2 must be a type, a tuple of types, or a union
+[17:20:46] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_02_create_bp_level_20261130_172046.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_02_create_bp_level_20261130_172046.json

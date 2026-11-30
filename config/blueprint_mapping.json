@@ -1,5 +1,8 @@
 {
-  "bp_level_template": null,
+  "bp_level_template": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel",
+  "bp_level_property": "Levels Name",
+  "bp_level_label": "BP_NameLevel",
+  "main_game_mode": "/Game/MainContent/Blueprint/BP_Main_GameMode",
   "bp_actor_template": null,
   "actor_rules": []
 }

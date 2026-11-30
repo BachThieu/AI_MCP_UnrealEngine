@@ -1,0 +1,11 @@
+
+Input : file datasmith ( xuất từ file sketchup) + file csv data table.
+Bước 1: tạo level tương ứng với file datasmith ( ví dụ tạo level struc, cho file datasmith struc)
+Bước 2; tạo BP level name tương ứng các level
+Bước 3 import data table - sau đó chỉnh ngày bp master theo ngày bắt đầu và kết thúc của dự án ( xác định dựa theo data table)
+Bước 4: gắn BP Actor cho đối tượng
+Bước 5: trồng cây - tương ứng với các lớp cây ( existing - demo - propose) nếu cần thì chia tách thành các layer tương ứng.
+Bước 6: settting sequence - đặt camera
+ import sys; import runpy; sys.argv = ["C:/Users/idd.cvcc.4.21/Documents/Assets/CA2526_151026_14H/Unreal_AI_Automation/scripts/step_02_create_bp_level.py"];runpy.run_path(sys.argv[0], run_name="__main__") 
+  import sys; import runpy; sys.argv = ["C:/Users/idd.cvcc.4.21/Documents/Assets/CA2526_151026_14H/Unreal_AI_Automation/scripts/step_02_create_bp_level.py", "--apply"];
+  runpy.run_path(sys.argv[0], run_name="__main__")  

@@ -1,0 +1,15 @@
+{
+  "step": "step_02_create_bp_level",
+  "mode": "dry-run",
+  "started": "20261130_171845",
+  "in_unreal": true,
+  "status": "failed",
+  "settings": {
+    "template": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel",
+    "class_path": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel.BP_NameLevel_C",
+    "property": "Levels Name",
+    "label": "BP_NameLevel",
+    "main_path": "/Game/Maps/L_Main"
+  },
+  "error": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+}

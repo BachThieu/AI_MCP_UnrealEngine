@@ -1,0 +1,10 @@
+[17:35:23] [INFO] Bắt đầu step_02_create_bp_level (apply), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[17:35:23] [INFO] Template /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, biến 'Levels Name', persistent /Game/Maps/L_Main
+[17:35:23] [INFO] Đang mở /Game/Maps/L_Main
+[17:35:23] [INFO] Sublevel trong /Game/Maps/L_Main: MT_PM_V129_Ceanothus_x_delileanus_01_06, L_Light, LV_EXCA, MT_PM_V87_Plumeria_rubra_01_03
+[17:35:23] [INFO] Đã có BP_NameLevel (BP_NameLevel_C_1), Levels Name hiện tại: ['MT_PM_V129_Ceanothus_x_delileanus_01_06', 'L_Light', 'LV_EXCA', 'MT_PM_V87_Plumeria_rubra_01_03']
+[17:35:23] [INFO] Kế hoạch Levels Name = ['MT_PM_V129_Ceanothus_x_delileanus_01_06', 'L_Light', 'LV_EXCA', 'MT_PM_V87_Plumeria_rubra_01_03'] (thêm: không)
+[17:35:23] [INFO] Kế hoạch World Settings GameMode Override: None -> /Game/MainContent/Blueprint/BP_Main_GameMode
+[17:35:23] [INFO] Đã đặt GameMode Override = /Game/MainContent/Blueprint/BP_Main_GameMode
+[17:35:23] [INFO] Hoàn tất: BP_NameLevel.Levels Name = ['MT_PM_V129_Ceanothus_x_delileanus_01_06', 'L_Light', 'LV_EXCA', 'MT_PM_V87_Plumeria_rubra_01_03'], GameMode = /Game/MainContent/Blueprint/BP_Main_GameMode, đã lưu /Game/Maps/L_Main
+[17:35:23] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_02_create_bp_level_20261130_173523.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_02_create_bp_level_20261130_173523.json

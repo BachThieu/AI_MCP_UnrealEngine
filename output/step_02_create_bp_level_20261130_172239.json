@@ -1,0 +1,36 @@
+{
+  "step": "step_02_create_bp_level",
+  "mode": "dry-run",
+  "started": "20261130_172239",
+  "in_unreal": true,
+  "status": "dry-run-ok",
+  "settings": {
+    "template": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel",
+    "class_path": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel.BP_NameLevel_C",
+    "property": "Levels Name",
+    "label": "BP_NameLevel",
+    "main_path": "/Game/Maps/L_Main"
+  },
+  "plan": {
+    "sublevels": [
+      "MT_PM_V129_Ceanothus_x_delileanus_01_06",
+      "L_Light",
+      "LV_EXCA",
+      "MT_PM_V87_Plumeria_rubra_01_03"
+    ],
+    "existing": [],
+    "final": [
+      "MT_PM_V129_Ceanothus_x_delileanus_01_06",
+      "L_Light",
+      "LV_EXCA",
+      "MT_PM_V87_Plumeria_rubra_01_03"
+    ],
+    "added": [
+      "MT_PM_V129_Ceanothus_x_delileanus_01_06",
+      "L_Light",
+      "LV_EXCA",
+      "MT_PM_V87_Plumeria_rubra_01_03"
+    ],
+    "create_actor": true
+  }
+}

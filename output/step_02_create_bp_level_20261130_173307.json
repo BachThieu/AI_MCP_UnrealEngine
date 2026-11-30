@@ -1,0 +1,16 @@
+{
+  "step": "step_02_create_bp_level",
+  "mode": "dry-run",
+  "started": "20261130_173307",
+  "in_unreal": false,
+  "status": "config-ok",
+  "settings": {
+    "game_mode": "/Game/MainContent/Blueprint/BP_Main_GameMode",
+    "game_mode_class": "/Game/MainContent/Blueprint/BP_Main_GameMode.BP_Main_GameMode_C",
+    "template": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel",
+    "class_path": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel.BP_NameLevel_C",
+    "property": "Levels Name",
+    "label": "BP_NameLevel",
+    "main_path": "/Game/Maps/L_Main"
+  }
+}

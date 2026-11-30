@@ -1,0 +1,4 @@
+[16:57:33] [INFO] Bắt đầu step_02_create_bp_level (dry-run), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[16:57:33] [INFO] Template /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, biến 'Levels Name', persistent /Game/Maps/L_Main
+[16:57:33] [INFO] Config hợp lệ. Chạy trong Unreal Editor để kiểm tra level.
+[16:57:33] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_02_create_bp_level_20261130_165733.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_02_create_bp_level_20261130_165733.json
