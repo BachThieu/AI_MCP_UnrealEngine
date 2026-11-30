@@ -1,0 +1,10 @@
+[15:30:19] [INFO] Bắt đầu step_01_import_datasmith (dry-run), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[15:30:19] [WARN] CSV không phải UTF-8, đọc theo Windows-1252 (nên lưu CSV dạng 'CSV UTF-8')
+[15:30:19] [INFO] Kế hoạch:
+[15:30:19] [INFO]   /Game/Maps/L_Main  (persistent) [chưa kiểm tra (ngoài UE)]
+[15:30:19] [INFO]    ├─ /Game/Maps/L_Light  (ánh sáng) [chưa kiểm tra (ngoài UE)]
+[15:30:19] [INFO]    ├─ /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06  <- MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith [tên file] (chưa kiểm tra (ngoài UE))
+[15:30:19] [INFO]    ├─ /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03  <- MT_PM_V87_Plumeria_rubra_01_03.udatasmith [tên file] (chưa kiểm tra (ngoài UE))
+[15:30:19] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 row, 9 cột, cp1252) [thay toàn bộ row]
+[15:30:19] [INFO] Dry-run xong. Chạy lại với --apply trong Unreal Editor để thực thi.
+[15:30:19] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_01_import_datasmith_20261130_153019.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_01_import_datasmith_20261130_153019.json

@@ -1,0 +1,32 @@
+[
+  {
+    "step": 1,
+    "script": "step_01_import_datasmith.py",
+    "status": "needs_ue_test"
+  },
+  {
+    "step": 2,
+    "script": "step_02_create_bp_level.py",
+    "status": "not_implemented"
+  },
+  {
+    "step": 3,
+    "script": "step_03_setup_datatable.py",
+    "status": "not_implemented"
+  },
+  {
+    "step": 4,
+    "script": "step_04_assign_bp_actor.py",
+    "status": "not_implemented"
+  },
+  {
+    "step": 5,
+    "script": "step_05_setup_vegetation.py",
+    "status": "not_implemented"
+  },
+  {
+    "step": 6,
+    "script": "step_06_setup_sequence.py",
+    "status": "not_implemented"
+  }
+]

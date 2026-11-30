@@ -1,0 +1,9 @@
+[14:01:28] [INFO] Bắt đầu step_01_import_datasmith (apply), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[14:01:28] [INFO]   MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith -> /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06 [tên file] (sẽ tạo mới)
+[14:01:28] [INFO]   MT_PM_V87_Plumeria_rubra_01_03.udatasmith -> /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03 [tên file] (sẽ tạo mới)
+[14:01:28] [INFO] Đã tạo level /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06
+[14:01:47] [INFO] DONE MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith -> /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06: 1 meshes, 2 actors
+[14:01:47] [INFO] Đã tạo level /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03
+[14:01:50] [INFO] DONE MT_PM_V87_Plumeria_rubra_01_03.udatasmith -> /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03: 1 meshes, 2 actors
+[14:01:50] [INFO] Hoàn tất: 2 import, 0 bỏ qua
+[14:01:50] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_01_import_datasmith_20261130_140128.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_01_import_datasmith_20261130_140128.json

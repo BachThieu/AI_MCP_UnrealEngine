@@ -1,0 +1,31 @@
+{
+  "step": "step_01_import_datasmith",
+  "mode": "dry-run",
+  "started": "20261130_141654",
+  "in_unreal": false,
+  "status": "dry-run-ok",
+  "plan": {
+    "main_path": "/Game/Maps/L_Main",
+    "light_path": "/Game/Maps/L_Light",
+    "datasmith": [
+      {
+        "file": "MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith",
+        "path": "C:\\Users\\idd.cvcc.4.21\\Documents\\Assets\\CA2526_151026_14H\\Unreal_AI_Automation\\input\\datasmith\\MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "MT_PM_V129_Ceanothus_x_delileanus_01_06",
+        "level_path": "/Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06",
+        "import_folder": "/Game/Datasmith/MT_PM_V129_Ceanothus_x_delileanus_01_06",
+        "name_source": "tên file"
+      },
+      {
+        "file": "MT_PM_V87_Plumeria_rubra_01_03.udatasmith",
+        "path": "C:\\Users\\idd.cvcc.4.21\\Documents\\Assets\\CA2526_151026_14H\\Unreal_AI_Automation\\input\\datasmith\\MT_PM_V87_Plumeria_rubra_01_03.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "MT_PM_V87_Plumeria_rubra_01_03",
+        "level_path": "/Game/Maps/MT_PM_V87_Plumeria_rubra_01_03",
+        "import_folder": "/Game/Datasmith/MT_PM_V87_Plumeria_rubra_01_03",
+        "name_source": "tên file"
+      }
+    ]
+  }
+}

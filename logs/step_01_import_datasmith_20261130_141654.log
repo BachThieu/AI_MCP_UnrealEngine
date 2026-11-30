@@ -1,0 +1,8 @@
+[14:16:54] [INFO] Bắt đầu step_01_import_datasmith (dry-run), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[14:16:54] [INFO] Kế hoạch:
+[14:16:54] [INFO]   /Game/Maps/L_Main  (persistent) [chưa kiểm tra (ngoài UE)]
+[14:16:54] [INFO]    ├─ /Game/Maps/L_Light  (ánh sáng) [chưa kiểm tra (ngoài UE)]
+[14:16:54] [INFO]    ├─ /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06  <- MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith [tên file] (chưa kiểm tra (ngoài UE))
+[14:16:54] [INFO]    ├─ /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03  <- MT_PM_V87_Plumeria_rubra_01_03.udatasmith [tên file] (chưa kiểm tra (ngoài UE))
+[14:16:54] [INFO] Dry-run xong. Chạy lại với --apply trong Unreal Editor để thực thi.
+[14:16:54] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_01_import_datasmith_20261130_141654.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_01_import_datasmith_20261130_141654.json

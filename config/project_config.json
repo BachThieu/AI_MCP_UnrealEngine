@@ -1,0 +1,22 @@
+{
+  "project_name": null,
+  "datasmith_dir": "input/datasmith",
+  "csv_file": null,
+  "level_root": "/Game/Maps",
+  "datasmith_root": "/Game/Datasmith",
+  "main_level": "L_Main",
+  "light_level": "L_Light",
+  "level_mapping": {},
+  "datatable": {
+    "asset_path": "/Game/MainContent/DataTable/DT_Data",
+    "row_struct": "/Game/MainContent/DataTable/S_Date",
+    "start_column": null,
+    "end_column": null,
+    "date_format": null
+  },
+  "bp_master": {
+    "asset_or_actor": null,
+    "start_property": null,
+    "end_property": null
+  }
+}

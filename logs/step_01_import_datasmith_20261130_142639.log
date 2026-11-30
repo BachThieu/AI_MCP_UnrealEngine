@@ -1,0 +1,18 @@
+[14:26:39] [INFO] Bắt đầu step_01_import_datasmith (apply), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[14:26:39] [INFO] Kế hoạch:
+[14:26:39] [INFO]   /Game/Maps/L_Main  (persistent) [sẽ tạo mới]
+[14:26:39] [INFO]    ├─ /Game/Maps/L_Light  (ánh sáng) [sẽ tạo mới]
+[14:26:39] [INFO]    ├─ /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06  <- MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith [tên file] (sẽ tạo mới)
+[14:26:39] [INFO]    ├─ /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03  <- MT_PM_V87_Plumeria_rubra_01_03.udatasmith [tên file] (sẽ tạo mới)
+[14:26:40] [INFO] Đã tạo /Game/Maps/L_Light với 5 actor ánh sáng
+[14:26:40] [INFO] Đã tạo level rỗng /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06
+[14:26:46] [INFO] DONE MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith -> /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06: 1 meshes, 2 actors (asset: /Game/Datasmith/MT_PM_V129_Ceanothus_x_delileanus_01_06)
+[14:26:46] [INFO] Đã tạo level rỗng /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03
+[14:26:48] [INFO] DONE MT_PM_V87_Plumeria_rubra_01_03.udatasmith -> /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03: 1 meshes, 2 actors (asset: /Game/Datasmith/MT_PM_V87_Plumeria_rubra_01_03)
+[14:26:48] [INFO] Đã tạo level rỗng /Game/Maps/L_Main
+[14:26:48] [INFO]   + /Game/Maps/L_Light (Blueprint)
+[14:26:48] [INFO]   + /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06 (Blueprint)
+[14:26:48] [INFO]   + /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03 (Blueprint)
+[14:26:48] [INFO] Đã lưu /Game/Maps/L_Main: thêm 3 sublevel, chuyển 0 sang Blueprint, 0 cần đổi tay
+[14:26:48] [INFO] Hoàn tất: 2 import, 0 bỏ qua, 3 sublevel mới trong /Game/Maps/L_Main
+[14:26:48] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_01_import_datasmith_20261130_142639.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_01_import_datasmith_20261130_142639.json

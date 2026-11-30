@@ -1,0 +1,21 @@
+[15:36:04] [INFO] Bắt đầu step_01_import_datasmith (apply), root=C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation
+[15:36:04] [WARN] CSV không phải UTF-8, đọc theo Windows-1252 (nên lưu CSV dạng 'CSV UTF-8')
+[15:36:04] [INFO] Kế hoạch:
+[15:36:04] [INFO]   /Game/Maps/L_Main  (persistent) [sẽ tạo mới]
+[15:36:04] [INFO]    ├─ /Game/Maps/L_Light  (ánh sáng) [sẽ tạo mới]
+[15:36:04] [INFO]    ├─ /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06  <- MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith [tên file] (sẽ tạo mới)
+[15:36:04] [INFO]    ├─ /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03  <- MT_PM_V87_Plumeria_rubra_01_03.udatasmith [tên file] (sẽ tạo mới)
+[15:36:04] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 row, 9 cột, cp1252) [thay toàn bộ row]
+[15:36:04] [INFO] DONE CSV Test.csv -> /Game/MainContent/DataTable/DT_Data: 858 row
+[15:36:05] [INFO] Đã tạo /Game/Maps/L_Light với 5 actor ánh sáng
+[15:36:05] [INFO] Đã tạo level rỗng /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06
+[15:36:11] [INFO] DONE MT_PM_V129_Ceanothus_x_delileanus_01_06.udatasmith -> /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06: 1 meshes, 2 actors (asset: /Game/Datasmith/MT_PM_V129_Ceanothus_x_delileanus_01_06)
+[15:36:12] [INFO] Đã tạo level rỗng /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03
+[15:36:13] [INFO] DONE MT_PM_V87_Plumeria_rubra_01_03.udatasmith -> /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03: 1 meshes, 2 actors (asset: /Game/Datasmith/MT_PM_V87_Plumeria_rubra_01_03)
+[15:36:13] [INFO] Đã tạo level rỗng /Game/Maps/L_Main
+[15:36:13] [INFO]   + /Game/Maps/L_Light (Blueprint)
+[15:36:14] [INFO]   + /Game/Maps/MT_PM_V129_Ceanothus_x_delileanus_01_06 (Blueprint)
+[15:36:14] [INFO]   + /Game/Maps/MT_PM_V87_Plumeria_rubra_01_03 (Blueprint)
+[15:36:14] [INFO] Đã lưu /Game/Maps/L_Main: thêm 3 sublevel, chuyển 0 sang Blueprint, 0 cần đổi tay
+[15:36:14] [INFO] Hoàn tất: 2 import, 0 bỏ qua, 3 sublevel mới trong /Game/Maps/L_Main
+[15:36:14] [INFO] Log: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\logs\step_01_import_datasmith_20261130_153604.log | Kết quả: C:\Users\idd.cvcc.4.21\Documents\Assets\CA2526_151026_14H\Unreal_AI_Automation\output\step_01_import_datasmith_20261130_153604.json
