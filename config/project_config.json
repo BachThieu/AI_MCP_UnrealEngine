@@ -10,13 +10,15 @@
   "datatable": {
     "asset_path": "/Game/MainContent/DataTable/DT_Data",
     "row_struct": "/Game/MainContent/DataTable/S_Date",
-    "start_column": null,
-    "end_column": null,
-    "date_format": null
+    "start_column": "startDay",
+    "end_column": "finishDay",
+    "date_format": "D/M/YYYY"
   },
   "bp_master": {
-    "asset_or_actor": null,
-    "start_property": null,
-    "end_property": null
+    "asset_or_actor": "/Game/MainContent/Blueprint/BP_MainCharacter",
+    "start_property": "StartDay",
+    "end_property": "EndDay",
+    "property_type": "DateTime",
+    "buffer_days": 10
   }
 }

@@ -1,1 +1,1 @@
-Kiểm tra file đầu vào, mapping, ngày hợp lệ, level/Blueprint/Data Table, actor, vegetation và sequence sau khi thực thi. Chưa có script validation tự động.
+After execution, check the input files, mappings, valid dates, levels/Blueprints/Data Table, actors, vegetation and sequence. There is no automatic validation script yet.

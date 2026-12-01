@@ -1,1 +1,1 @@
-Chưa cấu hình MCP. Chọn cầu nối Unreal tương thích với phiên bản UE và chỉ expose các công cụ đã kiểm thử.
+MCP is not configured yet. Choose an Unreal bridge compatible with your UE version and only expose tools that have been tested.

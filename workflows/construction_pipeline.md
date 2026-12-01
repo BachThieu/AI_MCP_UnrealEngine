@@ -1,49 +1,61 @@
 # Construction pipeline
 
-## Bước 01: import_datasmith
-Tạo level theo từng file Datasmith và import vào level tương ứng.
-Chỉ thực thi khi script đã được kiểm thử và cấu hình đầy đủ. Ghi kết quả vào logs/.
+## Step 01: import_datasmith
+Create one level per Datasmith file and import it into the matching level.
+Only run when the script has been tested and the config is complete. Write results to logs/.
 
-## Bước 02: create_bp_level
-Đặt BP_NameLevel vào level main và khai báo danh sách sublevel để game load.
+## Step 02: create_bp_level
+Place BP_NameLevel in the main level and declare the list of sublevels for the game to load.
 Script: scripts/step_02_create_bp_level.py. Config: config/blueprint_mapping.json (bp_level_*).
 
-Quy tắc (đã xác nhận với người dùng 2026-11-30):
-- Template: /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, biến `Levels Name` (mảng Name).
-- Chỉ đặt ĐÚNG 1 BP_NameLevel, và chỉ trong persistent level của level main (/Game/Maps/L_Main).
-  Sublevel KHÔNG được có BP_NameLevel.
-- `Levels Name` = tên ngắn (không có đường dẫn) của TẤT CẢ sublevel trong level main, kể cả level
-  ánh sáng (L_Light) và sublevel thêm tay (ví dụ LV_EXCA).
-- Lý do: BP_MainCharacter khi BeginPlay lấy BP_NameLevel đầu tiên và Load Stream Level từng tên
-  trong `Levels Name`; sublevel nào thiếu trong danh sách sẽ không bao giờ được load.
-- Đã có BP_NameLevel -> giữ thứ tự, chỉ thêm sublevel còn thiếu; tên lạ thì dừng và hỏi.
-- World Settings của level main: GameMode Override = /Game/MainContent/Blueprint/BP_Main_GameMode
-  (config: blueprint_mapping.main_game_mode). Đang None -> gán; đang là GameMode khác -> dừng và hỏi.
+Rules (confirmed with the user 2026-11-30):
+- Template: /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, variable `Levels Name` (Name array).
+- Place EXACTLY 1 BP_NameLevel, and only in the persistent level of the main level (/Game/Maps/L_Main).
+  Sublevels must NOT contain a BP_NameLevel.
+- `Levels Name` = short names (no path) of ALL sublevels in the main level, including the lighting
+  level (L_Light) and hand-added sublevels (e.g. LV_EXCA).
+- Reason: on BeginPlay, BP_MainCharacter takes the first BP_NameLevel and calls Load Stream Level for each
+  name in `Levels Name`; any sublevel missing from the list will never be loaded.
+- If a BP_NameLevel already exists -> keep its order and only add missing sublevels; if there are unknown names, stop and ask.
+- Main level World Settings: GameMode Override = /Game/MainContent/Blueprint/BP_Main_GameMode
+  (config: blueprint_mapping.main_game_mode). If None -> assign it; if it is a different GameMode -> stop and ask.
 
-Chạy trong Unreal Output Log: py "<root>/scripts/step_02_create_bp_level.py" (dry-run), thêm --apply để thực thi.
-Lưu ý khi làm qua MCP: set_properties không đổi được cả kích thước và phần tử mảng cùng lúc
--> gán mảng 1 phần tử trước, rồi gán mảng đầy đủ.
+Run in the Unreal Output Log: py "<root>/scripts/step_02_create_bp_level.py" (dry-run); add --apply to execute.
+Note when working via MCP: set_properties cannot change both the array size and its elements at once
+-> set a 1-element array first, then set the full array.
 
-## Bước 03: setup_datatable
-Import CSV vào Data Table đúng Row Struct; lấy ngày bắt đầu nhỏ nhất và ngày kết thúc lớn nhất hợp lệ, cập nhật BP Master.
-Chỉ thực thi khi script đã được kiểm thử và cấu hình đầy đủ. Ghi kết quả vào logs/.
+## Step 03: setup_datatable
+Import the CSV into the Data Table with the correct Row Struct; take the earliest valid start date and the latest valid finish date, and update the BP Master.
+Only run when the script has been tested and the config is complete. Write results to logs/.
 
-## Bước 04: assign_bp_actor
-Gắn BP Actor theo quy tắc mapping đã xác nhận.
-Chỉ thực thi khi script đã được kiểm thử và cấu hình đầy đủ. Ghi kết quả vào logs/.
+Date rules (confirmed with the user 2026-12-01, details: memory/step3-startday-endday.md):
+- Data Table: /Game/MainContent/DataTable/DT_Data; columns `startDay`, `finishDay`, strings in D/M/YYYY format.
+- Take the EARLIEST startDay and the LATEST finishDay across all rows.
+- BP Master = /Game/MainContent/Blueprint/BP_MainCharacter (Default Pawn of BP_Main_GameMode),
+  DateTime variables `StartDay` and `EndDay`.
+- StartDay = earliest startDay − 10 days; EndDay = latest finishDay + 10 days.
+  DateTime values are written as `YYYY.MM.DD-00.00.00`.
+- Report the values found and the values to be set to the user BEFORE changing anything; then compile, read back to verify, and save.
+- Only change these 2 variables; do not touch the Data Table / GameMode / other variables.
+Note when working via MCP: datetime.strptime does not work in the ProgrammaticToolset sandbox -> parse dates with a regex.
 
-## Bước 05: setup_vegetation
-Phân loại Existing, Demo, Propose; tạo layer nếu cần và theo cấu hình.
-Chỉ thực thi khi script đã được kiểm thử và cấu hình đầy đủ. Ghi kết quả vào logs/.
+## Step 04: assign_bp_actor
+Assign BP Actors according to the confirmed mapping rules.
+Only run when the script has been tested and the config is complete. Write results to logs/.
 
-## Bước 06: setup_sequence
-Thiết lập Level Sequence và camera theo cấu hình đã xác nhận.
-Chỉ thực thi khi script đã được kiểm thử và cấu hình đầy đủ. Ghi kết quả vào logs/.
+## Step 05: setup_vegetation
+Classify Existing, Demo, Propose; create layers if needed and per the config.
+Only run when the script has been tested and the config is complete. Write results to logs/.
 
-Input : file datasmith ( xuất từ file sketchup) + file csv data table.
-Bước 1: tạo level tương ứng với file datasmith ( ví dụ tạo level struc, cho file datasmith struc)
-Bước 2; tạo BP level name tương ứng các level
-Bước 3 import data table - sau đó chỉnh ngày bp master theo ngày bắt đầu và kết thúc của dự án ( xác định dựa theo data table)
-Bước 4: gắn BP Actor cho đối tượng
-Bước 5: trồng cây - tương ứng với các lớp cây ( existing - demo - propose) nếu cần thì chia tách thành các layer tương ứng.
-Bước 6: settting sequence - đặt camera
+## Step 06: setup_sequence
+Set up the Level Sequence and cameras according to the confirmed config.
+Only run when the script has been tested and the config is complete. Write results to logs/.
+
+## Original step list (summary of workflows/Steps.txt)
+Input: Datasmith file (exported from SketchUp) + CSV data table file.
+- Step 1: create a level for each Datasmith file (e.g. create a "struc" level for the "struc" Datasmith file).
+- Step 2: create the BP level name for the corresponding levels.
+- Step 3: import the data table, then adjust the BP master dates to the project start and end dates (determined from the data table).
+- Step 4: assign BP Actors to objects.
+- Step 5: plant trees for each tree category (existing - demo - propose); split into matching layers if needed.
+- Step 6: set up the sequence and place cameras.

@@ -1,3 +1,3 @@
-# Gắn BP Actor theo quy tắc mapping đã xác nhận.
-# Placeholder: chưa triển khai, không chạy tự động.
+# Assign BP Actors according to the confirmed mapping rules.
+# Placeholder: not implemented yet, do not run automatically.
 raise NotImplementedError("Step 04 is not implemented")
