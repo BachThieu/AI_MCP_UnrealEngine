@@ -1,0 +1,11 @@
+[23:13:39] [INFO] Starting step_02_create_bp_level (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:13:39] [INFO] Template /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, variable 'Levels Name', persistent /Game/Maps/L_Main
+[23:13:39] [INFO] Opened /Game/Maps/L_Main
+[23:13:39] [INFO] Sublevels in /Game/Maps/L_Main: L_Light, L_251_Station_Street_SK8_170325_Explode, BanHoa
+[23:13:39] [INFO] No BP_NameLevel yet -> will create a new one at (0,0,0)
+[23:13:39] [INFO] Plan Levels Name = ['L_Light', 'L_251_Station_Street_SK8_170325_Explode', 'BanHoa'] (added: L_Light, L_251_Station_Street_SK8_170325_Explode, BanHoa)
+[23:13:44] [INFO] Plan World Settings GameMode Override: None -> /Game/MainContent/Blueprint/BP_Main_GameMode
+[23:13:44] [INFO] Created BP_NameLevel in /Game/Maps/L_Main
+[23:13:44] [INFO] Set GameMode Override = /Game/MainContent/Blueprint/BP_Main_GameMode
+[23:13:44] [INFO] Done: BP_NameLevel.Levels Name = ['L_Light', 'L_251_Station_Street_SK8_170325_Explode', 'BanHoa'], GameMode = /Game/MainContent/Blueprint/BP_Main_GameMode, saved /Game/Maps/L_Main
+[23:13:44] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_02_create_bp_level_20261201_231339.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_02_create_bp_level_20261201_231339.json

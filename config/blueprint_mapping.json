@@ -3,6 +3,15 @@
   "bp_level_property": "Levels Name",
   "bp_level_label": "BP_NameLevel",
   "main_game_mode": "/Game/MainContent/Blueprint/BP_Main_GameMode",
-  "bp_actor_template": null,
-  "actor_rules": []
+  "bp_actor_template": "/Game/MainContent/Blueprint/BP_Actor_Control",
+  "actor_rules": [
+    {
+      "match": "label starts with '<ID>_' and ID is a row of DT_Data",
+      "actor_class": "Actor",
+      "skip_classes": [
+        "StaticMeshActor"
+      ],
+      "replace_in_place": true
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "step": "step_04_assign_bp_actor",
+  "mode": "apply",
+  "limit": 1,
+  "started": "20261201_234022",
+  "in_unreal": true,
+  "status": "failed",
+  "levels": {
+    "BanHoa": {
+      "matches": 1,
+      "skipped": [],
+      "replaced": []
+    }
+  },
+  "error": "16306_BULK_EARTHWORKS: children changed after replace"
+}

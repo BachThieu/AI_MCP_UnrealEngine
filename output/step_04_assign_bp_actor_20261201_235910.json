@@ -1,0 +1,167 @@
+{
+  "step": "step_04_assign_bp_actor",
+  "mode": "apply",
+  "limit": null,
+  "started": "20261201_235910",
+  "in_unreal": true,
+  "status": "ok",
+  "levels": {
+    "BanHoa": {
+      "matches": 1,
+      "skipped": [],
+      "replaced": [
+        {
+          "label": "16306_BULK_EARTHWORKS",
+          "children": 2,
+          "fixed": []
+        }
+      ]
+    },
+    "L_251_Station_Street_SK8_170325_Explode": {
+      "matches": 22,
+      "skipped": [
+        [
+          "2_L0_FACADE",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "2_L1_FACADE",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "2_LR_NEW",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "18405_FCD_RMN_GF_Z4_SOUTH_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18989_NEW_LR_Z4_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18981_NEW_LR_Z2_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18993_NEW_LR_Z3_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ]
+      ],
+      "replaced": [
+        {
+          "label": "18462_FCD_RMN_GF_Z3_SOUTH",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18405_FCD_RMN_GF_Z4_SOUTH",
+          "children": 2,
+          "fixed": []
+        },
+        {
+          "label": "18453_FCD_RMN_GF_Z3_EAST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18414_FCD_RMN_GF_Z1_NORTH",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18422_FCD_RMN_GF_Z1_WEST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18422_FCD_RMN_Z1_L1_WEST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18414_FCD_RMN_Z1_L1_NORTH",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18404_FCD_RMN_Z4_L1_WEST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18405_FCD_RMN_Z4_L1_SOUTH",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "19113_FCD_INI_Z3_L1_NOR",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "19106_FCD_INI_Z3_L1_WEST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "19122_FCD_INI_Z3_L1_SOU_EAST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18453_FCD_RMN_Z3_L1_EAST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18462_FCD_RMN_Z3_L1_SOU",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18473_FCD_RMN_Z2_EAST",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "16571_NEW_LR_PLANT",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "16983_NEW_LR_SOLAR",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18989_NEW_LR_Z4",
+          "children": 2,
+          "fixed": []
+        },
+        {
+          "label": "18980_NEW_LR_Z3_LOW",
+          "children": 1,
+          "fixed": []
+        },
+        {
+          "label": "18981_NEW_LR_Z2",
+          "children": 2,
+          "fixed": []
+        },
+        {
+          "label": "18993_NEW_LR_Z3",
+          "children": 2,
+          "fixed": []
+        },
+        {
+          "label": "18985_NEW_LR_Z1",
+          "children": 1,
+          "fixed": []
+        }
+      ]
+    }
+  },
+  "replaced_total": 23
+}

@@ -1,0 +1,50 @@
+{
+  "step": "step_04_assign_bp_actor",
+  "mode": "dry-run",
+  "limit": null,
+  "started": "20261201_233953",
+  "in_unreal": true,
+  "status": "dry-run-ok",
+  "levels": {
+    "L_251_Station_Street_SK8_170325_Explode": {
+      "matches": 23,
+      "skipped": [
+        [
+          "2_L0_FACADE",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "2_L1_FACADE",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "2_LR_NEW",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "18405_FCD_RMN_GF_Z4_SOUTH_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18989_NEW_LR_Z4_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18981_NEW_LR_Z2_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18993_NEW_LR_Z3_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ]
+      ],
+      "replaced": []
+    },
+    "BanHoa": {
+      "matches": 1,
+      "skipped": [],
+      "replaced": []
+    }
+  },
+  "replaced_total": 0
+}

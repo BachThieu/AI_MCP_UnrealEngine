@@ -1,0 +1,21 @@
+[23:09:58] [INFO] Starting step_01_import_datasmith (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:09:58] [WARN] CSV is not UTF-8, reading as Windows-1252 (save the CSV as 'CSV UTF-8' instead)
+[23:09:58] [INFO] Plan:
+[23:09:58] [INFO]   /Game/Maps/L_Main  (persistent) [will be created]
+[23:09:58] [INFO]    ├─ /Game/Maps/L_Light  (lighting) [will be created]
+[23:09:58] [INFO]    ├─ /Game/Maps/L_251_Station_Street_SK8_170325_Explode  <- 251 Station Street  SK8_170325_Explode.udatasmith [file name] (will be created)
+[23:09:58] [INFO]    ├─ /Game/Maps/BanHoa  <- BanHoa.udatasmith [file name] (will be created)
+[23:09:58] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 rows, 9 columns, cp1252) [replace all rows]
+[23:09:58] [INFO] DONE CSV Test.csv -> /Game/MainContent/DataTable/DT_Data: 858 row
+[23:09:59] [INFO] Created /Game/Maps/L_Light with 5 lighting actors
+[23:09:59] [INFO] Created empty level /Game/Maps/L_251_Station_Street_SK8_170325_Explode
+[23:10:44] [INFO] DONE 251 Station Street  SK8_170325_Explode.udatasmith -> /Game/Maps/L_251_Station_Street_SK8_170325_Explode: 118 meshes, 231 actors (asset: /Game/Datasmith/L_251_Station_Street_SK8_170325_Explode)
+[23:10:45] [INFO] Created empty level /Game/Maps/BanHoa
+[23:10:45] [INFO] DONE BanHoa.udatasmith -> /Game/Maps/BanHoa: 1 meshes, 2 actors (asset: /Game/Datasmith/BanHoa)
+[23:10:46] [INFO] Created empty level /Game/Maps/L_Main
+[23:10:46] [INFO]   + /Game/Maps/L_Light (Blueprint)
+[23:10:47] [INFO]   + /Game/Maps/L_251_Station_Street_SK8_170325_Explode (Blueprint)
+[23:10:47] [INFO]   + /Game/Maps/BanHoa (Blueprint)
+[23:10:47] [INFO] Saved /Game/Maps/L_Main: added 3 sublevels, switched 0 to Blueprint, 0 need manual change
+[23:10:47] [INFO] Completed: 2 imported, 0 skipped, 3 new sublevels in /Game/Maps/L_Main
+[23:10:47] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_01_import_datasmith_20261201_230958.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_01_import_datasmith_20261201_230958.json

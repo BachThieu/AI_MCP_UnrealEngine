@@ -17,7 +17,7 @@
   {
     "step": 4,
     "script": "step_04_assign_bp_actor.py",
-    "status": "not_implemented"
+    "status": "verified"
   },
   {
     "step": 5,

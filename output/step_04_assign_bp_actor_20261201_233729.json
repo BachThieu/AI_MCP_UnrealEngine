@@ -1,0 +1,9 @@
+{
+  "step": "step_04_assign_bp_actor",
+  "mode": "dry-run",
+  "limit": null,
+  "started": "20261201_233729",
+  "in_unreal": false,
+  "status": "config-ok",
+  "levels": {}
+}

@@ -1,0 +1,4 @@
+[23:37:29] [INFO] Starting step_04_assign_bp_actor (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:37:30] [INFO] Template /Game/MainContent/Blueprint/BP_Actor_Control, Data Table /Game/MainContent/DataTable/DT_Data, main level /Game/Maps/L_Main
+[23:37:30] [INFO] Config is valid. Run inside Unreal Editor to scan the levels.
+[23:37:30] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_04_assign_bp_actor_20261201_233729.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_04_assign_bp_actor_20261201_233729.json

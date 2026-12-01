@@ -1,0 +1,7 @@
+[23:08:32] [INFO] Starting step_01_import_datasmith (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:08:32] [WARN] CSV is not UTF-8, reading as Windows-1252 (save the CSV as 'CSV UTF-8' instead)
+[23:08:32] [INFO] Plan:
+[23:08:32] [INFO]   /Game/Maps/L_Main  (persistent) [not checked (outside UE)]
+[23:08:32] [INFO]    ├─ /Game/Maps/L_Light  (lighting) [not checked (outside UE)]
+[23:08:32] [ERROR] STOPPED: 'charmap' codec can't encode characters in position 21-22: character maps to <undefined>
+[23:08:32] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_01_import_datasmith_20261201_230832.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_01_import_datasmith_20261201_230832.json

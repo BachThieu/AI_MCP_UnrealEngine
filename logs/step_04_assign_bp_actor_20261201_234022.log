@@ -1,0 +1,8 @@
+[23:40:22] [INFO] Starting step_04_assign_bp_actor (apply, limit 1), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:40:22] [INFO] Template /Game/MainContent/Blueprint/BP_Actor_Control, Data Table /Game/MainContent/DataTable/DT_Data, main level /Game/Maps/L_Main
+[23:40:22] [INFO] Data Table has 858 rows
+[23:40:22] [INFO] Levels to process: BanHoa, L_251_Station_Street_SK8_170325_Explode
+[23:40:22] [INFO] BanHoa: 1 actor(s) to replace, 0 skipped
+[23:40:22] [INFO]    match 16306_BULK_EARTHWORKS (Actor_3)
+[23:40:22] [ERROR] STOPPED: 16306_BULK_EARTHWORKS: children changed after replace
+[23:40:22] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_04_assign_bp_actor_20261201_234022.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_04_assign_bp_actor_20261201_234022.json

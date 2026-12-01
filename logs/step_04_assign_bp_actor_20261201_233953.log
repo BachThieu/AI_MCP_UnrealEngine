@@ -1,0 +1,39 @@
+[23:39:53] [INFO] Starting step_04_assign_bp_actor (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:39:53] [INFO] Template /Game/MainContent/Blueprint/BP_Actor_Control, Data Table /Game/MainContent/DataTable/DT_Data, main level /Game/Maps/L_Main
+[23:39:53] [INFO] Data Table has 858 rows
+[23:39:53] [INFO] Levels to process: L_251_Station_Street_SK8_170325_Explode, BanHoa
+[23:39:53] [INFO] L_251_Station_Street_SK8_170325_Explode: 23 actor(s) to replace, 7 skipped
+[23:39:53] [INFO]    skip 2_L0_FACADE: ID 2 not in Data Table
+[23:39:53] [INFO]    skip 2_L1_FACADE: ID 2 not in Data Table
+[23:39:53] [INFO]    skip 2_LR_NEW: ID 2 not in Data Table
+[23:39:53] [INFO]    skip 18405_FCD_RMN_GF_Z4_SOUTH_2: class StaticMeshActor (only plain Actor is replaced)
+[23:39:53] [INFO]    skip 18989_NEW_LR_Z4_2: class StaticMeshActor (only plain Actor is replaced)
+[23:39:53] [INFO]    skip 18981_NEW_LR_Z2_2: class StaticMeshActor (only plain Actor is replaced)
+[23:39:53] [INFO]    skip 18993_NEW_LR_Z3_2: class StaticMeshActor (only plain Actor is replaced)
+[23:39:53] [INFO]    match 18462_FCD_RMN_GF_Z3_SOUTH (Actor_103)
+[23:39:53] [INFO]    match 18405_FCD_RMN_GF_Z4_SOUTH (Actor_104)
+[23:39:53] [INFO]    match 18453_FCD_RMN_GF_Z3_EAST (Actor_105)
+[23:39:53] [INFO]    match 18404_FCD_RMN_GF_Z4_WEST (Actor_106)
+[23:39:53] [INFO]    match 18414_FCD_RMN_GF_Z1_NORTH (Actor_107)
+[23:39:53] [INFO]    match 18422_FCD_RMN_GF_Z1_WEST (Actor_108)
+[23:39:53] [INFO]    match 18422_FCD_RMN_Z1_L1_WEST (Actor_110)
+[23:39:53] [INFO]    match 18414_FCD_RMN_Z1_L1_NORTH (Actor_111)
+[23:39:53] [INFO]    match 18404_FCD_RMN_Z4_L1_WEST (Actor_112)
+[23:39:53] [INFO]    match 18405_FCD_RMN_Z4_L1_SOUTH (Actor_113)
+[23:39:53] [INFO]    match 19113_FCD_INI_Z3_L1_NOR (Actor_114)
+[23:39:53] [INFO]    match 19106_FCD_INI_Z3_L1_WEST (Actor_115)
+[23:39:53] [INFO]    match 19122_FCD_INI_Z3_L1_SOU_EAST (Actor_116)
+[23:39:53] [INFO]    match 18453_FCD_RMN_Z3_L1_EAST (Actor_117)
+[23:39:53] [INFO]    match 18462_FCD_RMN_Z3_L1_SOU (Actor_118)
+[23:39:53] [INFO]    match 18473_FCD_RMN_Z2_EAST (Actor_119)
+[23:39:53] [INFO]    match 16571_NEW_LR_PLANT (Actor_121)
+[23:39:53] [INFO]    match 16983_NEW_LR_SOLAR (Actor_122)
+[23:39:53] [INFO]    match 18989_NEW_LR_Z4 (Actor_123)
+[23:39:53] [INFO]    match 18980_NEW_LR_Z3_LOW (Actor_124)
+[23:39:53] [INFO]    match 18981_NEW_LR_Z2 (Actor_125)
+[23:39:53] [INFO]    match 18993_NEW_LR_Z3 (Actor_126)
+[23:39:53] [INFO]    match 18985_NEW_LR_Z1 (Actor_127)
+[23:39:53] [INFO] BanHoa: 1 actor(s) to replace, 0 skipped
+[23:39:53] [INFO]    match 16306_BULK_EARTHWORKS (Actor_3)
+[23:39:53] [INFO] Dry-run complete (run with --apply to execute). Replaced 0 actor(s).
+[23:39:53] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_04_assign_bp_actor_20261201_233953.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_04_assign_bp_actor_20261201_233953.json

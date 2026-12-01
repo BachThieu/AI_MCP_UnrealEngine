@@ -1,0 +1,830 @@
+{
+ "level": "/Game/4D/LEVEL/00_MAIN4D",
+ "blueprint": "/Game/4D/BP_Eurobeachtree.BP_Eurobeachtree",
+ "z": 0,
+ "scale": 0.44,
+ "min_spacing_cm": 700,
+ "note": "PROPOSAL only, not placed. lawn = light-green lawn zones; photo_canopy = vegetation visible in the aerial photo with no tree actors.",
+ "trees": [
+  {
+   "category": "lawn",
+   "x": 7136,
+   "y": 2144
+  },
+  {
+   "category": "lawn",
+   "x": 15201,
+   "y": 266
+  },
+  {
+   "category": "lawn",
+   "x": 20836,
+   "y": 2807
+  },
+  {
+   "category": "lawn",
+   "x": 14539,
+   "y": 4906
+  },
+  {
+   "category": "lawn",
+   "x": 19676,
+   "y": 2586
+  },
+  {
+   "category": "lawn",
+   "x": 20394,
+   "y": 1923
+  },
+  {
+   "category": "lawn",
+   "x": 19510,
+   "y": 3691
+  },
+  {
+   "category": "lawn",
+   "x": 8407,
+   "y": 3525
+  },
+  {
+   "category": "lawn",
+   "x": 15754,
+   "y": 3580
+  },
+  {
+   "category": "lawn",
+   "x": 11169,
+   "y": 2917
+  },
+  {
+   "category": "lawn",
+   "x": 13986,
+   "y": 3691
+  },
+  {
+   "category": "lawn",
+   "x": 19013,
+   "y": 1371
+  },
+  {
+   "category": "lawn",
+   "x": 15201,
+   "y": 4133
+  },
+  {
+   "category": "lawn",
+   "x": 13600,
+   "y": 1978
+  },
+  {
+   "category": "lawn",
+   "x": 15975,
+   "y": 597
+  },
+  {
+   "category": "lawn",
+   "x": 16306,
+   "y": 4519
+  },
+  {
+   "category": "lawn",
+   "x": 10451,
+   "y": 4188
+  },
+  {
+   "category": "lawn",
+   "x": 7026,
+   "y": 266
+  },
+  {
+   "category": "lawn",
+   "x": 16638,
+   "y": 3470
+  },
+  {
+   "category": "lawn",
+   "x": 20505,
+   "y": 1094
+  },
+  {
+   "category": "lawn",
+   "x": 11169,
+   "y": 3856
+  },
+  {
+   "category": "photo_canopy",
+   "x": 19400,
+   "y": 5237
+  },
+  {
+   "category": "lawn",
+   "x": 21167,
+   "y": 1371
+  },
+  {
+   "category": "lawn",
+   "x": 9457,
+   "y": 4243
+  },
+  {
+   "category": "lawn",
+   "x": 20118,
+   "y": 3249
+  },
+  {
+   "category": "photo_canopy",
+   "x": 20063,
+   "y": 5403
+  },
+  {
+   "category": "lawn",
+   "x": 17190,
+   "y": 3028
+  },
+  {
+   "category": "lawn",
+   "x": 14483,
+   "y": 321
+  },
+  {
+   "category": "lawn",
+   "x": 15257,
+   "y": 5017
+  },
+  {
+   "category": "lawn",
+   "x": 21223,
+   "y": 2089
+  },
+  {
+   "category": "lawn",
+   "x": 13323,
+   "y": 3415
+  },
+  {
+   "category": "photo_canopy",
+   "x": 19510,
+   "y": 4354
+  },
+  {
+   "category": "lawn",
+   "x": 13710,
+   "y": 2696
+  },
+  {
+   "category": "lawn",
+   "x": 11777,
+   "y": 2310
+  },
+  {
+   "category": "lawn",
+   "x": 14262,
+   "y": 5569
+  },
+  {
+   "category": "lawn",
+   "x": 13876,
+   "y": 1315
+  },
+  {
+   "category": "lawn",
+   "x": 13489,
+   "y": 4188
+  },
+  {
+   "category": "lawn",
+   "x": 8683,
+   "y": 4188
+  },
+  {
+   "category": "lawn",
+   "x": 14483,
+   "y": 4188
+  },
+  {
+   "category": "lawn",
+   "x": 21057,
+   "y": -5110
+  },
+  {
+   "category": "lawn",
+   "x": 8683,
+   "y": -1906
+  },
+  {
+   "category": "photo_canopy",
+   "x": 15036,
+   "y": -5055
+  },
+  {
+   "category": "lawn",
+   "x": 7578,
+   "y": -1520
+  },
+  {
+   "category": "photo_canopy",
+   "x": 12274,
+   "y": -4392
+  },
+  {
+   "category": "lawn",
+   "x": 19234,
+   "y": -4061
+  },
+  {
+   "category": "photo_canopy",
+   "x": 20836,
+   "y": -2459
+  },
+  {
+   "category": "lawn",
+   "x": 7634,
+   "y": -802
+  },
+  {
+   "category": "photo_canopy",
+   "x": 19952,
+   "y": -2348
+  },
+  {
+   "category": "lawn",
+   "x": 20007,
+   "y": -4061
+  },
+  {
+   "category": "photo_canopy",
+   "x": 17411,
+   "y": -2790
+  },
+  {
+   "category": "photo_canopy",
+   "x": 20007,
+   "y": -3398
+  },
+  {
+   "category": "photo_canopy",
+   "x": 12771,
+   "y": -3619
+  },
+  {
+   "category": "lawn",
+   "x": 20228,
+   "y": -4834
+  },
+  {
+   "category": "photo_canopy",
+   "x": 19124,
+   "y": -2183
+  },
+  {
+   "category": "photo_canopy",
+   "x": 15699,
+   "y": -4945
+  },
+  {
+   "category": "lawn",
+   "x": 7965,
+   "y": -2348
+  },
+  {
+   "category": "photo_canopy",
+   "x": 18074,
+   "y": -2901
+  },
+  {
+   "category": "photo_canopy",
+   "x": 15533,
+   "y": -3066
+  },
+  {
+   "category": "lawn",
+   "x": 8241,
+   "y": -1244
+  },
+  {
+   "category": "lawn",
+   "x": 19068,
+   "y": -3177
+  },
+  {
+   "category": "photo_canopy",
+   "x": 13323,
+   "y": -4337
+  },
+  {
+   "category": "photo_canopy",
+   "x": 16085,
+   "y": -3950
+  },
+  {
+   "category": "photo_canopy",
+   "x": 13600,
+   "y": -3729
+  },
+  {
+   "category": "photo_canopy",
+   "x": 17190,
+   "y": -3674
+  },
+  {
+   "category": "photo_canopy",
+   "x": 14594,
+   "y": -4447
+  },
+  {
+   "category": "photo_canopy",
+   "x": 11390,
+   "y": -4613
+  },
+  {
+   "category": "photo_canopy",
+   "x": 15257,
+   "y": -3785
+  },
+  {
+   "category": "photo_canopy",
+   "x": 13047,
+   "y": -5055
+  },
+  {
+   "category": "photo_canopy",
+   "x": 14704,
+   "y": -3287
+  },
+  {
+   "category": "photo_canopy",
+   "x": 18019,
+   "y": -4282
+  },
+  {
+   "category": "photo_canopy",
+   "x": 16582,
+   "y": -2735
+  },
+  {
+   "category": "photo_canopy",
+   "x": 11887,
+   "y": -5055
+  },
+  {
+   "category": "photo_canopy",
+   "x": 16582,
+   "y": -5000
+  },
+  {
+   "category": "photo_canopy",
+   "x": 20891,
+   "y": -3674
+  },
+  {
+   "category": "lawn",
+   "x": 5013,
+   "y": 3138
+  },
+  {
+   "category": "lawn",
+   "x": 2417,
+   "y": 2089
+  },
+  {
+   "category": "lawn",
+   "x": 5400,
+   "y": 4133
+  },
+  {
+   "category": "lawn",
+   "x": 3245,
+   "y": 4243
+  },
+  {
+   "category": "lawn",
+   "x": 3687,
+   "y": 2255
+  },
+  {
+   "category": "lawn",
+   "x": 5952,
+   "y": 708
+  },
+  {
+   "category": "lawn",
+   "x": 5068,
+   "y": 1371
+  },
+  {
+   "category": "lawn",
+   "x": 5897,
+   "y": 2144
+  },
+  {
+   "category": "lawn",
+   "x": 6118,
+   "y": 1426
+  },
+  {
+   "category": "lawn",
+   "x": 6228,
+   "y": 4298
+  },
+  {
+   "category": "lawn",
+   "x": 2472,
+   "y": 3912
+  },
+  {
+   "category": "lawn",
+   "x": 5897,
+   "y": 3359
+  },
+  {
+   "category": "lawn",
+   "x": 3632,
+   "y": 874
+  },
+  {
+   "category": "photo_canopy",
+   "x": -7085,
+   "y": 542
+  },
+  {
+   "category": "lawn",
+   "x": 5013,
+   "y": 2199
+  },
+  {
+   "category": "lawn",
+   "x": 2859,
+   "y": 2696
+  },
+  {
+   "category": "lawn",
+   "x": 5068,
+   "y": 321
+  },
+  {
+   "category": "lawn",
+   "x": 4295,
+   "y": 3138
+  },
+  {
+   "category": "lawn",
+   "x": 3356,
+   "y": 1536
+  },
+  {
+   "category": "lawn",
+   "x": 3190,
+   "y": 3470
+  },
+  {
+   "category": "lawn",
+   "x": 4295,
+   "y": 266
+  },
+  {
+   "category": "lawn",
+   "x": 6284,
+   "y": 2752
+  },
+  {
+   "category": "lawn",
+   "x": 4019,
+   "y": 4133
+  },
+  {
+   "category": "lawn",
+   "x": 815,
+   "y": 4298
+  },
+  {
+   "category": "lawn",
+   "x": -1229,
+   "y": 4796
+  },
+  {
+   "category": "lawn",
+   "x": 4240,
+   "y": 1260
+  },
+  {
+   "category": "photo_canopy",
+   "x": -5980,
+   "y": 1426
+  },
+  {
+   "category": "lawn",
+   "x": 2030,
+   "y": 2973
+  },
+  {
+   "category": "lawn",
+   "x": -3052,
+   "y": 4906
+  },
+  {
+   "category": "lawn",
+   "x": 6891,
+   "y": 1315
+  },
+  {
+   "category": "lawn",
+   "x": -2168,
+   "y": 4906
+  },
+  {
+   "category": "photo_canopy",
+   "x": -6035,
+   "y": 597
+  },
+  {
+   "category": "photo_canopy",
+   "x": -7195,
+   "y": 2586
+  },
+  {
+   "category": "lawn",
+   "x": 1864,
+   "y": 4298
+  },
+  {
+   "category": "lawn",
+   "x": 3245,
+   "y": 266
+  },
+  {
+   "category": "lawn",
+   "x": 4682,
+   "y": 3801
+  },
+  {
+   "category": "photo_canopy",
+   "x": -7085,
+   "y": 3359
+  },
+  {
+   "category": "photo_canopy",
+   "x": -5704,
+   "y": 2199
+  },
+  {
+   "category": "lawn",
+   "x": 2251,
+   "y": -4945
+  },
+  {
+   "category": "lawn",
+   "x": 3301,
+   "y": -4171
+  },
+  {
+   "category": "lawn",
+   "x": 6449,
+   "y": -912
+  },
+  {
+   "category": "photo_canopy",
+   "x": -2223,
+   "y": -3453
+  },
+  {
+   "category": "lawn",
+   "x": 4405,
+   "y": -470
+  },
+  {
+   "category": "lawn",
+   "x": 4074,
+   "y": -1299
+  },
+  {
+   "category": "lawn",
+   "x": -842,
+   "y": 82
+  },
+  {
+   "category": "lawn",
+   "x": 4184,
+   "y": -3564
+  },
+  {
+   "category": "lawn",
+   "x": 2085,
+   "y": -2293
+  },
+  {
+   "category": "lawn",
+   "x": 5179,
+   "y": -3177
+  },
+  {
+   "category": "lawn",
+   "x": 2914,
+   "y": -2901
+  },
+  {
+   "category": "lawn",
+   "x": 5344,
+   "y": -470
+  },
+  {
+   "category": "lawn",
+   "x": 649,
+   "y": -3840
+  },
+  {
+   "category": "lawn",
+   "x": 6284,
+   "y": -83
+  },
+  {
+   "category": "photo_canopy",
+   "x": -2831,
+   "y": -4337
+  },
+  {
+   "category": "lawn",
+   "x": 1367,
+   "y": -3508
+  },
+  {
+   "category": "lawn",
+   "x": 3190,
+   "y": -967
+  },
+  {
+   "category": "lawn",
+   "x": 2527,
+   "y": -4116
+  },
+  {
+   "category": "lawn",
+   "x": 3687,
+   "y": -2404
+  },
+  {
+   "category": "lawn",
+   "x": -290,
+   "y": -4116
+  },
+  {
+   "category": "lawn",
+   "x": -14,
+   "y": -4945
+  },
+  {
+   "category": "photo_canopy",
+   "x": -2997,
+   "y": -2735
+  },
+  {
+   "category": "lawn",
+   "x": 1146,
+   "y": -4392
+  },
+  {
+   "category": "lawn",
+   "x": 4516,
+   "y": -2790
+  },
+  {
+   "category": "lawn",
+   "x": 3245,
+   "y": -1851
+  },
+  {
+   "category": "lawn",
+   "x": 5786,
+   "y": -1244
+  },
+  {
+   "category": "lawn",
+   "x": 2141,
+   "y": -3177
+  },
+  {
+   "category": "lawn",
+   "x": 5621,
+   "y": -2569
+  },
+  {
+   "category": "lawn",
+   "x": 6781,
+   "y": -2845
+  },
+  {
+   "category": "lawn",
+   "x": 3411,
+   "y": -3453
+  },
+  {
+   "category": "photo_canopy",
+   "x": -6974,
+   "y": -2680
+  },
+  {
+   "category": "photo_canopy",
+   "x": -3549,
+   "y": -3398
+  },
+  {
+   "category": "lawn",
+   "x": 1036,
+   "y": -5110
+  },
+  {
+   "category": "photo_canopy",
+   "x": -5924,
+   "y": -2404
+  },
+  {
+   "category": "photo_canopy",
+   "x": -5483,
+   "y": -3122
+  },
+  {
+   "category": "photo_canopy",
+   "x": -4543,
+   "y": -4061
+  },
+  {
+   "category": "lawn",
+   "x": -2444,
+   "y": -2127
+  },
+  {
+   "category": "lawn",
+   "x": -1561,
+   "y": 193
+  },
+  {
+   "category": "photo_canopy",
+   "x": -4875,
+   "y": -2790
+  },
+  {
+   "category": "photo_canopy",
+   "x": -5924,
+   "y": -4945
+  },
+  {
+   "category": "photo_canopy",
+   "x": -6366,
+   "y": -4282
+  },
+  {
+   "category": "photo_canopy",
+   "x": -1174,
+   "y": -4558
+  },
+  {
+   "category": "photo_canopy",
+   "x": -7140,
+   "y": -3398
+  },
+  {
+   "category": "lawn",
+   "x": 3632,
+   "y": -360
+  },
+  {
+   "category": "lawn",
+   "x": 6118,
+   "y": -3122
+  },
+  {
+   "category": "photo_canopy",
+   "x": -6201,
+   "y": -3232
+  },
+  {
+   "category": "photo_canopy",
+   "x": -6974,
+   "y": -5110
+  },
+  {
+   "category": "photo_canopy",
+   "x": -5483,
+   "y": -4447
+  },
+  {
+   "category": "lawn",
+   "x": 1809,
+   "y": -4116
+  },
+  {
+   "category": "photo_canopy",
+   "x": -7085,
+   "y": -2017
+  },
+  {
+   "category": "photo_canopy",
+   "x": -4985,
+   "y": -5110
+  },
+  {
+   "category": "photo_canopy",
+   "x": -3549,
+   "y": -2348
+  }
+ ]
+}
