@@ -1,0 +1,12 @@
+[06:36:47] [INFO] Starting step_01_import_datasmith (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[06:36:47] [WARN] CSV is not UTF-8, reading as Windows-1252 (save the CSV as 'CSV UTF-8' instead)
+[06:36:47] [INFO] Plan:
+[06:36:47] [INFO]   /Game/Maps/L_Main  (persistent) [will be created]
+[06:36:47] [INFO]    ├─ /Game/Maps/L_Light  (lighting) [will be created]
+[06:36:47] [INFO]    ├─ /Game/Maps/L_251_Station_Street_SK8_170325_Explode  <- 251 Station Street  SK8_170325_Explode.udatasmith [file name] (will be created)
+[06:36:47] [INFO]    ├─ /Game/Maps/BanHoa  <- BanHoa.udatasmith [file name] (will be created)
+[06:36:47] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 rows, 9 columns, cp1252) [replace all rows]
+[06:36:47] [INFO] DONE CSV Test.csv -> /Game/MainContent/DataTable/DT_Data: 858 row
+[06:36:49] [INFO] Created /Game/Maps/L_Light with 5 lighting actors
+[06:36:49] [ERROR] STOPPED: Import folder /Game/Datasmith/L_251_Station_Street_SK8_170325_Explode already contains assets, not overwriting
+[06:36:49] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_01_import_datasmith_20261202_063647.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_01_import_datasmith_20261202_063647.json

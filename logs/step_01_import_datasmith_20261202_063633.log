@@ -1,0 +1,10 @@
+[06:36:33] [INFO] Starting step_01_import_datasmith (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[06:36:33] [WARN] CSV is not UTF-8, reading as Windows-1252 (save the CSV as 'CSV UTF-8' instead)
+[06:36:33] [INFO] Plan:
+[06:36:33] [INFO]   /Game/Maps/L_Main  (persistent) [not checked (outside UE)]
+[06:36:33] [INFO]    ├─ /Game/Maps/L_Light  (lighting) [not checked (outside UE)]
+[06:36:33] [INFO]    ├─ /Game/Maps/L_251_Station_Street_SK8_170325_Explode  <- 251 Station Street  SK8_170325_Explode.udatasmith [file name] (not checked (outside UE))
+[06:36:33] [INFO]    ├─ /Game/Maps/BanHoa  <- BanHoa.udatasmith [file name] (not checked (outside UE))
+[06:36:33] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 rows, 9 columns, cp1252) [replace all rows]
+[06:36:33] [INFO] Dry-run finished. Run again with --apply in Unreal Editor to execute.
+[06:36:33] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_01_import_datasmith_20261202_063633.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_01_import_datasmith_20261202_063633.json

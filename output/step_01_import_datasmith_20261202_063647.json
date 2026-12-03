@@ -1,0 +1,50 @@
+{
+  "step": "step_01_import_datasmith",
+  "mode": "apply",
+  "started": "20261202_063647",
+  "in_unreal": true,
+  "status": "failed",
+  "plan": {
+    "main_path": "/Game/Maps/L_Main",
+    "light_path": "/Game/Maps/L_Light",
+    "datasmith": [
+      {
+        "file": "251 Station Street  SK8_170325_Explode.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\251 Station Street  SK8_170325_Explode.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "L_251_Station_Street_SK8_170325_Explode",
+        "level_path": "/Game/Maps/L_251_Station_Street_SK8_170325_Explode",
+        "import_folder": "/Game/Datasmith/L_251_Station_Street_SK8_170325_Explode",
+        "name_source": "file name"
+      },
+      {
+        "file": "BanHoa.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\BanHoa.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "BanHoa",
+        "level_path": "/Game/Maps/BanHoa",
+        "import_folder": "/Game/Datasmith/BanHoa",
+        "name_source": "file name"
+      }
+    ],
+    "datatable": {
+      "csv_path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datatable\\Test.csv",
+      "encoding": "cp1252",
+      "columns": [
+        "TaskName",
+        "StartDay",
+        "FinishDay",
+        "Category",
+        "AppearType",
+        "Axis",
+        "Flip",
+        "Move",
+        "Distance"
+      ],
+      "row_count": 858,
+      "asset_path": "/Game/MainContent/DataTable/DT_Data",
+      "row_struct": "/Game/MainContent/DataTable/S_Date"
+    }
+  },
+  "error": "Import folder /Game/Datasmith/L_251_Station_Street_SK8_170325_Explode already contains assets, not overwriting"
+}
