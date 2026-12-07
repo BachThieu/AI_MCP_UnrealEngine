@@ -1,0 +1,1181 @@
+{
+  "step": "step_04_assign_bp_actor",
+  "mode": "dry-run",
+  "limit": null,
+  "started": "20261204_070229",
+  "in_unreal": true,
+  "status": "dry-run-ok",
+  "levels": {
+    "LV_ARCH": {
+      "matches": 23,
+      "skipped": [
+        [
+          "2_L0_FACADE",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "2_L1_FACADE",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "2_LR_NEW",
+          "ID 2 not in Data Table"
+        ],
+        [
+          "18405_FCD_RMN_GF_Z4_SOUTH_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18989_NEW_LR_Z4_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18981_NEW_LR_Z2_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "18993_NEW_LR_Z3_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ]
+      ],
+      "replaced": []
+    },
+    "LV_EXCA": {
+      "matches": 1,
+      "skipped": [],
+      "replaced": []
+    },
+    "LV_EXISTING": {
+      "matches": 0,
+      "skipped": [
+        [
+          "2_L1_EX",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "2_L0_EX",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "2_LR_EX",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ]
+      ],
+      "replaced": []
+    },
+    "LV_EXISTING_LANDS": {
+      "matches": 0,
+      "skipped": [],
+      "replaced": []
+    },
+    "LV_EXTDM": {
+      "matches": 6,
+      "skipped": [],
+      "replaced": []
+    },
+    "LV_LANDSCAPE": {
+      "matches": 7,
+      "skipped": [],
+      "replaced": []
+    },
+    "LV_SCAFFOLD": {
+      "matches": 4,
+      "skipped": [
+        [
+          "3_50_+base",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_2",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_3",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_4",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_5",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_6",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_7",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_8",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_9",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_10",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_11",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_12",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_13",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_14",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_15",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_16",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_17",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_18",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_19",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_20",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_21",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_22",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_23",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_24",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_25",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_26",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_27",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_28",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_29",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_30",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_31",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_32",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_33",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_34",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_35",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_36",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_37",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_38",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_39",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_40",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_41",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_42",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_43",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_44",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_45",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_46",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_47",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_48",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_49",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_50",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_51",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_52",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_53",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_54",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_55",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_56",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_57",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_58",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_59",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_60",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_61",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_62",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_63",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_64",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_65",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_66",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_67",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_68",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_69",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_70",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_71",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_72",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_73",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_74",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_75",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_76",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_77",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_78",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_79",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_80",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_81",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_82",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_83",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_84",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_85",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_86",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_87",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_88",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_89",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_90",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_91",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_92",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_93",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_94",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_95",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_96",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_97",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_98",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_99",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_100",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_101",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_102",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_103",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_104",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_105",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_106",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_107",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_108",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_109",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_110",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_111",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_112",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_113",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_114",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_115",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_116",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_117",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_118",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_119",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_120",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_121",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_122",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_123",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_124",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_125",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_126",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_127",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_128",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_129",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_130",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_131",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_132",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_133",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_134",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_135",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_136",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_137",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_138",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_139",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_140",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_141",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_142",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_143",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_144",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_145",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_146",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_147",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_148",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_149",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_150",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_151",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_152",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_153",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_154",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_155",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_156",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_157",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_158",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_159",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_160",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_161",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_162",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_163",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_164",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_165",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_166",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_167",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_168",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_169",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_170",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_171",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "3_50_+base_172",
+          "ID 3 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_3",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_5",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_7",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_9",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_15",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_17",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_19",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_21",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_23",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_33",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_35",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_37",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_39",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_41",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_43",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_45",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_47",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_49",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_51",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_53",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_59",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_61",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_63",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_4",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_6",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_3",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_8",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_4",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_10",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_5",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_11",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_13",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_16",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_8",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_18",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_9",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_20",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_10",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_22",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_11",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_24",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_12",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_25",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_27",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_29",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_31",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_34",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_17",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_36",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_18",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_38",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_19",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_40",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_20",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_42",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_21",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_44",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_22",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_46",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_23",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_48",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_24",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_50",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_25",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_52",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_26",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_54",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_27",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_55",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_57",
+          "ID 0 not in Data Table"
+        ],
+        [
+          "0_5__OD_Tbolt_head_60",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_30",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_62",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_31",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_64",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_32",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_12",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_6",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_14",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_7",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_26",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_13",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_28",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_14",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_30",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_15",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_32",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_16",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_56",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_28",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_head_58",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ],
+        [
+          "0_5__OD_Tbolt_shank_29",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ]
+      ],
+      "replaced": []
+    },
+    "LV_SITESETUP": {
+      "matches": 1,
+      "skipped": [],
+      "replaced": []
+    },
+    "LV_STRUC": {
+      "matches": 35,
+      "skipped": [
+        [
+          "17368_L1_SLAB_P2_2",
+          "class StaticMeshActor (only plain Actor is replaced)"
+        ]
+      ],
+      "replaced": []
+    },
+    "CONTEXT": {
+      "matches": 0,
+      "skipped": [],
+      "replaced": []
+    }
+  },
+  "replaced_total": 0
+}

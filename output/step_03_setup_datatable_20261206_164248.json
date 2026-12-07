@@ -1,0 +1,45 @@
+{
+  "step": "step_03_setup_datatable",
+  "mode": "dry-run",
+  "started": "20261206_164248",
+  "in_unreal": false,
+  "status": "csv-check-ok",
+  "settings": {
+    "table": "/Game/MainContent/DataTable/DT_Data",
+    "start_column": "startDay",
+    "end_column": "finishDay",
+    "bp": "/Game/MainContent/Blueprint/BP_MainCharacter",
+    "bp_class": "/Game/MainContent/Blueprint/BP_MainCharacter.BP_MainCharacter_C",
+    "start_property": "StartDay",
+    "end_property": "EndDay",
+    "buffer_days": 10,
+    "csv_file": null,
+    "fps": 30,
+    "seconds_per_day": 0.1
+  },
+  "result": {
+    "rows": 858,
+    "valid_start_dates": 858,
+    "valid_finish_dates": 858,
+    "unreadable_dates": 0,
+    "earliest_start": "2027-02-27",
+    "earliest_start_rows": [
+      "19514"
+    ],
+    "latest_finish": "2029-02-01",
+    "latest_finish_rows": [
+      "19543",
+      "19545",
+      "19546"
+    ],
+    "start_day": "2027-02-17",
+    "end_day": "2029-02-11",
+    "schedule_days": 725,
+    "suggested_video": {
+      "seconds_per_day": 0.1,
+      "fps": 30,
+      "seconds": 72.5,
+      "frames": 2175
+    }
+  }
+}

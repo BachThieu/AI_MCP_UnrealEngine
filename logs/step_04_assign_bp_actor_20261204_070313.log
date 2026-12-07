@@ -1,0 +1,1338 @@
+[07:03:13] [INFO] Starting step_04_assign_bp_actor (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[07:03:13] [INFO] Template /Game/MainContent/Blueprint/BP_Actor_Control, Data Table /Game/MainContent/DataTable/DT_Data, main level /Game/Maps/L_Main
+[07:03:13] [INFO] Data Table has 858 rows
+[07:03:15] [INFO] Levels to process: LV_EXISTING, LV_LANDSCAPE, LV_SCAFFOLD, CONTEXT, LV_ARCH, LV_EXISTING_LANDS, LV_EXCA, LV_SITESETUP, LV_EXTDM, LV_STRUC
+[07:03:16] [INFO] LV_EXISTING: 0 actor(s) to replace, 3 skipped
+[07:03:16] [INFO]    skip 2_L1_EX: class StaticMeshActor (only plain Actor is replaced)
+[07:03:16] [INFO]    skip 2_L0_EX: class StaticMeshActor (only plain Actor is replaced)
+[07:03:16] [INFO]    skip 2_LR_EX: class StaticMeshActor (only plain Actor is replaced)
+[07:03:16] [INFO] LV_LANDSCAPE: 7 actor(s) to replace, 0 skipped
+[07:03:16] [INFO]    match 19396_SUBSTATION (Actor_9)
+[07:03:16] [INFO]    match 16343_HARDSCAPE (Actor_1)
+[07:03:16] [INFO]    match 16351_SOFTSCAPE (Actor_2)
+[07:03:16] [INFO]    match 19364_SOFTSCAPE (Actor_6)
+[07:03:16] [INFO]    match 19359_HARDSCAPE (Actor_8)
+[07:03:16] [INFO]    match 19388_SOFTSCAPE (Actor_11)
+[07:03:16] [INFO]    match 19383_HARDSCAPE (Actor_13)
+[07:03:16] [INFO]    19396_SUBSTATION: detached 1 child(ren): StaticMeshActor_63
+[07:03:16] [INFO]    19396_SUBSTATION: child SUBSTATION mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    replaced 19396_SUBSTATION (children kept: 1)
+[07:03:16] [INFO]    16343_HARDSCAPE: detached 5 child(ren): StaticMeshActor_1, StaticMeshActor_2, StaticMeshActor_3, StaticMeshActor_4, StaticMeshActor_5
+[07:03:16] [INFO]    16343_HARDSCAPE: child FENCE mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16343_HARDSCAPE: child BOUNDARY mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16343_HARDSCAPE: child PATH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16343_HARDSCAPE: child ASPHALT mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16343_HARDSCAPE: child EQUIP mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    replaced 16343_HARDSCAPE (children kept: 5)
+[07:03:16] [INFO]    16351_SOFTSCAPE: detached 5 child(ren): Actor_3, Actor_4, StaticMeshActor_10, StaticMeshActor_11, StaticMeshActor_12
+[07:03:16] [INFO]    16351_SOFTSCAPE: child TREE_PROPOSED mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16351_SOFTSCAPE: child LINE_MARKING_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16351_SOFTSCAPE: child LIGHT mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16351_SOFTSCAPE: child SOFTSCAPE mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    16351_SOFTSCAPE: child LANDS_EXTERNAL mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    replaced 16351_SOFTSCAPE (children kept: 5)
+[07:03:16] [INFO]    19364_SOFTSCAPE: detached 4 child(ren): Actor_7, StaticMeshActor_59, StaticMeshActor_60, StaticMeshActor_61
+[07:03:16] [INFO]    19364_SOFTSCAPE: child HYD mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    19364_SOFTSCAPE: child LINE_MARKING_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    19364_SOFTSCAPE: child GRASS mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    19364_SOFTSCAPE: child TREE mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    replaced 19364_SOFTSCAPE (children kept: 4)
+[07:03:16] [INFO]    19359_HARDSCAPE: detached 1 child(ren): StaticMeshActor_62
+[07:03:16] [INFO]    19359_HARDSCAPE: child HARDSCAPE mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    replaced 19359_HARDSCAPE (children kept: 1)
+[07:03:16] [INFO]    19388_SOFTSCAPE: detached 4 child(ren): Actor_12, StaticMeshActor_82, StaticMeshActor_83, StaticMeshActor_84
+[07:03:16] [INFO]    19388_SOFTSCAPE: child LAMP mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    19388_SOFTSCAPE: child SOFTSCAPE_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    19388_SOFTSCAPE: child LINEMARKING mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    19388_SOFTSCAPE: child TREE_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:16] [INFO]    replaced 19388_SOFTSCAPE (children kept: 4)
+[07:03:16] [INFO]    19383_HARDSCAPE: detached 3 child(ren): StaticMeshActor_85, StaticMeshActor_86, StaticMeshActor_87
+[07:03:17] [INFO]    19383_HARDSCAPE: child KERB_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:17] [INFO]    19383_HARDSCAPE: child PATH_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:17] [INFO]    19383_HARDSCAPE: child ASPHALT_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:17] [INFO]    replaced 19383_HARDSCAPE (children kept: 3)
+[07:03:17] [INFO] Saved /Game/Maps/LV_LANDSCAPE
+[07:03:19] [INFO] LV_SCAFFOLD: 4 actor(s) to replace, 268 skipped
+[07:03:19] [INFO]    skip 3_50_+base: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_2: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_3: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_4: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_5: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_6: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_7: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_8: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_9: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_10: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_11: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_12: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_13: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_14: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_15: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_16: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_17: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_18: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_19: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_20: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_21: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_22: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_23: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_24: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_25: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_26: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_27: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_28: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_29: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_30: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_31: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_32: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_33: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_34: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_35: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_36: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_37: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_38: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_39: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_40: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_41: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_42: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_43: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_44: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_45: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_46: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_47: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_48: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_49: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_50: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_51: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_52: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_53: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_54: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_55: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_56: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_57: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_58: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_59: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_60: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_61: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_62: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_63: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_64: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_65: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_66: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_67: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_68: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_69: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_70: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_71: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_72: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_73: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_74: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_75: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_76: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_77: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_78: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_79: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_80: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_81: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_82: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_83: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_84: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_85: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_86: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_87: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_88: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_89: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_90: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_91: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_92: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_93: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_94: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_95: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_96: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_97: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_98: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_99: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_100: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_101: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_102: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_103: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_104: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_105: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_106: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_107: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_108: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_109: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_110: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_111: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_112: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_113: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_114: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_115: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_116: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_117: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_118: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_119: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_120: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_121: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_122: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_123: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_124: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_125: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_126: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_127: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_128: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_129: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_130: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_131: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_132: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_133: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_134: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_135: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_136: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_137: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_138: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_139: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_140: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_141: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_142: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_143: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_144: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_145: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_146: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_147: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_148: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_149: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_150: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_151: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_152: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_153: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_154: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_155: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_156: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_157: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_158: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_159: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_160: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_161: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_162: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_163: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_164: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_165: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_166: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_167: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_168: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_169: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_170: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_171: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 3_50_+base_172: ID 3 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_3: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_5: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_7: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_9: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_15: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_17: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_19: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_21: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_23: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_33: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_35: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_37: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_39: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_41: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_43: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_45: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_47: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_49: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_51: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_53: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_59: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_61: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_63: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_4: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_6: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_3: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_8: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_4: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_10: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_5: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_11: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_13: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_16: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_8: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_18: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_9: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_20: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_10: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_22: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_11: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_24: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_12: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_25: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_27: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_29: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_31: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_34: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_17: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_36: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_18: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_38: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_19: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_40: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_20: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_42: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_21: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_44: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_22: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_46: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_23: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_48: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_24: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_50: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_25: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_52: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_26: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_54: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_27: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_55: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_57: ID 0 not in Data Table
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_60: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_30: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_62: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_31: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_64: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_32: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_12: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_6: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_14: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_7: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_26: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_13: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_28: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_14: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_30: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_15: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_32: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_16: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_56: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_28: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_head_58: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    skip 0_5__OD_Tbolt_shank_29: class StaticMeshActor (only plain Actor is replaced)
+[07:03:19] [INFO]    match 19518_SCF_STR_L1_RF (Actor_0)
+[07:03:19] [INFO]    match 19520_SCF_GF_L1 (Actor_7)
+[07:03:19] [INFO]    match 19561_SCAFF_DEMO (Actor_11)
+[07:03:19] [INFO]    match 18974_BIRDCAGE_SCF (Actor_16)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: detached 155 child(ren): Actor_1, Actor_2, Actor_3, Actor_4, Actor_5, Actor_6, StaticMeshActor_0, StaticMeshActor_1, StaticMeshActor_10, StaticMeshActor_100, StaticMeshActor_101, StaticMeshActor_102, StaticMeshActor_103, StaticMeshActor_104, StaticMeshActor_105, StaticMeshActor_106, StaticMeshActor_107, StaticMeshActor_108, StaticMeshActor_109, StaticMeshActor_11, StaticMeshActor_110, StaticMeshActor_111, StaticMeshActor_112, StaticMeshActor_113, StaticMeshActor_114, StaticMeshActor_115, StaticMeshActor_116, StaticMeshActor_117, StaticMeshActor_118, StaticMeshActor_119, StaticMeshActor_12, StaticMeshActor_120, StaticMeshActor_121, StaticMeshActor_122, StaticMeshActor_123, StaticMeshActor_124, StaticMeshActor_125, StaticMeshActor_126, StaticMeshActor_127, StaticMeshActor_128, StaticMeshActor_129, StaticMeshActor_13, StaticMeshActor_130, StaticMeshActor_131, StaticMeshActor_132, StaticMeshActor_133, StaticMeshActor_134, StaticMeshActor_135, StaticMeshActor_136, StaticMeshActor_137, StaticMeshActor_138, StaticMeshActor_139, StaticMeshActor_14, StaticMeshActor_140, StaticMeshActor_141, StaticMeshActor_142, StaticMeshActor_143, StaticMeshActor_144, StaticMeshActor_145, StaticMeshActor_146, StaticMeshActor_147, StaticMeshActor_148, StaticMeshActor_15, StaticMeshActor_16, StaticMeshActor_17, StaticMeshActor_18, StaticMeshActor_19, StaticMeshActor_2, StaticMeshActor_20, StaticMeshActor_21, StaticMeshActor_22, StaticMeshActor_23, StaticMeshActor_24, StaticMeshActor_25, StaticMeshActor_26, StaticMeshActor_27, StaticMeshActor_28, StaticMeshActor_29, StaticMeshActor_3, StaticMeshActor_30, StaticMeshActor_31, StaticMeshActor_32, StaticMeshActor_33, StaticMeshActor_34, StaticMeshActor_35, StaticMeshActor_36, StaticMeshActor_37, StaticMeshActor_38, StaticMeshActor_39, StaticMeshActor_4, StaticMeshActor_40, StaticMeshActor_41, StaticMeshActor_42, StaticMeshActor_43, StaticMeshActor_44, StaticMeshActor_45, StaticMeshActor_46, StaticMeshActor_47, StaticMeshActor_48, StaticMeshActor_49, StaticMeshActor_5, StaticMeshActor_50, StaticMeshActor_51, StaticMeshActor_52, StaticMeshActor_53, StaticMeshActor_54, StaticMeshActor_55, StaticMeshActor_56, StaticMeshActor_57, StaticMeshActor_58, StaticMeshActor_59, StaticMeshActor_6, StaticMeshActor_60, StaticMeshActor_61, StaticMeshActor_62, StaticMeshActor_63, StaticMeshActor_64, StaticMeshActor_65, StaticMeshActor_66, StaticMeshActor_67, StaticMeshActor_68, StaticMeshActor_69, StaticMeshActor_7, StaticMeshActor_70, StaticMeshActor_71, StaticMeshActor_72, StaticMeshActor_73, StaticMeshActor_74, StaticMeshActor_75, StaticMeshActor_76, StaticMeshActor_77, StaticMeshActor_78, StaticMeshActor_79, StaticMeshActor_8, StaticMeshActor_80, StaticMeshActor_81, StaticMeshActor_82, StaticMeshActor_83, StaticMeshActor_84, StaticMeshActor_85, StaticMeshActor_86, StaticMeshActor_87, StaticMeshActor_88, StaticMeshActor_89, StaticMeshActor_9, StaticMeshActor_90, StaticMeshActor_91, StaticMeshActor_92, StaticMeshActor_93, StaticMeshActor_94, StaticMeshActor_95, StaticMeshActor_96, StaticMeshActor_97, StaticMeshActor_98, StaticMeshActor_99
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Group_1142_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Group_1142_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Group_1142_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Group_1142_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Group_1142_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Group_1142 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_72 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_77 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_71 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_70 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_76 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_75 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_74 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_68 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_67 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_73 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_66 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_65 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_72 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_64 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_71 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_70 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_63 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_62 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_60 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_68 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_67 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_66 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_58 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_65 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_57 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_64 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_56 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_63 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_62 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_54 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_60 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_52 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_58 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_57 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_56 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_54 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_50 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_52 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_50 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_48 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_48 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_47 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_47 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_46 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_44 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_46 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_43 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_42 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_44 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_40 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_43 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_42 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_38 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_40 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_36 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_38 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_36 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_34 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_34 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_32 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_30 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_32 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_30 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_28 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_28 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_26 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_26 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_24 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_24 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_22 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_22 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_20 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_20 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_18 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_18 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_16 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_16 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Scaffolding_01 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19518_SCF_STR_L1_RF: child Component_13290 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    replaced 19518_SCF_STR_L1_RF (children kept: 155)
+[07:03:19] [INFO]    19520_SCF_GF_L1: detached 3 child(ren): Actor_10, Actor_8, Actor_9
+[07:03:19] [INFO]    19520_SCF_GF_L1: child SCF_STR_GF_L1_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19520_SCF_GF_L1: child SCF_STR_GF_L1_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19520_SCF_GF_L1: child SCF_STR_GF_L1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    replaced 19520_SCF_GF_L1 (children kept: 3)
+[07:03:19] [INFO]    19561_SCAFF_DEMO: detached 4 child(ren): Actor_12, Actor_13, Actor_14, Actor_15
+[07:03:19] [INFO]    19561_SCAFF_DEMO: child DEMO_GF_L1_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19561_SCAFF_DEMO: child DEMO_GF_L1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19561_SCAFF_DEMO: child DEMO_L1_RF_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    19561_SCAFF_DEMO: child DEMO_L1_RF mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:19] [INFO]    replaced 19561_SCAFF_DEMO (children kept: 4)
+[07:03:19] [INFO]    18974_BIRDCAGE_SCF: detached 536 child(ren): Actor_101, Actor_102, Actor_109, Actor_1091, Actor_110, Actor_111, Actor_112, Actor_113, Actor_114, Actor_115, Actor_1155, Actor_116, Actor_117, Actor_118, Actor_119, Actor_120, Actor_127, Actor_128, Actor_129, Actor_130, Actor_131, Actor_132, Actor_133, Actor_134, Actor_135, Actor_136, Actor_137, Actor_138, Actor_139, Actor_140, Actor_141, Actor_142, Actor_143, Actor_144, Actor_145, Actor_146, Actor_1462, Actor_147, Actor_148, Actor_149, Actor_150, Actor_151, Actor_152, Actor_153, Actor_154, Actor_155, Actor_156, Actor_157, Actor_158, Actor_159, Actor_160, Actor_161, Actor_162, Actor_163, Actor_164, Actor_165, Actor_166, Actor_167, Actor_168, Actor_169, Actor_17, Actor_170, Actor_171, Actor_172, Actor_173, Actor_174, Actor_175, Actor_176, Actor_1769, Actor_177, Actor_178, Actor_179, Actor_18, Actor_180, Actor_181, Actor_182, Actor_183, Actor_184, Actor_185, Actor_186, Actor_187, Actor_188, Actor_189, Actor_19, Actor_190, Actor_191, Actor_192, Actor_193, Actor_194, Actor_195, Actor_196, Actor_197, Actor_198, Actor_199, Actor_200, Actor_201, Actor_202, Actor_203, Actor_204, Actor_205, Actor_2076, Actor_2077, Actor_2078, Actor_2079, Actor_2080, Actor_212, Actor_213, Actor_214, Actor_215, Actor_216, Actor_217, Actor_218, Actor_219, Actor_220, Actor_221, Actor_222, Actor_223, Actor_224, Actor_225, Actor_226, Actor_227, Actor_228, Actor_229, Actor_230, Actor_231, Actor_232, Actor_233, Actor_234, Actor_235, Actor_236, Actor_237, Actor_2387, Actor_244, Actor_248, Actor_249, Actor_250, Actor_251, Actor_252, Actor_253, Actor_257, Actor_26, Actor_261, Actor_265, Actor_269, Actor_2694, Actor_273, Actor_277, Actor_281, Actor_285, Actor_289, Actor_293, Actor_297, Actor_3001, Actor_301, Actor_305, Actor_309, Actor_313, Actor_317, Actor_321, Actor_325, Actor_329, Actor_33, Actor_333, Actor_337, Actor_34, Actor_341, Actor_345, Actor_349, Actor_35, Actor_353, Actor_357, Actor_36, Actor_361, Actor_365, Actor_369, Actor_37, Actor_373, Actor_377, Actor_38, Actor_381, Actor_385, Actor_389, Actor_39, Actor_393, Actor_397, Actor_40, Actor_401, Actor_405, Actor_409, Actor_413, Actor_417, Actor_421, Actor_425, Actor_429, Actor_433, Actor_437, Actor_441, Actor_445, Actor_449, Actor_453, Actor_457, Actor_461, Actor_465, Actor_469, Actor_47, Actor_473, Actor_477, Actor_481, Actor_485, Actor_489, Actor_493, Actor_497, Actor_501, Actor_505, Actor_509, Actor_513, Actor_517, Actor_521, Actor_525, Actor_529, Actor_533, Actor_537, Actor_54, Actor_541, Actor_545, Actor_549, Actor_55, Actor_553, Actor_557, Actor_56, Actor_561, Actor_565, Actor_569, Actor_573, Actor_577, Actor_581, Actor_585, Actor_589, Actor_593, Actor_597, Actor_601, Actor_605, Actor_609, Actor_613, Actor_617, Actor_618, Actor_622, Actor_626, Actor_63, Actor_630, Actor_634, Actor_638, Actor_64, Actor_647, Actor_65, Actor_651, Actor_655, Actor_659, Actor_66, Actor_663, Actor_667, Actor_668, Actor_672, Actor_681, Actor_685, Actor_694, Actor_698, Actor_702, Actor_706, Actor_710, Actor_714, Actor_718, Actor_722, Actor_726, Actor_73, Actor_730, Actor_734, Actor_738, Actor_74, Actor_742, Actor_75, Actor_751, Actor_755, Actor_759, Actor_763, Actor_767, Actor_771, Actor_775, Actor_779, Actor_783, Actor_784, Actor_82, Actor_83, Actor_84, Actor_85, Actor_86, Actor_87, Actor_88, Actor_89, Actor_90, Actor_91, Actor_92, Actor_93, Actor_94, StaticMeshActor_1388, StaticMeshActor_1389, StaticMeshActor_1390, StaticMeshActor_1391, StaticMeshActor_1392, StaticMeshActor_1393, StaticMeshActor_1397, StaticMeshActor_1398, StaticMeshActor_1399, StaticMeshActor_1400, StaticMeshActor_1401, StaticMeshActor_1405, StaticMeshActor_1406, StaticMeshActor_1407, StaticMeshActor_1411, StaticMeshActor_1412, StaticMeshActor_1413, StaticMeshActor_1414, StaticMeshActor_1415, StaticMeshActor_1416, StaticMeshActor_1420, StaticMeshActor_1427, StaticMeshActor_1428, StaticMeshActor_1429, StaticMeshActor_1430, StaticMeshActor_1431, StaticMeshActor_1432, StaticMeshActor_1433, StaticMeshActor_1434, StaticMeshActor_1435, StaticMeshActor_1436, StaticMeshActor_1437, StaticMeshActor_1438, StaticMeshActor_1439, StaticMeshActor_1440, StaticMeshActor_1441, StaticMeshActor_1442, StaticMeshActor_1443, StaticMeshActor_1444, StaticMeshActor_1445, StaticMeshActor_1446, StaticMeshActor_1447, StaticMeshActor_1448, StaticMeshActor_1449, StaticMeshActor_1450, StaticMeshActor_1451, StaticMeshActor_1452, StaticMeshActor_1453, StaticMeshActor_1454, StaticMeshActor_1455, StaticMeshActor_1456, StaticMeshActor_1457, StaticMeshActor_1458, StaticMeshActor_1459, StaticMeshActor_1460, StaticMeshActor_1461, StaticMeshActor_1462, StaticMeshActor_1463, StaticMeshActor_1464, StaticMeshActor_1465, StaticMeshActor_1466, StaticMeshActor_1476, StaticMeshActor_1480, StaticMeshActor_1481, StaticMeshActor_1482, StaticMeshActor_1516, StaticMeshActor_1520, StaticMeshActor_1521, StaticMeshActor_1522, StaticMeshActor_1535, StaticMeshActor_1551, StaticMeshActor_1564, StaticMeshActor_1571, StaticMeshActor_1572, StaticMeshActor_1573, StaticMeshActor_1574, StaticMeshActor_1578, StaticMeshActor_1579, StaticMeshActor_1601, StaticMeshActor_1605, StaticMeshActor_1606, StaticMeshActor_1607, StaticMeshActor_1608, StaticMeshActor_1612, StaticMeshActor_1613, StaticMeshActor_1626, StaticMeshActor_1627, StaticMeshActor_1628, StaticMeshActor_1629, StaticMeshActor_1630, StaticMeshActor_1631, StaticMeshActor_1632, StaticMeshActor_1633, StaticMeshActor_1634, StaticMeshActor_1635, StaticMeshActor_1636, StaticMeshActor_1637, StaticMeshActor_1638, StaticMeshActor_1639, StaticMeshActor_1640, StaticMeshActor_1641, StaticMeshActor_1642, StaticMeshActor_1643, StaticMeshActor_1644, StaticMeshActor_1645, StaticMeshActor_1646, StaticMeshActor_1647, StaticMeshActor_1648, StaticMeshActor_1649, StaticMeshActor_1650, StaticMeshActor_1651, StaticMeshActor_1652, StaticMeshActor_1653, StaticMeshActor_1654, StaticMeshActor_1655, StaticMeshActor_1656, StaticMeshActor_1657, StaticMeshActor_1658, StaticMeshActor_1659, StaticMeshActor_1660, StaticMeshActor_1661, StaticMeshActor_1662, StaticMeshActor_1663, StaticMeshActor_1664, StaticMeshActor_1668, StaticMeshActor_1669, StaticMeshActor_1670, StaticMeshActor_1671, StaticMeshActor_1672, StaticMeshActor_1673, StaticMeshActor_1674, StaticMeshActor_1675, StaticMeshActor_1676, StaticMeshActor_1677, StaticMeshActor_1678, StaticMeshActor_1679, StaticMeshActor_1680, StaticMeshActor_1681, StaticMeshActor_1682, StaticMeshActor_1683, StaticMeshActor_1687, StaticMeshActor_1688, StaticMeshActor_1689, StaticMeshActor_1690, StaticMeshActor_1691, StaticMeshActor_1692, StaticMeshActor_1693, StaticMeshActor_1694, StaticMeshActor_1695, StaticMeshActor_1696, StaticMeshActor_1697, StaticMeshActor_1698, StaticMeshActor_1699, StaticMeshActor_1715, StaticMeshActor_1716, StaticMeshActor_1717, StaticMeshActor_1724, StaticMeshActor_1725, StaticMeshActor_1726, StaticMeshActor_1730, StaticMeshActor_1731, StaticMeshActor_1732, StaticMeshActor_1748, StaticMeshActor_1749, StaticMeshActor_1750, StaticMeshActor_1754, StaticMeshActor_1758, StaticMeshActor_1773, StaticMeshActor_1777, StaticMeshActor_1781, StaticMeshActor_1782, StaticMeshActor_1783, StaticMeshActor_1784, StaticMeshActor_1785, StaticMeshActor_1789, StaticMeshActor_1796, StaticMeshActor_1797, StaticMeshActor_1801, StaticMeshActor_1814, StaticMeshActor_1815, StaticMeshActor_1816, StaticMeshActor_1823, StaticMeshActor_1830, StaticMeshActor_1831, StaticMeshActor_1832, StaticMeshActor_1836, StaticMeshActor_1837, StaticMeshActor_1838, StaticMeshActor_1839, StaticMeshActor_1840, StaticMeshActor_1841, StaticMeshActor_1842, StaticMeshActor_1855, StaticMeshActor_1859, StaticMeshActor_1863, StaticMeshActor_1881, StaticMeshActor_1893, StaticMeshActor_1894, StaticMeshActor_1904, StaticMeshActor_1917, StaticMeshActor_1918, StaticMeshActor_1919, StaticMeshActor_1944, StaticMeshActor_1951, StaticMeshActor_1958, StaticMeshActor_1977, StaticMeshActor_2014, StaticMeshActor_2087, StaticMeshActor_2088, StaticMeshActor_2095, StaticMeshActor_2102, StaticMeshActor_2139, StaticMeshActor_2182, StaticMeshActor_2261, StaticMeshActor_2286, StaticMeshActor_2461, StaticMeshActor_2480, StaticMeshActor_2481, StaticMeshActor_2485, StaticMeshActor_2534, StaticMeshActor_2642, StaticMeshActor_2661, StaticMeshActor_2668, StaticMeshActor_2669, StaticMeshActor_2700, StaticMeshActor_2743, StaticMeshActor_2747, StaticMeshActor_3639, StaticMeshActor_3640, StaticMeshActor_3641, StaticMeshActor_3642, StaticMeshActor_3643
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1443_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1443_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1443_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1443 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1442 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1441_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1441_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1441_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1441_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1441_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1444 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1201 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Group_1441 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_165 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_71 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_60 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_70 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_58 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_68 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Scaffold_clamp_fixed_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_56 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_54 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_52 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_66 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_65 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_50 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_64 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_63 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Scaffold_clamp_fixed_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Scaffold_clamp_fixed_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child tangga_3m_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_46 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_58 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_57 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_44 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Scaffold_clamp_fixed mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_54 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_42 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_163 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_52 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_40 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_268 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_50 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_48 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_47 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_46 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_38 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_44 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_43 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_36 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_42 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_34 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_40 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_38 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_32 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_36 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_30 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_34 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_32 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_30 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_28 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_26 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_28 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_26 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_24 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_24 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_22 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_22 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_20 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_20 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_18 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_18 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_16 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_16 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_B mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child fixe_escalier_layher_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_185 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_184 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_77 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_75 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_73 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_183 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Clamp_half_A mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_182 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_181 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_641 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child tangga_3m mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_161 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_159 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_180 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_179 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_178 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_157 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_155 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_153 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_71 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_177 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_176 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_175 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_174 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_173 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_172 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_171 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_170 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_169 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child fixe_escalier_layher mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_151 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_168 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_67 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_167 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_166 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_165 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_149 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_147 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_164 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_163 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_162 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_65 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_63 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KEMB mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_161 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_145 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_160 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_159 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_158 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_157 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_156 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_143 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_155 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_141 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_139 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_154 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_137 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_153 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_152 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_151 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_135 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_133 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_131 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_129 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_150 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_149 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_148 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_147 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_146 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_145 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_144 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_143 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_142 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_127 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_125 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_123 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_121 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_141 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_140 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_139 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_138 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_137 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_136 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_135 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_119 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_134 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_133 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_132 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_131 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_130 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_129 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KPT2_20 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_128 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_127 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_126 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_125 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_57 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_124 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_123 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_122 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_121 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_120 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_119 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_118 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_117 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_116 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_115 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_114 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_113 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_112 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_111 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_110 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_109 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_108 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_107 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_106 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_105 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_104 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_103 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_102 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_101 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_100 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_99 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_98 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_97 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_96 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_95 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_94 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_93 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_92 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_91 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_90 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_89 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_88 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_87 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_86 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_117 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_115 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_85 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_84 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_113 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_83 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_82 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_81 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_80 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_111 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_79 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_109 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_107 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_105 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_103 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_78 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_77 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_101 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_76 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_75 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_74 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_73 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_99 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_72 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_97 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_95 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_71 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_93 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_91 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_89 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_87 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_85 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_70 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_47 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_83 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_81 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_68 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_67 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_43 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_66 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_79 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_77 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_75 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_73 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_71 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_65 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_64 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_63 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_62 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_67 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_65 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_63 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_60 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_58 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_57 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_56 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_54 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_52 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_50 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_48 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_47 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_46 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_44 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_43 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_42 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_40 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_38 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_36 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_34 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_32 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_30 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_28 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_26 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_24 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_22 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_61 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_59 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_20 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_18 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_16 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_57 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_14 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_12 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_55 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child Component_266 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_53 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_51 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_49 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_47 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_45 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_10 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_43 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_41 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_39 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_37 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_35 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_33 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_31 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_8 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_29 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_27 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC2_22 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_25 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_69 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_23 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_21 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_19 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_17 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_15 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_13 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_11 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_9 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_7 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_5 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_6 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child poteau_3_50 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    18974_BIRDCAGE_SCF: child KLC5_72 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:20] [INFO]    replaced 18974_BIRDCAGE_SCF (children kept: 536)
+[07:03:24] [INFO] Saved /Game/Maps/LV_SCAFFOLD
+[07:03:25] [INFO] CONTEXT: 0 actor(s) to replace, 0 skipped
+[07:03:25] [INFO] LV_ARCH: 23 actor(s) to replace, 7 skipped
+[07:03:25] [INFO]    skip 2_L0_FACADE: ID 2 not in Data Table
+[07:03:25] [INFO]    skip 2_L1_FACADE: ID 2 not in Data Table
+[07:03:25] [INFO]    skip 2_LR_NEW: ID 2 not in Data Table
+[07:03:25] [INFO]    skip 18405_FCD_RMN_GF_Z4_SOUTH_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:25] [INFO]    skip 18989_NEW_LR_Z4_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:25] [INFO]    skip 18981_NEW_LR_Z2_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:25] [INFO]    skip 18993_NEW_LR_Z3_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:25] [INFO]    match 18462_FCD_RMN_GF_Z3_SOUTH (Actor_1)
+[07:03:25] [INFO]    match 18405_FCD_RMN_GF_Z4_SOUTH (Actor_2)
+[07:03:25] [INFO]    match 18453_FCD_RMN_GF_Z3_EAST (Actor_3)
+[07:03:25] [INFO]    match 18404_FCD_RMN_GF_Z4_WEST (Actor_4)
+[07:03:25] [INFO]    match 18414_FCD_RMN_GF_Z1_NORTH (Actor_5)
+[07:03:25] [INFO]    match 18422_FCD_RMN_GF_Z1_WEST (Actor_6)
+[07:03:25] [INFO]    match 18422_FCD_RMN_Z1_L1_WEST (Actor_8)
+[07:03:25] [INFO]    match 18414_FCD_RMN_Z1_L1_NORTH (Actor_9)
+[07:03:25] [INFO]    match 18404_FCD_RMN_Z4_L1_WEST (Actor_10)
+[07:03:25] [INFO]    match 18405_FCD_RMN_Z4_L1_SOUTH (Actor_11)
+[07:03:25] [INFO]    match 19113_FCD_INI_Z3_L1_NOR (Actor_12)
+[07:03:25] [INFO]    match 19106_FCD_INI_Z3_L1_WEST (Actor_13)
+[07:03:25] [INFO]    match 19122_FCD_INI_Z3_L1_SOU_EAST (Actor_14)
+[07:03:25] [INFO]    match 18453_FCD_RMN_Z3_L1_EAST (Actor_15)
+[07:03:25] [INFO]    match 18462_FCD_RMN_Z3_L1_SOU (Actor_16)
+[07:03:25] [INFO]    match 18473_FCD_RMN_Z2_EAST (Actor_17)
+[07:03:25] [INFO]    match 16571_NEW_LR_PLANT (Actor_19)
+[07:03:25] [INFO]    match 16983_NEW_LR_SOLAR (Actor_20)
+[07:03:25] [INFO]    match 18989_NEW_LR_Z4 (Actor_21)
+[07:03:25] [INFO]    match 18980_NEW_LR_Z3_LOW (Actor_22)
+[07:03:25] [INFO]    match 18981_NEW_LR_Z2 (Actor_23)
+[07:03:25] [INFO]    match 18993_NEW_LR_Z3 (Actor_24)
+[07:03:25] [INFO]    match 18985_NEW_LR_Z1 (Actor_25)
+[07:03:25] [INFO]    18462_FCD_RMN_GF_Z3_SOUTH: detached 1 child(ren): StaticMeshActor_0
+[07:03:25] [INFO]    18462_FCD_RMN_GF_Z3_SOUTH: child FCD_RMN_GF_Z3_SOUTH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18462_FCD_RMN_GF_Z3_SOUTH (children kept: 1)
+[07:03:25] [INFO]    18405_FCD_RMN_GF_Z4_SOUTH: detached 2 child(ren): StaticMeshActor_1, StaticMeshActor_2
+[07:03:25] [INFO]    18405_FCD_RMN_GF_Z4_SOUTH: child FCD_RMN_GF_Z4_SOUTH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    18405_FCD_RMN_GF_Z4_SOUTH: child 18405_FCD_RMN_GF_Z4_SOUTH_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18405_FCD_RMN_GF_Z4_SOUTH (children kept: 2)
+[07:03:25] [INFO]    18453_FCD_RMN_GF_Z3_EAST: detached 1 child(ren): StaticMeshActor_3
+[07:03:25] [INFO]    18453_FCD_RMN_GF_Z3_EAST: child FCD_RMN_GF_Z3_EAST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18453_FCD_RMN_GF_Z3_EAST (children kept: 1)
+[07:03:25] [INFO]    18404_FCD_RMN_GF_Z4_WEST: detached 1 child(ren): StaticMeshActor_4
+[07:03:25] [INFO]    18404_FCD_RMN_GF_Z4_WEST: child FCD_RMN_GF_Z4_WEST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18404_FCD_RMN_GF_Z4_WEST (children kept: 1)
+[07:03:25] [INFO]    18414_FCD_RMN_GF_Z1_NORTH: detached 1 child(ren): StaticMeshActor_5
+[07:03:25] [INFO]    18414_FCD_RMN_GF_Z1_NORTH: child FCD_RMN_GF_Z1_NORTH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18414_FCD_RMN_GF_Z1_NORTH (children kept: 1)
+[07:03:25] [INFO]    18422_FCD_RMN_GF_Z1_WEST: detached 1 child(ren): StaticMeshActor_6
+[07:03:25] [INFO]    18422_FCD_RMN_GF_Z1_WEST: child FCD_RMN_GF_Z1_WEST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18422_FCD_RMN_GF_Z1_WEST (children kept: 1)
+[07:03:25] [INFO]    18422_FCD_RMN_Z1_L1_WEST: detached 1 child(ren): StaticMeshActor_7
+[07:03:25] [INFO]    18422_FCD_RMN_Z1_L1_WEST: child FCD_RMN_Z1_L1_WEST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18422_FCD_RMN_Z1_L1_WEST (children kept: 1)
+[07:03:25] [INFO]    18414_FCD_RMN_Z1_L1_NORTH: detached 1 child(ren): StaticMeshActor_8
+[07:03:25] [INFO]    18414_FCD_RMN_Z1_L1_NORTH: child FCD_RMN_Z1_L1_NORTH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:25] [INFO]    replaced 18414_FCD_RMN_Z1_L1_NORTH (children kept: 1)
+[07:03:25] [INFO]    18404_FCD_RMN_Z4_L1_WEST: detached 1 child(ren): StaticMeshActor_9
+[07:03:26] [INFO]    18404_FCD_RMN_Z4_L1_WEST: child FCD_RMN_Z4_L1_WEST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18404_FCD_RMN_Z4_L1_WEST (children kept: 1)
+[07:03:26] [INFO]    18405_FCD_RMN_Z4_L1_SOUTH: detached 1 child(ren): StaticMeshActor_10
+[07:03:26] [INFO]    18405_FCD_RMN_Z4_L1_SOUTH: child FCD_RMN_Z4_L1_SOUTH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18405_FCD_RMN_Z4_L1_SOUTH (children kept: 1)
+[07:03:26] [INFO]    19113_FCD_INI_Z3_L1_NOR: detached 1 child(ren): StaticMeshActor_11
+[07:03:26] [INFO]    19113_FCD_INI_Z3_L1_NOR: child FCD_INI_Z3_L1_NOR mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 19113_FCD_INI_Z3_L1_NOR (children kept: 1)
+[07:03:26] [INFO]    19106_FCD_INI_Z3_L1_WEST: detached 1 child(ren): StaticMeshActor_12
+[07:03:26] [INFO]    19106_FCD_INI_Z3_L1_WEST: child FCD_INI_Z3_L1_WEST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 19106_FCD_INI_Z3_L1_WEST (children kept: 1)
+[07:03:26] [INFO]    19122_FCD_INI_Z3_L1_SOU_EAST: detached 1 child(ren): StaticMeshActor_13
+[07:03:26] [INFO]    19122_FCD_INI_Z3_L1_SOU_EAST: child FCD_INI_Z3_L1_SOU_EAST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 19122_FCD_INI_Z3_L1_SOU_EAST (children kept: 1)
+[07:03:26] [INFO]    18453_FCD_RMN_Z3_L1_EAST: detached 1 child(ren): StaticMeshActor_14
+[07:03:26] [INFO]    18453_FCD_RMN_Z3_L1_EAST: child FCD_RMN_Z3_L1_EAST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18453_FCD_RMN_Z3_L1_EAST (children kept: 1)
+[07:03:26] [INFO]    18462_FCD_RMN_Z3_L1_SOU: detached 1 child(ren): StaticMeshActor_15
+[07:03:26] [INFO]    18462_FCD_RMN_Z3_L1_SOU: child FCD_RMN_Z3_L1_SOU mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18462_FCD_RMN_Z3_L1_SOU (children kept: 1)
+[07:03:26] [INFO]    18473_FCD_RMN_Z2_EAST: detached 1 child(ren): StaticMeshActor_16
+[07:03:26] [INFO]    18473_FCD_RMN_Z2_EAST: child FCD_RMN_Z2_EAST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18473_FCD_RMN_Z2_EAST (children kept: 1)
+[07:03:26] [INFO]    16571_NEW_LR_PLANT: detached 1 child(ren): StaticMeshActor_17
+[07:03:26] [INFO]    16571_NEW_LR_PLANT: child NEW_LR_PLANT mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 16571_NEW_LR_PLANT (children kept: 1)
+[07:03:26] [INFO]    16983_NEW_LR_SOLAR: detached 1 child(ren): StaticMeshActor_18
+[07:03:26] [INFO]    16983_NEW_LR_SOLAR: child NEW_LR_SOLAR mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 16983_NEW_LR_SOLAR (children kept: 1)
+[07:03:26] [INFO]    18989_NEW_LR_Z4: detached 2 child(ren): StaticMeshActor_19, StaticMeshActor_20
+[07:03:26] [INFO]    18989_NEW_LR_Z4: child NEW_LR_Z4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    18989_NEW_LR_Z4: child 18989_NEW_LR_Z4_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18989_NEW_LR_Z4 (children kept: 2)
+[07:03:26] [INFO]    18980_NEW_LR_Z3_LOW: detached 1 child(ren): StaticMeshActor_21
+[07:03:26] [INFO]    18980_NEW_LR_Z3_LOW: child NEW_LR_Z3_LOW mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18980_NEW_LR_Z3_LOW (children kept: 1)
+[07:03:26] [INFO]    18981_NEW_LR_Z2: detached 2 child(ren): StaticMeshActor_22, StaticMeshActor_23
+[07:03:26] [INFO]    18981_NEW_LR_Z2: child NEW_LR_Z2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    18981_NEW_LR_Z2: child 18981_NEW_LR_Z2_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18981_NEW_LR_Z2 (children kept: 2)
+[07:03:26] [INFO]    18993_NEW_LR_Z3: detached 2 child(ren): StaticMeshActor_24, StaticMeshActor_25
+[07:03:26] [INFO]    18993_NEW_LR_Z3: child NEW_LR_Z3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    18993_NEW_LR_Z3: child 18993_NEW_LR_Z3_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18993_NEW_LR_Z3 (children kept: 2)
+[07:03:26] [INFO]    18985_NEW_LR_Z1: detached 1 child(ren): StaticMeshActor_26
+[07:03:26] [INFO]    18985_NEW_LR_Z1: child NEW_LR_Z1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:26] [INFO]    replaced 18985_NEW_LR_Z1 (children kept: 1)
+[07:03:27] [INFO] Saved /Game/Maps/LV_ARCH
+[07:03:27] [INFO] LV_EXISTING_LANDS: 0 actor(s) to replace, 0 skipped
+[07:03:27] [INFO] LV_EXCA: 1 actor(s) to replace, 0 skipped
+[07:03:27] [INFO]    match 16306_BULK_EARTHWORKS (Actor_0)
+[07:03:27] [INFO]    16306_BULK_EARTHWORKS: detached 2 child(ren): StaticMeshActor_4, StaticMeshActor_5
+[07:03:27] [INFO]    16306_BULK_EARTHWORKS: child DIRT_EX_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:27] [INFO]    16306_BULK_EARTHWORKS: child Group_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:27] [INFO]    replaced 16306_BULK_EARTHWORKS (children kept: 2)
+[07:03:27] [INFO] Saved /Game/Maps/LV_EXCA
+[07:03:28] [INFO] LV_SITESETUP: 1 actor(s) to replace, 0 skipped
+[07:03:28] [INFO]    match 16018_SSTUP (Actor_0)
+[07:03:28] [INFO]    16018_SSTUP: detached 2 child(ren): Actor_1, Actor_331
+[07:03:28] [INFO]    16018_SSTUP: child SMP_CP1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:28] [INFO]    16018_SSTUP: child SMP mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:28] [INFO]    replaced 16018_SSTUP (children kept: 2)
+[07:03:28] [INFO] Saved /Game/Maps/LV_SITESETUP
+[07:03:28] [INFO] LV_EXTDM: 6 actor(s) to replace, 0 skipped
+[07:03:28] [INFO]    match 18281_LANDS_DEMO_MTL_EARLY (Actor_0)
+[07:03:28] [INFO]    match 18375_DEMO_EXTERNAL_AREAS (Actor_1)
+[07:03:28] [INFO]    match 18363_DEMO_MTL_L0_NORTH (Actor_6)
+[07:03:28] [INFO]    match 18313_DEMO_MTL_L0_EAST (Actor_7)
+[07:03:28] [INFO]    match 18301_DEMO_MTL_L1_EAST (Actor_8)
+[07:03:28] [INFO]    match 18351_DEMO_MTL_L1_WEST (Actor_9)
+[07:03:28] [INFO]    18281_LANDS_DEMO_MTL_EARLY: detached 1 child(ren): StaticMeshActor_1
+[07:03:29] [INFO]    18281_LANDS_DEMO_MTL_EARLY: child LANDS_DEMO_MTL_EARLY mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18281_LANDS_DEMO_MTL_EARLY (children kept: 1)
+[07:03:29] [INFO]    18375_DEMO_EXTERNAL_AREAS: detached 2 child(ren): Actor_2, Actor_4
+[07:03:29] [INFO]    18375_DEMO_EXTERNAL_AREAS: child LANDS_DEMO_MTL_EXTERNAL mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    18375_DEMO_EXTERNAL_AREAS: child LANDS_DEMO_MTL_CARPARK_1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18375_DEMO_EXTERNAL_AREAS (children kept: 2)
+[07:03:29] [INFO]    18363_DEMO_MTL_L0_NORTH: detached 1 child(ren): StaticMeshActor_70
+[07:03:29] [INFO]    18363_DEMO_MTL_L0_NORTH: child DEMO_MTL_L0_NORTH mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18363_DEMO_MTL_L0_NORTH (children kept: 1)
+[07:03:29] [INFO]    18313_DEMO_MTL_L0_EAST: detached 1 child(ren): StaticMeshActor_71
+[07:03:29] [INFO]    18313_DEMO_MTL_L0_EAST: child DEMO_MTL_L0_EAST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18313_DEMO_MTL_L0_EAST (children kept: 1)
+[07:03:29] [INFO]    18301_DEMO_MTL_L1_EAST: detached 1 child(ren): StaticMeshActor_72
+[07:03:29] [INFO]    18301_DEMO_MTL_L1_EAST: child DEMO_MTL_L1_EAST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18301_DEMO_MTL_L1_EAST (children kept: 1)
+[07:03:29] [INFO]    18351_DEMO_MTL_L1_WEST: detached 1 child(ren): StaticMeshActor_73
+[07:03:29] [INFO]    18351_DEMO_MTL_L1_WEST: child DEMO_MTL_L1_WEST mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18351_DEMO_MTL_L1_WEST (children kept: 1)
+[07:03:29] [INFO] Saved /Game/Maps/LV_EXTDM
+[07:03:29] [INFO] LV_STRUC: 35 actor(s) to replace, 1 skipped
+[07:03:29] [INFO]    skip 17368_L1_SLAB_P2_2: class StaticMeshActor (only plain Actor is replaced)
+[07:03:29] [INFO]    match 18969_NEW_RF_Z4_SEC (Actor_6)
+[07:03:29] [INFO]    match 18965_NEW_RF_Z3_UP_SEC (Actor_7)
+[07:03:29] [INFO]    match 19045_L2_STAIR (Actor_12)
+[07:03:29] [INFO]    match 19041_L2_RF_SLAB (Actor_13)
+[07:03:29] [INFO]    match 18948_NEW_RF_Z1_SEC (Actor_14)
+[07:03:29] [INFO]    match 18951_NEW_RF_Z2_SEC (Actor_15)
+[07:03:29] [INFO]    match 19513_L2_RF_COL (Actor_16)
+[07:03:29] [INFO]    match 18949_NEW_RF_Z1_PRI (Actor_17)
+[07:03:29] [INFO]    match 18952_NEW_RF_Z2_PRI (Actor_18)
+[07:03:29] [INFO]    match 18961_NEW_RF_Z3_LOW_SEC (Actor_19)
+[07:03:29] [INFO]    match 18962_NEW_RF_Z3_LOW_PRI (Actor_20)
+[07:03:29] [INFO]    match 18970_NEW_RF_Z4_PRI (Actor_21)
+[07:03:29] [INFO]    match 18964_NEW_RF_Z3_UP_PRI (Actor_22)
+[07:03:29] [INFO]    match 16311_PILE_Z1 (Actor_36)
+[07:03:29] [INFO]    match 17909_PILE_Z2 (Actor_37)
+[07:03:29] [INFO]    match 17911_PILE_Z4 (Actor_38)
+[07:03:29] [INFO]    match 17910_PILE_Z3 (Actor_39)
+[07:03:29] [INFO]    match 17368_L1_SLAB_P2 (Actor_1)
+[07:03:29] [INFO]    match 17362_L1_SLAB_P1 (Actor_2)
+[07:03:29] [INFO]    match 17731_L1_P2_WALL (Actor_3)
+[07:03:29] [INFO]    match 17275_L1_P1_WALL (Actor_5)
+[07:03:29] [INFO]    match 18957_NEW_RF_Z3_MEZ_COL (Actor_9)
+[07:03:29] [INFO]    match 18956_NEW_RF_Z3_MEZ_BEAM (Actor_10)
+[07:03:29] [INFO]    match 19250_GF_WALL_P4 (Actor_24)
+[07:03:29] [INFO]    match 17228_GF_WALL_P1 (Actor_25)
+[07:03:29] [INFO]    match 17235_GF_WALL_P2 (Actor_26)
+[07:03:29] [INFO]    match 19249_GF_WALL_P3 (Actor_27)
+[07:03:29] [INFO]    match 17344_GF_P4 (Actor_28)
+[07:03:29] [INFO]    match 17231_GF_P2 (Actor_29)
+[07:03:29] [INFO]    match 17224_GF_P1 (Actor_30)
+[07:03:29] [INFO]    match 17335_GF_P3 (Actor_31)
+[07:03:29] [INFO]    match 18923_P1_LIFTPID (Actor_32)
+[07:03:29] [INFO]    match 17739_STAIR_3 (Actor_33)
+[07:03:29] [INFO]    match 17714_STAIR_1 (Actor_34)
+[07:03:29] [INFO]    match 18945_STAIR_2 (Actor_35)
+[07:03:29] [INFO]    18969_NEW_RF_Z4_SEC: detached 1 child(ren): StaticMeshActor_13
+[07:03:29] [INFO]    18969_NEW_RF_Z4_SEC: child NEW_RF_Z4_SEC mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18969_NEW_RF_Z4_SEC (children kept: 1)
+[07:03:29] [INFO]    18965_NEW_RF_Z3_UP_SEC: detached 1 child(ren): StaticMeshActor_14
+[07:03:29] [INFO]    18965_NEW_RF_Z3_UP_SEC: child NEW_RF_Z3_UP_SEC mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 18965_NEW_RF_Z3_UP_SEC (children kept: 1)
+[07:03:29] [INFO]    19045_L2_STAIR: detached 1 child(ren): StaticMeshActor_18
+[07:03:29] [INFO]    19045_L2_STAIR: child L2_STAIR mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:29] [INFO]    replaced 19045_L2_STAIR (children kept: 1)
+[07:03:29] [INFO]    19041_L2_RF_SLAB: detached 2 child(ren): StaticMeshActor_19, StaticMeshActor_20
+[07:03:30] [INFO]    19041_L2_RF_SLAB: child L2_RF_SLAB mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    19041_L2_RF_SLAB: child L2_RF_GRD mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 19041_L2_RF_SLAB (children kept: 2)
+[07:03:30] [INFO]    18948_NEW_RF_Z1_SEC: detached 1 child(ren): StaticMeshActor_21
+[07:03:30] [INFO]    18948_NEW_RF_Z1_SEC: child NEW_RF_Z1_SEC mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18948_NEW_RF_Z1_SEC (children kept: 1)
+[07:03:30] [INFO]    18951_NEW_RF_Z2_SEC: detached 1 child(ren): StaticMeshActor_22
+[07:03:30] [INFO]    18951_NEW_RF_Z2_SEC: child NEW_RF_Z2_SEC mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18951_NEW_RF_Z2_SEC (children kept: 1)
+[07:03:30] [INFO]    19513_L2_RF_COL: detached 1 child(ren): StaticMeshActor_23
+[07:03:30] [INFO]    19513_L2_RF_COL: child L2_RF_COL mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 19513_L2_RF_COL (children kept: 1)
+[07:03:30] [INFO]    18949_NEW_RF_Z1_PRI: detached 1 child(ren): StaticMeshActor_24
+[07:03:30] [INFO]    18949_NEW_RF_Z1_PRI: child NEW_RF_Z1_PRI mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18949_NEW_RF_Z1_PRI (children kept: 1)
+[07:03:30] [INFO]    18952_NEW_RF_Z2_PRI: detached 1 child(ren): StaticMeshActor_25
+[07:03:30] [INFO]    18952_NEW_RF_Z2_PRI: child NEW_RF_Z2_PRI mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18952_NEW_RF_Z2_PRI (children kept: 1)
+[07:03:30] [INFO]    18961_NEW_RF_Z3_LOW_SEC: detached 1 child(ren): StaticMeshActor_26
+[07:03:30] [INFO]    18961_NEW_RF_Z3_LOW_SEC: child NEW_RF_Z3_LOW_SEC mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18961_NEW_RF_Z3_LOW_SEC (children kept: 1)
+[07:03:30] [INFO]    18962_NEW_RF_Z3_LOW_PRI: detached 1 child(ren): StaticMeshActor_27
+[07:03:30] [INFO]    18962_NEW_RF_Z3_LOW_PRI: child NEW_RF_Z3_LOW_PRI mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18962_NEW_RF_Z3_LOW_PRI (children kept: 1)
+[07:03:30] [INFO]    18970_NEW_RF_Z4_PRI: detached 1 child(ren): StaticMeshActor_28
+[07:03:30] [INFO]    18970_NEW_RF_Z4_PRI: child NEW_RF_Z4_PRI mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18970_NEW_RF_Z4_PRI (children kept: 1)
+[07:03:30] [INFO]    18964_NEW_RF_Z3_UP_PRI: detached 1 child(ren): StaticMeshActor_29
+[07:03:30] [INFO]    18964_NEW_RF_Z3_UP_PRI: child NEW_RF_Z3_UP_PRI mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 18964_NEW_RF_Z3_UP_PRI (children kept: 1)
+[07:03:30] [INFO]    16311_PILE_Z1: detached 1 child(ren): StaticMeshActor_48
+[07:03:30] [INFO]    16311_PILE_Z1: child PILE_Z1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 16311_PILE_Z1 (children kept: 1)
+[07:03:30] [INFO]    17909_PILE_Z2: detached 1 child(ren): StaticMeshActor_49
+[07:03:30] [INFO]    17909_PILE_Z2: child PILE_Z2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 17909_PILE_Z2 (children kept: 1)
+[07:03:30] [INFO]    17911_PILE_Z4: detached 1 child(ren): StaticMeshActor_50
+[07:03:30] [INFO]    17911_PILE_Z4: child PILE_Z4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 17911_PILE_Z4 (children kept: 1)
+[07:03:30] [INFO]    17910_PILE_Z3: detached 1 child(ren): StaticMeshActor_51
+[07:03:30] [INFO]    17910_PILE_Z3: child PILE_Z3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 17910_PILE_Z3 (children kept: 1)
+[07:03:30] [INFO]    17368_L1_SLAB_P2: detached 3 child(ren): StaticMeshActor_0, StaticMeshActor_1, StaticMeshActor_2
+[07:03:30] [INFO]    17368_L1_SLAB_P2: child L1_SLAB_P2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    17368_L1_SLAB_P2: child P2_GRD mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    17368_L1_SLAB_P2: child 17368_L1_SLAB_P2_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 17368_L1_SLAB_P2 (children kept: 3)
+[07:03:30] [INFO]    17362_L1_SLAB_P1: detached 2 child(ren): StaticMeshActor_3, StaticMeshActor_4
+[07:03:30] [INFO]    17362_L1_SLAB_P1: child L1_SLAB_P1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    17362_L1_SLAB_P1: child P1_GRD mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 17362_L1_SLAB_P1 (children kept: 2)
+[07:03:30] [INFO]    17731_L1_P2_WALL: detached 2 child(ren): Actor_4, StaticMeshActor_11
+[07:03:30] [INFO]    17731_L1_P2_WALL: child L1_WALL_P2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    17731_L1_P2_WALL: child L1_COL_P2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:30] [INFO]    replaced 17731_L1_P2_WALL (children kept: 2)
+[07:03:30] [INFO]    17275_L1_P1_WALL: detached 1 child(ren): StaticMeshActor_12
+[07:03:31] [INFO]    17275_L1_P1_WALL: child L1_WALL_P1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17275_L1_P1_WALL (children kept: 1)
+[07:03:31] [INFO]    18957_NEW_RF_Z3_MEZ_COL: detached 1 child(ren): StaticMeshActor_15
+[07:03:31] [INFO]    18957_NEW_RF_Z3_MEZ_COL: child NEW_RF_Z3_MEZ_COL mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 18957_NEW_RF_Z3_MEZ_COL (children kept: 1)
+[07:03:31] [INFO]    18956_NEW_RF_Z3_MEZ_BEAM: detached 1 child(ren): Actor_11
+[07:03:31] [INFO]    18956_NEW_RF_Z3_MEZ_BEAM: child NEW_RF_Z3_MEZ_BEAM mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 18956_NEW_RF_Z3_MEZ_BEAM (children kept: 1)
+[07:03:31] [INFO]    19250_GF_WALL_P4: detached 1 child(ren): StaticMeshActor_30
+[07:03:31] [INFO]    19250_GF_WALL_P4: child GF_WALL_P4 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 19250_GF_WALL_P4 (children kept: 1)
+[07:03:31] [INFO]    17228_GF_WALL_P1: detached 2 child(ren): StaticMeshActor_31, StaticMeshActor_32
+[07:03:31] [INFO]    17228_GF_WALL_P1: child GF_WALL_P1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    17228_GF_WALL_P1: child GF_COL_P1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17228_GF_WALL_P1 (children kept: 2)
+[07:03:31] [INFO]    17235_GF_WALL_P2: detached 2 child(ren): StaticMeshActor_33, StaticMeshActor_34
+[07:03:31] [INFO]    17235_GF_WALL_P2: child GF_WALL_P2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    17235_GF_WALL_P2: child GF_COL_P2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17235_GF_WALL_P2 (children kept: 2)
+[07:03:31] [INFO]    19249_GF_WALL_P3: detached 1 child(ren): StaticMeshActor_35
+[07:03:31] [INFO]    19249_GF_WALL_P3: child GF_WALL_P3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 19249_GF_WALL_P3 (children kept: 1)
+[07:03:31] [INFO]    17344_GF_P4: detached 2 child(ren): StaticMeshActor_36, StaticMeshActor_37
+[07:03:31] [INFO]    17344_GF_P4: child P4_SLAB mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    17344_GF_P4: child P4_FOUND mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17344_GF_P4 (children kept: 2)
+[07:03:31] [INFO]    17231_GF_P2: detached 2 child(ren): StaticMeshActor_38, StaticMeshActor_39
+[07:03:31] [INFO]    17231_GF_P2: child P2_SLAB mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    17231_GF_P2: child P2_FOUND mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17231_GF_P2 (children kept: 2)
+[07:03:31] [INFO]    17224_GF_P1: detached 2 child(ren): StaticMeshActor_40, StaticMeshActor_41
+[07:03:31] [INFO]    17224_GF_P1: child P1_SLAB mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    17224_GF_P1: child P1_FOUND mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17224_GF_P1 (children kept: 2)
+[07:03:31] [INFO]    17335_GF_P3: detached 2 child(ren): StaticMeshActor_42, StaticMeshActor_43
+[07:03:31] [INFO]    17335_GF_P3: child P3_SLAB mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    17335_GF_P3: child P3_FOUND mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17335_GF_P3 (children kept: 2)
+[07:03:31] [INFO]    18923_P1_LIFTPID: detached 1 child(ren): StaticMeshActor_44
+[07:03:31] [INFO]    18923_P1_LIFTPID: child P1_LIFTPID mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 18923_P1_LIFTPID (children kept: 1)
+[07:03:31] [INFO]    17739_STAIR_3: detached 1 child(ren): StaticMeshActor_45
+[07:03:31] [INFO]    17739_STAIR_3: child STAIR_3 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17739_STAIR_3 (children kept: 1)
+[07:03:31] [INFO]    17714_STAIR_1: detached 1 child(ren): StaticMeshActor_46
+[07:03:31] [INFO]    17714_STAIR_1: child STAIR_1 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 17714_STAIR_1 (children kept: 1)
+[07:03:31] [INFO]    18945_STAIR_2: detached 1 child(ren): StaticMeshActor_47
+[07:03:31] [INFO]    18945_STAIR_2: child STAIR_2 mobility Static -> Movable (needed to attach under BP_Actor_Control_C)
+[07:03:31] [INFO]    replaced 18945_STAIR_2 (children kept: 1)
+[07:03:32] [INFO] Saved /Game/Maps/LV_STRUC
+[07:03:34] [INFO] Done. Replaced 77 actor(s).
+[07:03:34] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_04_assign_bp_actor_20261204_070313.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_04_assign_bp_actor_20261204_070313.json

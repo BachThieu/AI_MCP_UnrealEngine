@@ -1,0 +1,9 @@
+[07:13:17] [INFO] Starting step_06_setup_sequence (render), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[07:13:17] [INFO] Plan:
+[07:13:17] [INFO]   Sequence /Game/MainContent/Sequence/LS_L_Main_Render  30 fps, frames 0-150 (5.0 s)
+[07:13:17] [INFO]   Camera CAM_Building (spawnable CineCamera, still) loc [11715.744, -6991.556, 11339.48] rot pitch -45.80 yaw 132.90 roll 0.00, cut frames 0-150
+[07:13:17] [INFO]   Render: map /Game/Maps/L_Main, config /Game/4D/PRESET, executor local PIE
+[07:13:17] [INFO]   Sequence exists: True; map exists: True; config exists: True
+[07:13:17] [INFO] Queue job LS_L_Main_Render: sequence /Game/MainContent/Sequence/LS_L_Main_Render, map /Game/Maps/L_Main, config /Game/4D/PRESET
+[07:13:17] [INFO] Render started (local PIE executor). Check LogMovieRenderPipeline / output folder for progress.
+[07:13:17] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_06_setup_sequence_20261204_071317.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_06_setup_sequence_20261204_071317.json

@@ -26,3 +26,14 @@ Step 3 of the project setup workflow (follows [[step2-bp-namelevel]]). User conf
 
 **Why:** The timeline needs some space before the first task and after the last one.
 **How to apply:** When the user says "step 3" (on this or a new project with a different DT_Data), redo the steps above with fresh data. Before making the change, tell the user the values you found and calculated.
+
+**Script (written 2026-12-06, NOT yet tested in Unreal, registry still `not_implemented`):**
+`scripts/step_03_setup_datatable.py` — same style as steps 1/2/4/6 (dry-run by default, `--apply`, log + output JSON).
+Inside UE it reads DT_Data (Step 1 already imports the CSV) with DataTableFunctionLibrary
+(`get_data_table_column_as_string`), columns matched without case; sets the CDO of BP_MainCharacter_C
+(`unreal.DateTime`), compiles, reads back, saves. Outside UE (`python scripts/step_03_setup_datatable.py`) it checks
+the CSV only. Also reports schedule days + suggested video length for Step 6 (0.1 s/day, fps from sequence_config;
+optional key `seconds_per_day`). CSV check 2026-12-06 on Test.csv: 858 rows → StartDay 2027.02.17, EndDay 2029.02.11,
+725 days → suggest 72.5 s = 2175 frames. **Next (2026-12-07):** dry-run + `--apply` inside the editor via remote
+execution, read values back, then ask the user to mark it verified. Untested in UE: DateTime read via
+`MathLibrary.get_year/month/day`, CDO values surviving `compile_blueprint`.

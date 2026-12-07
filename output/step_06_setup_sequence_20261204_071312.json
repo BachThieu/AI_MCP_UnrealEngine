@@ -1,0 +1,29 @@
+{
+  "step": "step_06_setup_sequence",
+  "apply": true,
+  "render": false,
+  "status": "ok",
+  "settings": {
+    "sequence": "/Game/MainContent/Sequence/LS_L_Main_Render",
+    "fps": 30,
+    "duration": 150,
+    "map": "/Game/Maps/L_Main",
+    "render_config": "/Game/4D/PRESET",
+    "cameras": [
+      {
+        "name": "CAM_Building",
+        "location": [
+          11715.744,
+          -6991.556,
+          11339.48
+        ],
+        "rotation": {
+          "pitch": -45.8,
+          "yaw": 132.9,
+          "roll": 0.0
+        },
+        "note": "still camera = editor viewport of L_Main on 2026-12-04"
+      }
+    ]
+  }
+}

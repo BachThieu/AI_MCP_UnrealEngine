@@ -6,7 +6,17 @@
   "datasmith_root": "/Game/Datasmith",
   "main_level": "L_Main",
   "light_level": "L_Light",
-  "level_mapping": {},
+  "level_mapping": {
+    "ARCH.udatasmith": "LV_ARCH",
+    "EXCA.udatasmith": "LV_EXCA",
+    "EXISTING BLD.udatasmith": "LV_EXISTING",
+    "EXISTING LANDS.skp.udatasmith": "LV_EXISTING_LANDS",
+    "EXTDM MTL.udatasmith": "LV_EXTDM",
+    "LANDSCAPE.udatasmith": "LV_LANDSCAPE",
+    "SCAFF.udatasmith": "LV_SCAFFOLD",
+    "SITE SETUP.udatasmith": "LV_SITESETUP",
+    "STRUC.udatasmith": "LV_STRUC"
+  },
   "datatable": {
     "asset_path": "/Game/MainContent/DataTable/DT_Data",
     "row_struct": "/Game/MainContent/DataTable/S_Date",

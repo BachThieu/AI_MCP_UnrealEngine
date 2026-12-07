@@ -1,0 +1,18 @@
+[06:45:07] [INFO] Starting step_01_import_datasmith (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[06:45:07] [WARN] CSV is not UTF-8, reading as Windows-1252 (save the CSV as 'CSV UTF-8' instead)
+[06:45:07] [INFO] Plan:
+[06:45:07] [INFO]   /Game/Maps/L_Main  (persistent) [not checked (outside UE)]
+[06:45:07] [INFO]    ├─ /Game/Maps/L_Light  (lighting) [not checked (outside UE)]
+[06:45:07] [INFO]    ├─ /Game/Maps/ARCH  <- ARCH.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/CONTEXT  <- CONTEXT.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/EXCA  <- EXCA.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/EXISTING_BLD  <- EXISTING BLD.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/EXISTING_LANDS_skp  <- EXISTING LANDS.skp.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/EXTDM_MTL  <- EXTDM MTL.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/LANDSCAPE  <- LANDSCAPE.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/SCAFF  <- SCAFF.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/SITE_SETUP  <- SITE SETUP.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]    ├─ /Game/Maps/STRUC  <- STRUC.udatasmith [file name] (not checked (outside UE))
+[06:45:07] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 rows, 9 columns, cp1252) [replace all rows]
+[06:45:07] [INFO] Dry-run finished. Run again with --apply in Unreal Editor to execute.
+[06:45:07] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_01_import_datasmith_20261204_064507.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_01_import_datasmith_20261204_064507.json

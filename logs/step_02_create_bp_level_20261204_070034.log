@@ -1,0 +1,9 @@
+[07:00:34] [INFO] Starting step_02_create_bp_level (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[07:00:34] [INFO] Template /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, variable 'Levels Name', persistent /Game/Maps/L_Main
+[07:00:34] [INFO] Opened /Game/Maps/L_Main
+[07:00:34] [INFO] Sublevels in /Game/Maps/L_Main: L_Light, LV_ARCH, LV_EXCA, LV_EXISTING, LV_EXISTING_LANDS, LV_EXTDM, LV_LANDSCAPE, LV_SCAFFOLD, LV_SITESETUP, LV_STRUC, CONTEXT
+[07:00:34] [INFO] No BP_NameLevel yet -> will create a new one at (0,0,0)
+[07:00:34] [INFO] Plan Levels Name = ['L_Light', 'LV_ARCH', 'LV_EXCA', 'LV_EXISTING', 'LV_EXISTING_LANDS', 'LV_EXTDM', 'LV_LANDSCAPE', 'LV_SCAFFOLD', 'LV_SITESETUP', 'LV_STRUC', 'CONTEXT'] (added: L_Light, LV_ARCH, LV_EXCA, LV_EXISTING, LV_EXISTING_LANDS, LV_EXTDM, LV_LANDSCAPE, LV_SCAFFOLD, LV_SITESETUP, LV_STRUC, CONTEXT)
+[07:00:34] [INFO] Plan World Settings GameMode Override: None -> /Game/MainContent/Blueprint/BP_Main_GameMode
+[07:00:34] [INFO] Dry-run complete. Run again with --apply to execute.
+[07:00:34] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_02_create_bp_level_20261204_070034.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_02_create_bp_level_20261204_070034.json

@@ -1,0 +1,9 @@
+[16:42:48] [INFO] Starting step_03_setup_datatable (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[16:42:48] [INFO] Data Table /Game/MainContent/DataTable/DT_Data (columns startDay / finishDay) -> /Game/MainContent/Blueprint/BP_MainCharacter.StartDay / EndDay, buffer 10 days
+[16:42:48] [INFO] Outside Unreal: reading the CSV F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\input\datatable\Test.csv (858 rows)
+[16:42:48] [INFO] Earliest startDay: 2027-02-27 (rows 19514)
+[16:42:48] [INFO] Latest finishDay: 2029-02-01 (rows 19543, 19545, 19546)
+[16:42:48] [INFO] Plan StartDay = 2027.02.17, EndDay = 2029.02.11 (725 days)
+[16:42:48] [INFO] Suggested video for Step 06: 725 days x 0.1 s/day = 72.5 s = 2175 frames at 30 fps (ask the client first)
+[16:42:48] [INFO] CSV check complete. Run inside Unreal Editor to read DT_Data and set the Blueprint.
+[16:42:48] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_03_setup_datatable_20261206_164248.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_03_setup_datatable_20261206_164248.json
