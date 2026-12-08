@@ -1,0 +1,121 @@
+{
+  "step": "step_01_import_datasmith",
+  "mode": "dry-run",
+  "started": "20261208_203833",
+  "in_unreal": true,
+  "status": "dry-run-ok",
+  "plan": {
+    "main_path": "/Game/Maps/L_Main",
+    "light_path": "/Game/Maps/L_Light",
+    "datasmith": [
+      {
+        "file": "ARCH.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\ARCH.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_ARCH",
+        "level_path": "/Game/Maps/LV_ARCH",
+        "import_folder": "/Game/Datasmith/LV_ARCH",
+        "name_source": "mapping"
+      },
+      {
+        "file": "CONTEXT.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\CONTEXT.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_CONTEXT",
+        "level_path": "/Game/Maps/LV_CONTEXT",
+        "import_folder": "/Game/Datasmith/LV_CONTEXT",
+        "name_source": "mapping"
+      },
+      {
+        "file": "EXCA.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\EXCA.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_EXCA",
+        "level_path": "/Game/Maps/LV_EXCA",
+        "import_folder": "/Game/Datasmith/LV_EXCA",
+        "name_source": "mapping"
+      },
+      {
+        "file": "EXISTING BLD.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\EXISTING BLD.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_EXISTING",
+        "level_path": "/Game/Maps/LV_EXISTING",
+        "import_folder": "/Game/Datasmith/LV_EXISTING",
+        "name_source": "mapping"
+      },
+      {
+        "file": "EXISTING LANDS.skp.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\EXISTING LANDS.skp.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_EXISTING_LANDS",
+        "level_path": "/Game/Maps/LV_EXISTING_LANDS",
+        "import_folder": "/Game/Datasmith/LV_EXISTING_LANDS",
+        "name_source": "mapping"
+      },
+      {
+        "file": "EXTDM MTL.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\EXTDM MTL.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_EXTDM",
+        "level_path": "/Game/Maps/LV_EXTDM",
+        "import_folder": "/Game/Datasmith/LV_EXTDM",
+        "name_source": "mapping"
+      },
+      {
+        "file": "LANDSCAPE.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\LANDSCAPE.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_LANDSCAPE",
+        "level_path": "/Game/Maps/LV_LANDSCAPE",
+        "import_folder": "/Game/Datasmith/LV_LANDSCAPE",
+        "name_source": "mapping"
+      },
+      {
+        "file": "SCAFF.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\SCAFF.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_SCAFFOLD",
+        "level_path": "/Game/Maps/LV_SCAFFOLD",
+        "import_folder": "/Game/Datasmith/LV_SCAFFOLD",
+        "name_source": "mapping"
+      },
+      {
+        "file": "SITE SETUP.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\SITE SETUP.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_SITESETUP",
+        "level_path": "/Game/Maps/LV_SITESETUP",
+        "import_folder": "/Game/Datasmith/LV_SITESETUP",
+        "name_source": "mapping"
+      },
+      {
+        "file": "STRUC.udatasmith",
+        "path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datasmith\\STRUC.udatasmith",
+        "assets_dir_found": true,
+        "level_name": "LV_STRUC",
+        "level_path": "/Game/Maps/LV_STRUC",
+        "import_folder": "/Game/Datasmith/LV_STRUC",
+        "name_source": "mapping"
+      }
+    ],
+    "datatable": {
+      "csv_path": "F:\\Unreal Engine\\CA2526_151026_14H\\AI_MCP_UnrealEngine\\input\\datatable\\Test.csv",
+      "encoding": "cp1252",
+      "columns": [
+        "TaskName",
+        "StartDay",
+        "FinishDay",
+        "Category",
+        "AppearType",
+        "Axis",
+        "Flip",
+        "Move",
+        "Distance"
+      ],
+      "row_count": 858,
+      "asset_path": "/Game/MainContent/DataTable/DT_Data",
+      "row_struct": "/Game/MainContent/DataTable/S_Date"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+[22:57:00] [INFO] Starting step_05_setup_vegetation (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[22:57:00] [INFO] Tree groups: label matches /(^|_)TREE(_|$)/; existing keywords ['EXIS'] -> foliage /Game/EuropeanHornbeam/Geometry/SimpleWind/SM_EuropeanHornbeam_Field_01_FoliageType; others -> /Game/4D/BP_Eurobeachtree (scale 0.44, yaw 0)
+[22:57:00] [INFO] Config is valid. Run inside Unreal Editor to scan the levels.
+[22:57:00] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_05_setup_vegetation_20261208_225700.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_05_setup_vegetation_20261208_225700.json

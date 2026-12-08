@@ -1,0 +1,118 @@
+{
+  "step": "step_05_setup_vegetation",
+  "mode": "dry-run",
+  "only": null,
+  "started": "20261208_225701",
+  "in_unreal": true,
+  "status": "dry-run-ok",
+  "levels": {
+    "LV_EXISTING_LANDS": {
+      "groups": [
+        {
+          "label": "TREE_EXIS",
+          "kind": "existing",
+          "parent": "LANDS_EXISTING",
+          "old_trees": 147,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 38,
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 40,
+            "Deciduous_Tree_139__London_Plane": 69
+          },
+          "left_alone": []
+        }
+      ],
+      "done": []
+    },
+    "LV_CONTEXT": {
+      "groups": [
+        {
+          "label": "TREE_CONTEXT",
+          "kind": "blueprint",
+          "parent": "CONTEXT",
+          "old_trees": 27,
+          "meshes": {
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 20,
+            "Deciduous_Tree_139__London_Plane": 2,
+            "Deciduous_Tree_028__Elm": 5
+          },
+          "left_alone": []
+        }
+      ],
+      "done": []
+    },
+    "LV_EXTDM": {
+      "groups": [
+        {
+          "label": "TREE_DEMO_1",
+          "kind": "blueprint",
+          "parent": "LANDS_DEMO_MTL_CARPARK_1",
+          "old_trees": 22,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 10,
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 1,
+            "Deciduous_Tree_139__London_Plane": 11
+          },
+          "left_alone": []
+        },
+        {
+          "label": "TREE_DEMO_EX",
+          "kind": "blueprint",
+          "parent": "LANDS_DEMO_MTL_EXTERNAL",
+          "old_trees": 44,
+          "meshes": {
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 6,
+            "Deciduous_Tree_028__Elm": 16,
+            "Deciduous_Tree_139__London_Plane": 22
+          },
+          "left_alone": []
+        }
+      ],
+      "done": []
+    },
+    "LV_LANDSCAPE": {
+      "groups": [
+        {
+          "label": "TREE",
+          "kind": "blueprint",
+          "parent": "19364_SOFTSCAPE",
+          "old_trees": 22,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 18,
+            "Deciduous_Tree_139__London_Plane": 4
+          },
+          "left_alone": []
+        },
+        {
+          "label": "TREE_2",
+          "kind": "blueprint",
+          "parent": "19388_SOFTSCAPE",
+          "old_trees": 18,
+          "meshes": {
+            "Deciduous_Tree_139__London_Plane": 3,
+            "Deciduous_Tree_028__Elm": 15
+          },
+          "left_alone": []
+        },
+        {
+          "label": "TREE_PROPOSED",
+          "kind": "blueprint",
+          "parent": "16351_SOFTSCAPE",
+          "old_trees": 24,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 4,
+            "Deciduous_Tree_139__London_Plane": 18,
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 2
+          },
+          "left_alone": []
+        }
+      ],
+      "done": []
+    }
+  },
+  "totals": {
+    "groups": 7,
+    "old_trees": 304,
+    "foliage": 147,
+    "blueprint": 157
+  }
+}

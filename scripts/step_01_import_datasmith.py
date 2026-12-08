@@ -304,7 +304,9 @@ def create_light_level(unreal, path, log):
     new_empty_level(unreal, path)
     for cls_name, label, loc, rot in LIGHT_ACTORS:
         cls = getattr(unreal, cls_name)
-        actor = eas_sub.spawn_actor_from_class(cls, unreal.Vector(*loc), unreal.Rotator(*rot))
+        # LIGHT_ACTORS rotation is (pitch, yaw, roll); unreal.Rotator's positional order is (roll, pitch, yaw).
+        actor = eas_sub.spawn_actor_from_class(cls, unreal.Vector(*loc),
+                                               unreal.Rotator(roll=rot[2], pitch=rot[0], yaw=rot[1]))
         if actor is None:
             raise StepError("Could not create %s in %s" % (cls_name, path))
         actor.set_actor_label(label)

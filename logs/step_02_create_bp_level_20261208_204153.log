@@ -1,0 +1,11 @@
+[20:41:53] [INFO] Starting step_02_create_bp_level (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[20:41:53] [INFO] Template /Game/MainContent/Blueprint/WalkingMode/BP_NameLevel, variable 'Levels Name', persistent /Game/Maps/L_Main
+[20:41:53] [INFO] Opened /Game/Maps/L_Main
+[20:41:53] [INFO] Sublevels in /Game/Maps/L_Main: L_Light, LV_ARCH, LV_CONTEXT, LV_EXCA, LV_EXISTING, LV_EXISTING_LANDS, LV_EXTDM, LV_LANDSCAPE, LV_SCAFFOLD, LV_SITESETUP, LV_STRUC
+[20:41:53] [INFO] No BP_NameLevel yet -> will create a new one at (0,0,0)
+[20:41:53] [INFO] Plan Levels Name = ['L_Light', 'LV_ARCH', 'LV_CONTEXT', 'LV_EXCA', 'LV_EXISTING', 'LV_EXISTING_LANDS', 'LV_EXTDM', 'LV_LANDSCAPE', 'LV_SCAFFOLD', 'LV_SITESETUP', 'LV_STRUC'] (added: L_Light, LV_ARCH, LV_CONTEXT, LV_EXCA, LV_EXISTING, LV_EXISTING_LANDS, LV_EXTDM, LV_LANDSCAPE, LV_SCAFFOLD, LV_SITESETUP, LV_STRUC)
+[20:41:53] [INFO] Plan World Settings GameMode Override: None -> /Game/MainContent/Blueprint/BP_Main_GameMode
+[20:41:53] [INFO] Created BP_NameLevel in /Game/Maps/L_Main
+[20:41:53] [INFO] Set GameMode Override = /Game/MainContent/Blueprint/BP_Main_GameMode
+[20:41:53] [INFO] Done: BP_NameLevel.Levels Name = ['L_Light', 'LV_ARCH', 'LV_CONTEXT', 'LV_EXCA', 'LV_EXISTING', 'LV_EXISTING_LANDS', 'LV_EXTDM', 'LV_LANDSCAPE', 'LV_SCAFFOLD', 'LV_SITESETUP', 'LV_STRUC'], GameMode = /Game/MainContent/Blueprint/BP_Main_GameMode, saved /Game/Maps/L_Main
+[20:41:53] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_02_create_bp_level_20261208_204153.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_02_create_bp_level_20261208_204153.json

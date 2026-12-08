@@ -1,0 +1,8 @@
+[22:58:45] [INFO] Starting step_05_setup_vegetation (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[22:58:45] [INFO] Tree groups: label matches /(^|_)TREE(_|$)/; existing keywords ['EXIS'] -> foliage /Game/EuropeanHornbeam/Geometry/SimpleWind/SM_EuropeanHornbeam_Field_01_FoliageType; others -> /Game/4D/BP_Eurobeachtree (scale 0.44, yaw 0)
+[22:58:48] [INFO] Levels to scan: LV_EXTDM, LV_EXISTING, LV_LANDSCAPE, LV_SCAFFOLD, LV_SITESETUP, LV_STRUC, LV_CONTEXT, LV_EXCA, LV_ARCH, LV_EXISTING_LANDS
+[22:58:49] [INFO] LV_EXTDM / TREE_DEMO_EX (parent LANDS_DEMO_MTL_EXTERNAL): -> blueprint tree, 44 old trees {'Evergreen_Tree_001__Lemon-Scented_Gum': 6, 'Deciduous_Tree_028__Elm': 16, 'Deciduous_Tree_139__London_Plane': 22}
+[22:58:49] [INFO]    TREE_DEMO_EX: deleted 44 old trees, placed 44 x BP_Eurobeachtree (scale 0.44) under the group
+[22:58:49] [INFO] Saved /Game/Maps/LV_EXTDM
+[22:58:56] [INFO] Done: 1 tree groups, 44 old trees -> 0 foliage instances + 44 blueprint trees.
+[22:58:56] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_05_setup_vegetation_20261208_225845.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_05_setup_vegetation_20261208_225845.json

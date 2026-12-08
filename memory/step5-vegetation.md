@@ -1,32 +1,48 @@
 ---
 name: step5-vegetation
-description: Step 5 (trees) history 2026-12-02 — rule "place trees where the image shows tree canopy", test in reference level 00_MAIN4D, 53 canopy trees placed (unsaved), open decisions for next session
+description: Step 5 (trees) rule confirmed 2026-12-08 — every "TREE" group: existing (EXIS) → Hornbeam foliage, others → BP_Eurobeachtree at old positions under the group; replaces the old aerial-photo method
 metadata:
   type: project
-  confirmed: 2026-12-02
+  confirmed: 2026-12-08
 ---
 
-Step 5 = plant trees by class (existing / demo / propose) in the new project. Not implemented as a script yet (`scripts/step_05_setup_vegetation.py` is still a placeholder, registry `not_implemented`). Today was exploration/test only. Continue tomorrow.
+**Rule (user, 2026-12-08) — replaces the 2026-12-02 "place trees where the aerial photo shows canopy" test.**
+The Datasmith imports contain low-poly SketchUp trees (Deciduous_Tree_028__Elm, Evergreen_Tree_001__Lemon-Scented_Gum,
+Deciduous_Tree_139__London_Plane) as StaticMeshActor children of group actors. Replace them with better trees:
+- Every plain `Actor` whose label matches `(^|_)TREE(_|$)` is a tree group (TREE, TREE_2, TREE_DEMO_1, TREE_DEMO_EX,
+  TREE_PROPOSED, TREE_CONTEXT, TREE_EXIS).
+- **Existing** (label contains `EXIS`, i.e. TREE_EXIS): one foliage instance of
+  `/Game/EuropeanHornbeam/Geometry/SimpleWind/SM_EuropeanHornbeam_Field_01_FoliageType` per old tree, in the same
+  level, then delete the old tree actors. Keep the group actor.
+- **All other tree groups** (demolition TREE_DEMO_*, proposed, context, TREE/TREE_2): delete the old children and place
+  `/Game/4D/BP_Eurobeachtree` at each old position, attached under the same group (so it follows the 4D parent).
+- Values agreed: BP trees uniform scale 0.44, yaw 0; foliage random yaw + scale 0.9–1.1 (seeded). Group actors kept.
+- The user will later give exact per-group rules; for now the simple rule above.
+- The user mistakenly said "LV_CONTEXT" at first: the groups live in different levels (TREE_EXIS in
+  LV_EXISTING_LANDS, TREE_DEMO_* in LV_EXTDM under 18375_DEMO_EXTERNAL_AREAS, TREE/TREE_2/TREE_PROPOSED in LV_LANDSCAPE
+  under the SOFTSCAPE BP_Actor_Controls, TREE_CONTEXT in LV_CONTEXT).
 
-**User's rule (their words, simplified):** look at the image; where the image shows trees/canopy, place trees there. The user looked at my first attempt (copying old tree areas) and said "a lot of area don't have tree" -> trees must cover the vegetated areas of the image, not just where the old trees stood. Chosen: **photo canopy only (53 trees)**, NOT the lawn zones (the 111 lawn proposals were declined). Blueprint to use: `/Game/4D/BP_Eurobeachtree.BP_Eurobeachtree`.
+**Script:** `scripts/step_05_setup_vegetation.py` + `config/vegetation_mapping.json` (written 2026-12-08 with the user's
+permission; dry-run default, `--apply`, `--only <group label>`). Foliage via
+`unreal.InstancedFoliageActor.add_instances(world, foliage_type, transforms)` with each sublevel opened as the editor
+world; the script checks the instance count in that level rose by exactly N before deleting old trees.
+**Applied 2026-12-08** (test `--only TREE_DEMO_EX`, user approved the look at scale 0.44, then all): 304 old trees →
+147 Hornbeam foliage instances in LV_EXISTING_LANDS (pitch/roll 0, scale 0.90–1.10) + 157 BP_Eurobeachtree (TREE 22,
+TREE_2 18, TREE_CONTEXT 27, TREE_DEMO_1 22, TREE_DEMO_EX 44, TREE_PROPOSED 24; scale 0.44, rot 0, parents kept).
+Verified in Unreal: no low-poly tree actor left anywhere, nothing dirty. Screenshot `output/step5_preview/step5_all_groups.png`.
+Registry: marked `verified` 2026-12-08 on the user's approval.
 
-**Reference level:** `/Game/4D/LEVEL/00_MAIN4D` (sublevels CONTEXT, SITESETUP, EXTDM). The ground has the aerial photo on it. It had 59 `BP_Eurobeachtree` actors (z 0 or -4.97, rotation 0, scale 0.44), all in sublevel EXTDM, as children of group actors `Actor_3.TREE_DEMO_1` (16 trees, car-park area x>12000) and `Actor_5.TREE_DEMO_EX` (43 trees). Also 2 InstancedFoliageActors (not inspectable via MCP). This level had its own unsaved changes before I touched it (not mine); I never saved it.
+**Gotchas found:**
+- `unreal.Rotator(a, b, c)` is (roll, pitch, yaw)! Always use keywords `Rotator(roll=, pitch=, yaw=)`. Step 1's Sun was
+  created with this mistake (pitch −30, roll −45); fixed 2026-12-08 with the user's OK: step_01 line uses keywords, and
+  the Sun in L_Light set to pitch −45, yaw −30, roll 0 and saved.
+- After add_instances the InstancedFoliageActor came back "temporarily hidden in editor" (eye icon); viewport-only,
+  not saved, no effect on renders. Unhide with `set_is_temporarily_hidden_in_editor(False)` before screenshots.
+- Screenshot for the user: set viewport camera + `AutomationLibrary.take_high_res_screenshot` (file appears a moment later).
 
-**What was done (all in the open, UNSAVED 00_MAIN4D):**
-- Placed 53 new `BP_Eurobeachtree` actors (`CanopyTree_1..53`, outliner folder `NewTrees`, z 0, rot 0, scale 0.44) via MCP at positions of photo-canopy areas. Read-back matched. They are in the PERSISTENT level 00_MAIN4D, not in EXTDM, and not under the TREE_DEMO groups.
-- The old 59 trees were NOT deleted (user had earlier said "delete old tree"; then switched to "canopy only, just place"; ask tomorrow). Backup of the old trees: `output/step5_test_00_MAIN4D_old_trees_backup.json`.
-- If the editor is closed without saving, the 53 trees are lost; the proposal file can recreate them.
-- Files: `output/step5_tree_proposal_00_MAIN4D.json` (164 proposed: 111 lawn + 53 photo_canopy, min spacing 700 cm), previews `output/step5_preview/proposal_*.png` and `result_*.png`. Scratchpad tools used (png decode + colour classification) were temporary.
+**Old test (2026-12-02, superseded):** 53 BP_Eurobeachtree placed by aerial-photo canopy in `/Game/4D/LEVEL/00_MAIN4D`
+(never saved); files `output/step5_tree_proposal_00_MAIN4D.json`, `output/step5_preview/`.
 
-**How the areas were found (reusable method):** top-down viewport captures (EditorAppToolset.CaptureViewport, pitch -90, yaw 90 so world X runs right-to-left, +Y up), saved from the base64 result, decoded in plain Python (no Pillow installed; don't install packages without asking). Mapping verified with ScreenCoordsToWorld: at camera z=14500 -> 27.6 cm/px (width 29000 cm); at z=7250 -> 13.8 cm/px. Lawn = light yellow-green pixels (R>=150,G>=140,R-B>=55,G-B>=35); photo canopy = dark green pixels inside polygons I outlined by eye. Quarters used: camera (X 14000|0, Y 2800|-2300, z 7250) covering x -7250..21250, y -5150..5650. The far outer edges were not covered. The new project levels (L_251, BanHoa) have NO aerial photo on the ground, so the same method needs the NEARMAP photo (`1366-251StationStreet-1366NEARMAP-354037.jpg` in the Datasmith assets) or another image for them.
-
-**MCP limits found:** SceneTools.add_to_scene_from_asset spawns into the active level (persistent 00_MAIN4D); MCP cannot make EXTDM the active level. With `parent` set it attaches across levels (unreliable) and the xform is parent-LOCAL (a tree went to the wrong place). So placing into EXTDM under TREE_DEMO_1/TREE_DEMO_EX needs a Python script run in the UE Output Log (set EXTDM current, spawn, attach with KEEP_WORLD), like steps 1/2/4.
-
-**Open decisions for next session:**
-1. Delete the old 59 trees (backup exists) or keep them?
-2. Move/place the new trees into EXTDM under the groups (needs a script; ask permission to write `step_05_setup_vegetation.py`, dry-run first).
-3. Check the canopy areas not yet viewed (top-left wooded corner, right edge of the building area), spacing/density, and whether lawn zones should get trees after all.
-4. How this maps to the new project levels and the classes existing / demo / propose (and layers).
-
-**Why:** the user wants an automatic rule "image shows trees -> place trees" for Step 5.
-**How to apply:** follows [[step4-bp-actor-control]]. Per [[workflow-rules]]: first re-check the current state of all levels (and whether the 53 CanopyTrees still exist / 00_MAIN4D is still unsaved), tell the user what changed, state the plan and values, wait for approval before changing assets.
+**How to apply:** per [[workflow-rules]], re-check levels, dry-run, show the plan, wait for approval, apply, then verify
+in Unreal (old tree count 0 in each group, BP count/parent/scale, foliage instance count per level). Follows
+[[step4-bp-actor-control]].

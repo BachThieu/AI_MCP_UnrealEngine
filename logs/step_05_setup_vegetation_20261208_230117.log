@@ -1,0 +1,23 @@
+[23:01:17] [INFO] Starting step_05_setup_vegetation (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[23:01:17] [INFO] Tree groups: label matches /(^|_)TREE(_|$)/; existing keywords ['EXIS'] -> foliage /Game/EuropeanHornbeam/Geometry/SimpleWind/SM_EuropeanHornbeam_Field_01_FoliageType; others -> /Game/4D/BP_Eurobeachtree (scale 0.44, yaw 0)
+[23:01:17] [INFO] Levels to scan: LV_SCAFFOLD, LV_SITESETUP, LV_LANDSCAPE, LV_EXCA, LV_EXISTING, LV_EXISTING_LANDS, LV_STRUC, LV_CONTEXT, LV_EXTDM, LV_ARCH
+[23:01:20] [INFO] LV_LANDSCAPE / TREE (parent 19364_SOFTSCAPE): -> blueprint tree, 22 old trees {'Deciduous_Tree_028__Elm': 18, 'Deciduous_Tree_139__London_Plane': 4}
+[23:01:20] [INFO] LV_LANDSCAPE / TREE_2 (parent 19388_SOFTSCAPE): -> blueprint tree, 18 old trees {'Deciduous_Tree_139__London_Plane': 3, 'Deciduous_Tree_028__Elm': 15}
+[23:01:20] [INFO] LV_LANDSCAPE / TREE_PROPOSED (parent 16351_SOFTSCAPE): -> blueprint tree, 24 old trees {'Deciduous_Tree_028__Elm': 4, 'Deciduous_Tree_139__London_Plane': 18, 'Evergreen_Tree_001__Lemon-Scented_Gum': 2}
+[23:01:20] [INFO]    TREE: deleted 22 old trees, placed 22 x BP_Eurobeachtree (scale 0.44) under the group
+[23:01:20] [INFO]    TREE_2: deleted 18 old trees, placed 18 x BP_Eurobeachtree (scale 0.44) under the group
+[23:01:20] [INFO]    TREE_PROPOSED: deleted 24 old trees, placed 24 x BP_Eurobeachtree (scale 0.44) under the group
+[23:01:20] [INFO] Saved /Game/Maps/LV_LANDSCAPE
+[23:01:21] [INFO] LV_EXISTING_LANDS / TREE_EXIS (parent LANDS_EXISTING): EXISTING -> foliage, 147 old trees {'Deciduous_Tree_028__Elm': 38, 'Evergreen_Tree_001__Lemon-Scented_Gum': 40, 'Deciduous_Tree_139__London_Plane': 69}
+[23:01:21] [INFO]    TREE_EXIS: added 147 foliage instances of SM_EuropeanHornbeam_Field_01 (level now has 147)
+[23:01:21] [INFO]    TREE_EXIS: deleted 147 old tree actors
+[23:01:22] [INFO] Saved /Game/Maps/LV_EXISTING_LANDS
+[23:01:22] [INFO] LV_CONTEXT / TREE_CONTEXT (parent CONTEXT): -> blueprint tree, 27 old trees {'Evergreen_Tree_001__Lemon-Scented_Gum': 20, 'Deciduous_Tree_139__London_Plane': 2, 'Deciduous_Tree_028__Elm': 5}
+[23:01:22] [INFO]    TREE_CONTEXT: deleted 27 old trees, placed 27 x BP_Eurobeachtree (scale 0.44) under the group
+[23:01:23] [INFO] Saved /Game/Maps/LV_CONTEXT
+[23:01:23] [INFO] LV_EXTDM / TREE_DEMO_1 (parent LANDS_DEMO_MTL_CARPARK_1): -> blueprint tree, 22 old trees {'Deciduous_Tree_028__Elm': 10, 'Evergreen_Tree_001__Lemon-Scented_Gum': 1, 'Deciduous_Tree_139__London_Plane': 11}
+[23:01:23] [INFO] LV_EXTDM / TREE_DEMO_EX (parent LANDS_DEMO_MTL_EXTERNAL): -> blueprint tree, 0 old trees {}, left alone: TREE_DEMO_EX_BP_44, TREE_DEMO_EX_BP_43, TREE_DEMO_EX_BP_42, TREE_DEMO_EX_BP_41, TREE_DEMO_EX_BP_40, TREE_DEMO_EX_BP_39, TREE_DEMO_EX_BP_38, TREE_DEMO_EX_BP_37, TREE_DEMO_EX_BP_36, TREE_DEMO_EX_BP_35, TREE_DEMO_EX_BP_34, TREE_DEMO_EX_BP_33, TREE_DEMO_EX_BP_32, TREE_DEMO_EX_BP_31, TREE_DEMO_EX_BP_30, TREE_DEMO_EX_BP_29, TREE_DEMO_EX_BP_28, TREE_DEMO_EX_BP_27, TREE_DEMO_EX_BP_26, TREE_DEMO_EX_BP_25, TREE_DEMO_EX_BP_24, TREE_DEMO_EX_BP_23, TREE_DEMO_EX_BP_22, TREE_DEMO_EX_BP_21, TREE_DEMO_EX_BP_20, TREE_DEMO_EX_BP_19, TREE_DEMO_EX_BP_18, TREE_DEMO_EX_BP_17, TREE_DEMO_EX_BP_16, TREE_DEMO_EX_BP_15, TREE_DEMO_EX_BP_14, TREE_DEMO_EX_BP_13, TREE_DEMO_EX_BP_12, TREE_DEMO_EX_BP_11, TREE_DEMO_EX_BP_10, TREE_DEMO_EX_BP_09, TREE_DEMO_EX_BP_08, TREE_DEMO_EX_BP_07, TREE_DEMO_EX_BP_06, TREE_DEMO_EX_BP_05, TREE_DEMO_EX_BP_04, TREE_DEMO_EX_BP_03, TREE_DEMO_EX_BP_02, TREE_DEMO_EX_BP_01
+[23:01:23] [INFO]    TREE_DEMO_1: deleted 22 old trees, placed 22 x BP_Eurobeachtree (scale 0.44) under the group
+[23:01:23] [INFO] Saved /Game/Maps/LV_EXTDM
+[23:01:26] [INFO] Done: 7 tree groups, 260 old trees -> 147 foliage instances + 113 blueprint trees.
+[23:01:26] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_05_setup_vegetation_20261208_230117.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_05_setup_vegetation_20261208_230117.json

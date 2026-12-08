@@ -1,0 +1,9 @@
+{
+  "step": "step_05_setup_vegetation",
+  "mode": "dry-run",
+  "only": null,
+  "started": "20261208_225700",
+  "in_unreal": false,
+  "status": "config-ok",
+  "levels": {}
+}

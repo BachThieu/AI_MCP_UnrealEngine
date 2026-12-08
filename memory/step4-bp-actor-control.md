@@ -26,5 +26,12 @@ Step 4 of the pipeline, as the user said it (2026-12-01). Script: `scripts/step_
 **State**
 - VERIFIED 2026-12-02 (checked in Unreal via MCP after the user ran the script on all levels): L_251 has 23 BP_Actor_Control actors, BanHoa has 1 (`16306_BULK_EARTHWORKS`, children `Group_3`, `DIRT_EX_2`). Parents and children unchanged, labels kept, Row Name = ID, Category and dates filled from DT_Data, no plain ID actor left, no orphan mesh. Child meshes of replaced actors are Movable. Registry status of step 4 set to `verified`.
 
+**Run 2026-12-08 (fresh project, via remote execution):** levels matched Step 1 exactly before the run. Applied on all:
+77 replaced (ARCH 23, STRUC 35, LANDSCAPE 7, EXTDM 6, SCAFFOLD 4, EXCA 1, SITESETUP 1; CONTEXT/EXISTING/EXISTING_LANDS 0),
+279 skipped (207 IDs 0/2/3 not in DT_Data, 72 StaticMeshActors), 805 child meshes set Static -> Movable. Verified in
+Unreal: 77 BP_Actor_Control_C, Row Name = label ID for all, every one has a parent, child counts = log, no plain ID actor
+left, no unparented actor in LV_ levels, nothing dirty. BP_Actor_Control vars readable by Python: `Row Name`, `Category`
+(date var names not found under StartDay/FinishDay — not checked).
+
 **Why:** the user wants each actor in the 4D timeline to pull its schedule info from DT_Data by ID without breaking the scene hierarchy.
 **How to apply:** check current levels vs Step 1 and report changes, then dry-run, then `--apply`, then verify every replaced actor via MCP (class, label, parent, children, Row Name, dates). Follows [[step3-startday-endday]].

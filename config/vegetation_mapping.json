@@ -1,6 +1,13 @@
 {
-  "Existing": null,
-  "Demo": null,
-  "Propose": null,
-  "layer_type": null
+  "group_name_regex": "(^|_)TREE(_|$)",
+  "existing_keywords": ["EXIS"],
+  "tree_blueprint": "/Game/4D/BP_Eurobeachtree",
+  "tree_scale": 0.44,
+  "tree_yaw": 0.0,
+  "existing_foliage_type": "/Game/EuropeanHornbeam/Geometry/SimpleWind/SM_EuropeanHornbeam_Field_01_FoliageType",
+  "foliage_scale_min": 0.9,
+  "foliage_scale_max": 1.1,
+  "foliage_random_yaw": true,
+  "random_seed": 5,
+  "note": "Rule confirmed 2026-12-08: every plain Actor group whose label matches group_name_regex is a tree group. Groups whose label contains an existing_keyword -> old tree meshes become foliage instances of existing_foliage_type in the same level, old actors deleted. All other tree groups -> old tree meshes deleted and replaced by tree_blueprint at the same position, attached under the same group. Per-group rules may be added later."
 }

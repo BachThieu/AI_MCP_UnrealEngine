@@ -1,0 +1,10 @@
+[20:43:58] [INFO] Starting step_03_setup_datatable (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[20:43:58] [INFO] Data Table /Game/MainContent/DataTable/DT_Data (columns startDay / finishDay) -> /Game/MainContent/Blueprint/BP_MainCharacter.StartDay / EndDay, buffer 10 days
+[20:43:58] [INFO] Read 858 rows from /Game/MainContent/DataTable/DT_Data
+[20:43:58] [INFO] Earliest startDay: 2027-02-10 (rows 19514)
+[20:43:58] [INFO] Latest finishDay: 2029-02-01 (rows 19543, 19545, 19546)
+[20:43:58] [INFO] Plan StartDay = 2027.01.31, EndDay = 2029.02.11 (742 days)
+[20:43:58] [INFO] Suggested video for Step 06: 742 days x 0.1 s/day = 74.2 s = 2226 frames at 30 fps (ask the client first)
+[20:43:58] [INFO] Current StartDay = 2027.02.17, EndDay = 2029.02.11
+[20:43:58] [INFO] Dry-run complete. Run again with --apply to execute.
+[20:43:58] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_03_setup_datatable_20261208_204358.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_03_setup_datatable_20261208_204358.json

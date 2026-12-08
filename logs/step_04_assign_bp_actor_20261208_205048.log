@@ -1,0 +1,372 @@
+[20:50:48] [INFO] Starting step_04_assign_bp_actor (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[20:50:48] [INFO] Template /Game/MainContent/Blueprint/BP_Actor_Control, Data Table /Game/MainContent/DataTable/DT_Data, main level /Game/Maps/L_Main
+[20:50:48] [INFO] Data Table has 858 rows
+[20:50:48] [INFO] Levels to process: LV_ARCH, LV_CONTEXT, LV_EXCA, LV_EXISTING, LV_EXISTING_LANDS, LV_EXTDM, LV_LANDSCAPE, LV_SCAFFOLD, LV_SITESETUP, LV_STRUC
+[20:50:49] [INFO] LV_ARCH: 23 actor(s) to replace, 7 skipped
+[20:50:49] [INFO]    skip 2_L0_FACADE: ID 2 not in Data Table
+[20:50:49] [INFO]    skip 2_L1_FACADE: ID 2 not in Data Table
+[20:50:49] [INFO]    skip 2_LR_NEW: ID 2 not in Data Table
+[20:50:49] [INFO]    skip 18405_FCD_RMN_GF_Z4_SOUTH_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:49] [INFO]    skip 18989_NEW_LR_Z4_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:49] [INFO]    skip 18981_NEW_LR_Z2_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:49] [INFO]    skip 18993_NEW_LR_Z3_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:49] [INFO]    match 18462_FCD_RMN_GF_Z3_SOUTH (Actor_1)
+[20:50:49] [INFO]    match 18405_FCD_RMN_GF_Z4_SOUTH (Actor_2)
+[20:50:49] [INFO]    match 18453_FCD_RMN_GF_Z3_EAST (Actor_3)
+[20:50:49] [INFO]    match 18404_FCD_RMN_GF_Z4_WEST (Actor_4)
+[20:50:49] [INFO]    match 18414_FCD_RMN_GF_Z1_NORTH (Actor_5)
+[20:50:49] [INFO]    match 18422_FCD_RMN_GF_Z1_WEST (Actor_6)
+[20:50:49] [INFO]    match 18422_FCD_RMN_Z1_L1_WEST (Actor_8)
+[20:50:49] [INFO]    match 18414_FCD_RMN_Z1_L1_NORTH (Actor_9)
+[20:50:49] [INFO]    match 18404_FCD_RMN_Z4_L1_WEST (Actor_10)
+[20:50:49] [INFO]    match 18405_FCD_RMN_Z4_L1_SOUTH (Actor_11)
+[20:50:49] [INFO]    match 19113_FCD_INI_Z3_L1_NOR (Actor_12)
+[20:50:49] [INFO]    match 19106_FCD_INI_Z3_L1_WEST (Actor_13)
+[20:50:49] [INFO]    match 19122_FCD_INI_Z3_L1_SOU_EAST (Actor_14)
+[20:50:49] [INFO]    match 18453_FCD_RMN_Z3_L1_EAST (Actor_15)
+[20:50:49] [INFO]    match 18462_FCD_RMN_Z3_L1_SOU (Actor_16)
+[20:50:49] [INFO]    match 18473_FCD_RMN_Z2_EAST (Actor_17)
+[20:50:49] [INFO]    match 16571_NEW_LR_PLANT (Actor_19)
+[20:50:49] [INFO]    match 16983_NEW_LR_SOLAR (Actor_20)
+[20:50:49] [INFO]    match 18989_NEW_LR_Z4 (Actor_21)
+[20:50:49] [INFO]    match 18980_NEW_LR_Z3_LOW (Actor_22)
+[20:50:49] [INFO]    match 18981_NEW_LR_Z2 (Actor_23)
+[20:50:49] [INFO]    match 18993_NEW_LR_Z3 (Actor_24)
+[20:50:49] [INFO]    match 18985_NEW_LR_Z1 (Actor_25)
+[20:50:50] [INFO] LV_CONTEXT: 0 actor(s) to replace, 0 skipped
+[20:50:50] [INFO] LV_EXCA: 1 actor(s) to replace, 0 skipped
+[20:50:50] [INFO]    match 16306_BULK_EARTHWORKS (Actor_0)
+[20:50:50] [INFO] LV_EXISTING: 0 actor(s) to replace, 3 skipped
+[20:50:50] [INFO]    skip 2_L1_EX: class StaticMeshActor (only plain Actor is replaced)
+[20:50:50] [INFO]    skip 2_L0_EX: class StaticMeshActor (only plain Actor is replaced)
+[20:50:50] [INFO]    skip 2_LR_EX: class StaticMeshActor (only plain Actor is replaced)
+[20:50:50] [INFO] LV_EXISTING_LANDS: 0 actor(s) to replace, 0 skipped
+[20:50:50] [INFO] LV_EXTDM: 6 actor(s) to replace, 0 skipped
+[20:50:50] [INFO]    match 18281_LANDS_DEMO_MTL_EARLY (Actor_0)
+[20:50:50] [INFO]    match 18375_DEMO_EXTERNAL_AREAS (Actor_1)
+[20:50:50] [INFO]    match 18363_DEMO_MTL_L0_NORTH (Actor_6)
+[20:50:50] [INFO]    match 18313_DEMO_MTL_L0_EAST (Actor_7)
+[20:50:50] [INFO]    match 18301_DEMO_MTL_L1_EAST (Actor_8)
+[20:50:50] [INFO]    match 18351_DEMO_MTL_L1_WEST (Actor_9)
+[20:50:51] [INFO] LV_LANDSCAPE: 7 actor(s) to replace, 0 skipped
+[20:50:51] [INFO]    match 19396_SUBSTATION (Actor_9)
+[20:50:51] [INFO]    match 16343_HARDSCAPE (Actor_1)
+[20:50:51] [INFO]    match 16351_SOFTSCAPE (Actor_2)
+[20:50:51] [INFO]    match 19364_SOFTSCAPE (Actor_6)
+[20:50:51] [INFO]    match 19359_HARDSCAPE (Actor_8)
+[20:50:51] [INFO]    match 19388_SOFTSCAPE (Actor_11)
+[20:50:51] [INFO]    match 19383_HARDSCAPE (Actor_13)
+[20:50:53] [INFO] LV_SCAFFOLD: 4 actor(s) to replace, 268 skipped
+[20:50:53] [INFO]    skip 3_50_+base: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_2: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_3: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_4: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_5: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_6: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_7: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_8: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_9: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_10: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_11: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_12: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_13: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_14: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_15: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_16: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_17: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_18: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_19: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_20: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_21: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_22: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_23: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_24: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_25: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_26: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_27: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_28: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_29: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_30: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_31: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_32: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_33: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_34: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_35: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_36: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_37: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_38: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_39: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_40: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_41: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_42: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_43: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_44: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_45: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_46: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_47: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_48: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_49: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_50: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_51: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_52: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_53: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_54: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_55: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_56: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_57: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_58: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_59: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_60: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_61: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_62: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_63: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_64: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_65: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_66: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_67: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_68: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_69: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_70: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_71: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_72: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_73: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_74: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_75: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_76: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_77: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_78: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_79: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_80: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_81: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_82: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_83: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_84: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_85: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_86: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_87: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_88: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_89: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_90: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_91: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_92: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_93: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_94: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_95: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_96: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_97: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_98: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_99: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_100: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_101: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_102: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_103: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_104: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_105: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_106: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_107: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_108: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_109: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_110: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_111: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_112: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_113: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_114: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_115: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_116: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_117: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_118: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_119: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_120: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_121: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_122: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_123: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_124: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_125: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_126: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_127: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_128: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_129: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_130: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_131: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_132: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_133: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_134: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_135: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_136: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_137: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_138: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_139: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_140: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_141: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_142: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_143: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_144: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_145: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_146: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_147: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_148: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_149: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_150: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_151: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_152: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_153: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_154: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_155: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_156: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_157: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_158: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_159: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_160: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_161: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_162: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_163: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_164: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_165: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_166: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_167: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_168: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_169: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_170: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_171: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 3_50_+base_172: ID 3 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_3: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_5: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_7: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_9: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_15: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_17: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_19: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_21: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_23: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_33: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_35: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_37: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_39: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_41: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_43: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_45: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_47: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_49: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_51: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_53: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_59: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_61: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_63: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_4: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_6: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_3: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_8: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_4: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_10: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_5: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_11: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_13: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_16: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_8: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_18: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_9: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_20: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_10: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_22: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_11: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_24: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_12: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_25: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_27: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_29: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_31: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_34: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_17: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_36: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_18: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_38: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_19: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_40: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_20: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_42: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_21: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_44: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_22: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_46: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_23: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_48: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_24: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_50: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_25: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_52: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_26: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_54: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_27: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_55: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_57: ID 0 not in Data Table
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_60: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_30: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_62: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_31: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_64: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_32: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_12: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_6: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_14: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_7: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_26: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_13: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_28: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_14: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_30: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_15: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_32: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_16: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_56: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_28: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_head_58: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    skip 0_5__OD_Tbolt_shank_29: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    match 19518_SCF_STR_L1_RF (Actor_0)
+[20:50:53] [INFO]    match 19520_SCF_GF_L1 (Actor_7)
+[20:50:53] [INFO]    match 19561_SCAFF_DEMO (Actor_11)
+[20:50:53] [INFO]    match 18974_BIRDCAGE_SCF (Actor_16)
+[20:50:53] [INFO] LV_SITESETUP: 1 actor(s) to replace, 0 skipped
+[20:50:53] [INFO]    match 16018_SSTUP (Actor_0)
+[20:50:53] [INFO] LV_STRUC: 35 actor(s) to replace, 1 skipped
+[20:50:53] [INFO]    skip 17368_L1_SLAB_P2_2: class StaticMeshActor (only plain Actor is replaced)
+[20:50:53] [INFO]    match 18969_NEW_RF_Z4_SEC (Actor_6)
+[20:50:53] [INFO]    match 18965_NEW_RF_Z3_UP_SEC (Actor_7)
+[20:50:53] [INFO]    match 19045_L2_STAIR (Actor_12)
+[20:50:53] [INFO]    match 19041_L2_RF_SLAB (Actor_13)
+[20:50:53] [INFO]    match 18948_NEW_RF_Z1_SEC (Actor_14)
+[20:50:53] [INFO]    match 18951_NEW_RF_Z2_SEC (Actor_15)
+[20:50:53] [INFO]    match 19513_L2_RF_COL (Actor_16)
+[20:50:53] [INFO]    match 18949_NEW_RF_Z1_PRI (Actor_17)
+[20:50:53] [INFO]    match 18952_NEW_RF_Z2_PRI (Actor_18)
+[20:50:53] [INFO]    match 18961_NEW_RF_Z3_LOW_SEC (Actor_19)
+[20:50:53] [INFO]    match 18962_NEW_RF_Z3_LOW_PRI (Actor_20)
+[20:50:53] [INFO]    match 18970_NEW_RF_Z4_PRI (Actor_21)
+[20:50:53] [INFO]    match 18964_NEW_RF_Z3_UP_PRI (Actor_22)
+[20:50:53] [INFO]    match 16311_PILE_Z1 (Actor_36)
+[20:50:53] [INFO]    match 17909_PILE_Z2 (Actor_37)
+[20:50:53] [INFO]    match 17911_PILE_Z4 (Actor_38)
+[20:50:53] [INFO]    match 17910_PILE_Z3 (Actor_39)
+[20:50:53] [INFO]    match 17368_L1_SLAB_P2 (Actor_1)
+[20:50:53] [INFO]    match 17362_L1_SLAB_P1 (Actor_2)
+[20:50:53] [INFO]    match 17731_L1_P2_WALL (Actor_3)
+[20:50:53] [INFO]    match 17275_L1_P1_WALL (Actor_5)
+[20:50:53] [INFO]    match 18957_NEW_RF_Z3_MEZ_COL (Actor_9)
+[20:50:53] [INFO]    match 18956_NEW_RF_Z3_MEZ_BEAM (Actor_10)
+[20:50:53] [INFO]    match 19250_GF_WALL_P4 (Actor_24)
+[20:50:53] [INFO]    match 17228_GF_WALL_P1 (Actor_25)
+[20:50:53] [INFO]    match 17235_GF_WALL_P2 (Actor_26)
+[20:50:53] [INFO]    match 19249_GF_WALL_P3 (Actor_27)
+[20:50:53] [INFO]    match 17344_GF_P4 (Actor_28)
+[20:50:53] [INFO]    match 17231_GF_P2 (Actor_29)
+[20:50:53] [INFO]    match 17224_GF_P1 (Actor_30)
+[20:50:53] [INFO]    match 17335_GF_P3 (Actor_31)
+[20:50:53] [INFO]    match 18923_P1_LIFTPID (Actor_32)
+[20:50:53] [INFO]    match 17739_STAIR_3 (Actor_33)
+[20:50:53] [INFO]    match 17714_STAIR_1 (Actor_34)
+[20:50:53] [INFO]    match 18945_STAIR_2 (Actor_35)
+[20:50:53] [INFO] Dry-run complete (run with --apply to execute). Replaced 0 actor(s).
+[20:50:53] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_04_assign_bp_actor_20261208_205048.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_04_assign_bp_actor_20261208_205048.json

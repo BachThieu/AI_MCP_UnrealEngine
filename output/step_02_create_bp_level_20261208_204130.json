@@ -1,0 +1,60 @@
+{
+  "step": "step_02_create_bp_level",
+  "mode": "dry-run",
+  "started": "20261208_204130",
+  "in_unreal": true,
+  "status": "dry-run-ok",
+  "settings": {
+    "game_mode": "/Game/MainContent/Blueprint/BP_Main_GameMode",
+    "game_mode_class": "/Game/MainContent/Blueprint/BP_Main_GameMode.BP_Main_GameMode_C",
+    "template": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel",
+    "class_path": "/Game/MainContent/Blueprint/WalkingMode/BP_NameLevel.BP_NameLevel_C",
+    "property": "Levels Name",
+    "label": "BP_NameLevel",
+    "main_path": "/Game/Maps/L_Main"
+  },
+  "plan": {
+    "sublevels": [
+      "L_Light",
+      "LV_ARCH",
+      "LV_CONTEXT",
+      "LV_EXCA",
+      "LV_EXISTING",
+      "LV_EXISTING_LANDS",
+      "LV_EXTDM",
+      "LV_LANDSCAPE",
+      "LV_SCAFFOLD",
+      "LV_SITESETUP",
+      "LV_STRUC"
+    ],
+    "existing": [],
+    "final": [
+      "L_Light",
+      "LV_ARCH",
+      "LV_CONTEXT",
+      "LV_EXCA",
+      "LV_EXISTING",
+      "LV_EXISTING_LANDS",
+      "LV_EXTDM",
+      "LV_LANDSCAPE",
+      "LV_SCAFFOLD",
+      "LV_SITESETUP",
+      "LV_STRUC"
+    ],
+    "added": [
+      "L_Light",
+      "LV_ARCH",
+      "LV_CONTEXT",
+      "LV_EXCA",
+      "LV_EXISTING",
+      "LV_EXISTING_LANDS",
+      "LV_EXTDM",
+      "LV_LANDSCAPE",
+      "LV_SCAFFOLD",
+      "LV_SITESETUP",
+      "LV_STRUC"
+    ],
+    "create_actor": true,
+    "set_game_mode": "/Game/MainContent/Blueprint/BP_Main_GameMode"
+  }
+}

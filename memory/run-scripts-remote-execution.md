@@ -25,5 +25,12 @@ Python Remote Execution, instead of the user typing `py ...` in the Output Log.
 - Step 5 is skipped for now.
 - Reference for the final result: `/Game/4D/LEVEL/00_MAIN4D`.
 
+**Run 2026-12-08 (fresh run after the user deleted the old assets):** the user chose to IMPORT CONTEXT as
+`LV_CONTEXT` (added `"CONTEXT.udatasmith": "LV_CONTEXT"` to config `level_mapping`) — this replaces the 2026-12-04
+"CONTEXT not imported" decision. Step 1 `--apply` result, read back in Unreal: L_Main + L_Light (5 lights) + 10 LV_
+sublevels, all LevelStreamingDynamic; actors ARCH 54, CONTEXT 34, EXCA 9, EXISTING 14, EXISTING_LANDS 153, EXTDM 85,
+LANDSCAPE 111, SCAFFOLD 11827, SITESETUP 941, STRUC 93; DT_Data 858 rows; no dirty packages. Test.csv is cp1252, not UTF-8.
+Remote exec also accepts `ExecuteStatement` mode for one-line checks.
+
 Step 1 result (verified in Unreal 2026-12-04): L_Main + L_Light + 9 LV_ sublevels, all LevelStreamingDynamic (Blueprint),
 DT_Data 858 rows, nothing left dirty. Related: [[workflow-rules]], [[step2-bp-namelevel]].

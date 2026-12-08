@@ -1,0 +1,12 @@
+[22:57:01] [INFO] Starting step_05_setup_vegetation (dry-run), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[22:57:01] [INFO] Tree groups: label matches /(^|_)TREE(_|$)/; existing keywords ['EXIS'] -> foliage /Game/EuropeanHornbeam/Geometry/SimpleWind/SM_EuropeanHornbeam_Field_01_FoliageType; others -> /Game/4D/BP_Eurobeachtree (scale 0.44, yaw 0)
+[22:57:01] [INFO] Levels to scan: LV_EXISTING, LV_ARCH, LV_EXISTING_LANDS, LV_STRUC, LV_CONTEXT, LV_EXCA, LV_SITESETUP, LV_EXTDM, LV_LANDSCAPE, LV_SCAFFOLD
+[22:57:03] [INFO] LV_EXISTING_LANDS / TREE_EXIS (parent LANDS_EXISTING): EXISTING -> foliage, 147 old trees {'Deciduous_Tree_028__Elm': 38, 'Evergreen_Tree_001__Lemon-Scented_Gum': 40, 'Deciduous_Tree_139__London_Plane': 69}
+[22:57:03] [INFO] LV_CONTEXT / TREE_CONTEXT (parent CONTEXT): -> blueprint tree, 27 old trees {'Evergreen_Tree_001__Lemon-Scented_Gum': 20, 'Deciduous_Tree_139__London_Plane': 2, 'Deciduous_Tree_028__Elm': 5}
+[22:57:04] [INFO] LV_EXTDM / TREE_DEMO_1 (parent LANDS_DEMO_MTL_CARPARK_1): -> blueprint tree, 22 old trees {'Deciduous_Tree_028__Elm': 10, 'Evergreen_Tree_001__Lemon-Scented_Gum': 1, 'Deciduous_Tree_139__London_Plane': 11}
+[22:57:04] [INFO] LV_EXTDM / TREE_DEMO_EX (parent LANDS_DEMO_MTL_EXTERNAL): -> blueprint tree, 44 old trees {'Evergreen_Tree_001__Lemon-Scented_Gum': 6, 'Deciduous_Tree_028__Elm': 16, 'Deciduous_Tree_139__London_Plane': 22}
+[22:57:05] [INFO] LV_LANDSCAPE / TREE (parent 19364_SOFTSCAPE): -> blueprint tree, 22 old trees {'Deciduous_Tree_028__Elm': 18, 'Deciduous_Tree_139__London_Plane': 4}
+[22:57:05] [INFO] LV_LANDSCAPE / TREE_2 (parent 19388_SOFTSCAPE): -> blueprint tree, 18 old trees {'Deciduous_Tree_139__London_Plane': 3, 'Deciduous_Tree_028__Elm': 15}
+[22:57:05] [INFO] LV_LANDSCAPE / TREE_PROPOSED (parent 16351_SOFTSCAPE): -> blueprint tree, 24 old trees {'Deciduous_Tree_028__Elm': 4, 'Deciduous_Tree_139__London_Plane': 18, 'Evergreen_Tree_001__Lemon-Scented_Gum': 2}
+[22:57:07] [INFO] Dry-run complete (run with --apply to execute): 7 tree groups, 304 old trees -> 147 foliage instances + 157 blueprint trees.
+[22:57:07] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_05_setup_vegetation_20261208_225701.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_05_setup_vegetation_20261208_225701.json

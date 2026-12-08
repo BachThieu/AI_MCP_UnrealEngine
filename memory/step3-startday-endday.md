@@ -27,7 +27,13 @@ Step 3 of the project setup workflow (follows [[step2-bp-namelevel]]). User conf
 **Why:** The timeline needs some space before the first task and after the last one.
 **How to apply:** When the user says "step 3" (on this or a new project with a different DT_Data), redo the steps above with fresh data. Before making the change, tell the user the values you found and calculated.
 
-**Script (written 2026-12-06, NOT yet tested in Unreal, registry still `not_implemented`):**
+**Tested in Unreal 2026-12-08 (via remote execution):** first in-editor dry-run failed — DT_Data columns of the
+user-defined struct S_Date have internal names (`StartDay_9_<32 hex>`). With user approval `_find_column` now also
+matches after stripping `_<n>_<32 hex>`. Test.csv had been edited (row 19514 start 10/2/2027) → applied StartDay
+2027.01.31, EndDay 2029.02.11 (742 days → suggested 74.2 s / 2226 frames). Read back from the CDO OK, BP up to date,
+saved, nothing dirty. DateTime read via MathLibrary.get_year/... works. Registry: marked `verified` 2026-12-08 on the user's approval.
+
+**Script (written 2026-12-06):**
 `scripts/step_03_setup_datatable.py` — same style as steps 1/2/4/6 (dry-run by default, `--apply`, log + output JSON).
 Inside UE it reads DT_Data (Step 1 already imports the CSV) with DataTableFunctionLibrary
 (`get_data_table_column_as_string`), columns matched without case; sets the CDO of BP_MainCharacter_C

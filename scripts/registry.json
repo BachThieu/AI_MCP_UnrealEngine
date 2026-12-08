@@ -12,7 +12,7 @@
   {
     "step": 3,
     "script": "step_03_setup_datatable.py",
-    "status": "not_implemented"
+    "status": "verified"
   },
   {
     "step": 4,
@@ -22,7 +22,7 @@
   {
     "step": 5,
     "script": "step_05_setup_vegetation.py",
-    "status": "not_implemented"
+    "status": "verified"
   },
   {
     "step": 6,

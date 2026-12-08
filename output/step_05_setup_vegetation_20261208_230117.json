@@ -1,0 +1,193 @@
+{
+  "step": "step_05_setup_vegetation",
+  "mode": "apply",
+  "only": null,
+  "started": "20261208_230117",
+  "in_unreal": true,
+  "status": "ok",
+  "levels": {
+    "LV_LANDSCAPE": {
+      "groups": [
+        {
+          "label": "TREE",
+          "kind": "blueprint",
+          "parent": "19364_SOFTSCAPE",
+          "old_trees": 22,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 18,
+            "Deciduous_Tree_139__London_Plane": 4
+          },
+          "left_alone": []
+        },
+        {
+          "label": "TREE_2",
+          "kind": "blueprint",
+          "parent": "19388_SOFTSCAPE",
+          "old_trees": 18,
+          "meshes": {
+            "Deciduous_Tree_139__London_Plane": 3,
+            "Deciduous_Tree_028__Elm": 15
+          },
+          "left_alone": []
+        },
+        {
+          "label": "TREE_PROPOSED",
+          "kind": "blueprint",
+          "parent": "16351_SOFTSCAPE",
+          "old_trees": 24,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 4,
+            "Deciduous_Tree_139__London_Plane": 18,
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 2
+          },
+          "left_alone": []
+        }
+      ],
+      "done": [
+        {
+          "label": "TREE",
+          "deleted": 22,
+          "placed": 22
+        },
+        {
+          "label": "TREE_2",
+          "deleted": 18,
+          "placed": 18
+        },
+        {
+          "label": "TREE_PROPOSED",
+          "deleted": 24,
+          "placed": 24
+        }
+      ]
+    },
+    "LV_EXISTING_LANDS": {
+      "groups": [
+        {
+          "label": "TREE_EXIS",
+          "kind": "existing",
+          "parent": "LANDS_EXISTING",
+          "old_trees": 147,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 38,
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 40,
+            "Deciduous_Tree_139__London_Plane": 69
+          },
+          "left_alone": []
+        }
+      ],
+      "done": [
+        {
+          "label": "TREE_EXIS",
+          "foliage_added": 147,
+          "deleted": 147
+        }
+      ]
+    },
+    "LV_CONTEXT": {
+      "groups": [
+        {
+          "label": "TREE_CONTEXT",
+          "kind": "blueprint",
+          "parent": "CONTEXT",
+          "old_trees": 27,
+          "meshes": {
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 20,
+            "Deciduous_Tree_139__London_Plane": 2,
+            "Deciduous_Tree_028__Elm": 5
+          },
+          "left_alone": []
+        }
+      ],
+      "done": [
+        {
+          "label": "TREE_CONTEXT",
+          "deleted": 27,
+          "placed": 27
+        }
+      ]
+    },
+    "LV_EXTDM": {
+      "groups": [
+        {
+          "label": "TREE_DEMO_1",
+          "kind": "blueprint",
+          "parent": "LANDS_DEMO_MTL_CARPARK_1",
+          "old_trees": 22,
+          "meshes": {
+            "Deciduous_Tree_028__Elm": 10,
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 1,
+            "Deciduous_Tree_139__London_Plane": 11
+          },
+          "left_alone": []
+        },
+        {
+          "label": "TREE_DEMO_EX",
+          "kind": "blueprint",
+          "parent": "LANDS_DEMO_MTL_EXTERNAL",
+          "old_trees": 0,
+          "meshes": {},
+          "left_alone": [
+            "TREE_DEMO_EX_BP_44",
+            "TREE_DEMO_EX_BP_43",
+            "TREE_DEMO_EX_BP_42",
+            "TREE_DEMO_EX_BP_41",
+            "TREE_DEMO_EX_BP_40",
+            "TREE_DEMO_EX_BP_39",
+            "TREE_DEMO_EX_BP_38",
+            "TREE_DEMO_EX_BP_37",
+            "TREE_DEMO_EX_BP_36",
+            "TREE_DEMO_EX_BP_35",
+            "TREE_DEMO_EX_BP_34",
+            "TREE_DEMO_EX_BP_33",
+            "TREE_DEMO_EX_BP_32",
+            "TREE_DEMO_EX_BP_31",
+            "TREE_DEMO_EX_BP_30",
+            "TREE_DEMO_EX_BP_29",
+            "TREE_DEMO_EX_BP_28",
+            "TREE_DEMO_EX_BP_27",
+            "TREE_DEMO_EX_BP_26",
+            "TREE_DEMO_EX_BP_25",
+            "TREE_DEMO_EX_BP_24",
+            "TREE_DEMO_EX_BP_23",
+            "TREE_DEMO_EX_BP_22",
+            "TREE_DEMO_EX_BP_21",
+            "TREE_DEMO_EX_BP_20",
+            "TREE_DEMO_EX_BP_19",
+            "TREE_DEMO_EX_BP_18",
+            "TREE_DEMO_EX_BP_17",
+            "TREE_DEMO_EX_BP_16",
+            "TREE_DEMO_EX_BP_15",
+            "TREE_DEMO_EX_BP_14",
+            "TREE_DEMO_EX_BP_13",
+            "TREE_DEMO_EX_BP_12",
+            "TREE_DEMO_EX_BP_11",
+            "TREE_DEMO_EX_BP_10",
+            "TREE_DEMO_EX_BP_09",
+            "TREE_DEMO_EX_BP_08",
+            "TREE_DEMO_EX_BP_07",
+            "TREE_DEMO_EX_BP_06",
+            "TREE_DEMO_EX_BP_05",
+            "TREE_DEMO_EX_BP_04",
+            "TREE_DEMO_EX_BP_03",
+            "TREE_DEMO_EX_BP_02",
+            "TREE_DEMO_EX_BP_01"
+          ]
+        }
+      ],
+      "done": [
+        {
+          "label": "TREE_DEMO_1",
+          "deleted": 22,
+          "placed": 22
+        }
+      ]
+    }
+  },
+  "totals": {
+    "groups": 7,
+    "old_trees": 260,
+    "foliage": 147,
+    "blueprint": 113
+  }
+}

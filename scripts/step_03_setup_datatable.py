@@ -196,10 +196,15 @@ def compute(rows, s, log):
 
 
 def _find_column(columns, wanted, where):
+    # Exact match (case ignored) first; then match a user-defined struct's internal name,
+    # e.g. "StartDay_9_2DC3FFF3406E4207D7789989A864A71A" -> "StartDay".
     low = {c.lower(): c for c in columns}
-    if wanted.lower() not in low:
-        raise StepError("Column '%s' not found in %s (columns: %s)" % (wanted, where, ", ".join(columns)))
-    return low[wanted.lower()]
+    if wanted.lower() in low:
+        return low[wanted.lower()]
+    stripped = [c for c in columns if re.sub(r"_\d+_[0-9A-Fa-f]{32}$", "", c).lower() == wanted.lower()]
+    if len(stripped) == 1:
+        return stripped[0]
+    raise StepError("Column '%s' not found in %s (columns: %s)" % (wanted, where, ", ".join(columns)))
 
 
 def read_csv_rows(s):

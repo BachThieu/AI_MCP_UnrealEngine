@@ -8,6 +8,7 @@
   "light_level": "L_Light",
   "level_mapping": {
     "ARCH.udatasmith": "LV_ARCH",
+    "CONTEXT.udatasmith": "LV_CONTEXT",
     "EXCA.udatasmith": "LV_EXCA",
     "EXISTING BLD.udatasmith": "LV_EXISTING",
     "EXISTING LANDS.skp.udatasmith": "LV_EXISTING_LANDS",

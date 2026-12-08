@@ -1,0 +1,39 @@
+{
+  "step": "step_05_setup_vegetation",
+  "mode": "apply",
+  "only": "TREE_DEMO_EX",
+  "started": "20261208_225845",
+  "in_unreal": true,
+  "status": "ok",
+  "levels": {
+    "LV_EXTDM": {
+      "groups": [
+        {
+          "label": "TREE_DEMO_EX",
+          "kind": "blueprint",
+          "parent": "LANDS_DEMO_MTL_EXTERNAL",
+          "old_trees": 44,
+          "meshes": {
+            "Evergreen_Tree_001__Lemon-Scented_Gum": 6,
+            "Deciduous_Tree_028__Elm": 16,
+            "Deciduous_Tree_139__London_Plane": 22
+          },
+          "left_alone": []
+        }
+      ],
+      "done": [
+        {
+          "label": "TREE_DEMO_EX",
+          "deleted": 44,
+          "placed": 44
+        }
+      ]
+    }
+  },
+  "totals": {
+    "groups": 1,
+    "old_trees": 44,
+    "foliage": 0,
+    "blueprint": 44
+  }
+}

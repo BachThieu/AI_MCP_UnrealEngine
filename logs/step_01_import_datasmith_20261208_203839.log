@@ -1,0 +1,53 @@
+[20:38:39] [INFO] Starting step_01_import_datasmith (apply), root=F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine
+[20:38:39] [WARN] CSV is not UTF-8, reading as Windows-1252 (save the CSV as 'CSV UTF-8' instead)
+[20:38:39] [INFO] Plan:
+[20:38:39] [INFO]   /Game/Maps/L_Main  (persistent) [will be created]
+[20:38:39] [INFO]    ├─ /Game/Maps/L_Light  (lighting) [will be created]
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_ARCH  <- ARCH.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_CONTEXT  <- CONTEXT.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_EXCA  <- EXCA.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_EXISTING  <- EXISTING BLD.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_EXISTING_LANDS  <- EXISTING LANDS.skp.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_EXTDM  <- EXTDM MTL.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_LANDSCAPE  <- LANDSCAPE.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_SCAFFOLD  <- SCAFF.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_SITESETUP  <- SITE SETUP.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]    ├─ /Game/Maps/LV_STRUC  <- STRUC.udatasmith [mapping] (will be created)
+[20:38:39] [INFO]   Data Table /Game/MainContent/DataTable/DT_Data <- Test.csv (858 rows, 9 columns, cp1252) [replace all rows]
+[20:38:39] [INFO] DONE CSV Test.csv -> /Game/MainContent/DataTable/DT_Data: 858 row
+[20:38:40] [INFO] Created /Game/Maps/L_Light with 5 lighting actors
+[20:38:41] [INFO] Created empty level /Game/Maps/LV_ARCH
+[20:38:44] [INFO] DONE ARCH.udatasmith -> /Game/Maps/LV_ARCH: 27 meshes, 54 actors (asset: /Game/Datasmith/LV_ARCH)
+[20:38:44] [INFO] Created empty level /Game/Maps/LV_CONTEXT
+[20:38:53] [INFO] DONE CONTEXT.udatasmith -> /Game/Maps/LV_CONTEXT: 8 meshes, 34 actors (asset: /Game/Datasmith/LV_CONTEXT)
+[20:38:53] [INFO] Created empty level /Game/Maps/LV_EXCA
+[20:38:55] [INFO] DONE EXCA.udatasmith -> /Game/Maps/LV_EXCA: 5 meshes, 9 actors (asset: /Game/Datasmith/LV_EXCA)
+[20:38:55] [INFO] Created empty level /Game/Maps/LV_EXISTING
+[20:39:03] [INFO] DONE EXISTING BLD.udatasmith -> /Game/Maps/LV_EXISTING: 10 meshes, 14 actors (asset: /Game/Datasmith/LV_EXISTING)
+[20:39:03] [INFO] Created empty level /Game/Maps/LV_EXISTING_LANDS
+[20:39:05] [INFO] DONE EXISTING LANDS.skp.udatasmith -> /Game/Maps/LV_EXISTING_LANDS: 6 meshes, 153 actors (asset: /Game/Datasmith/LV_EXISTING_LANDS)
+[20:39:05] [INFO] Created empty level /Game/Maps/LV_EXTDM
+[20:39:07] [INFO] DONE EXTDM MTL.udatasmith -> /Game/Maps/LV_EXTDM: 11 meshes, 85 actors (asset: /Game/Datasmith/LV_EXTDM)
+[20:39:07] [INFO] Created empty level /Game/Maps/LV_LANDSCAPE
+[20:39:12] [INFO] DONE LANDSCAPE.udatasmith -> /Game/Maps/LV_LANDSCAPE: 34 meshes, 111 actors (asset: /Game/Datasmith/LV_LANDSCAPE)
+[20:39:12] [INFO] Created empty level /Game/Maps/LV_SCAFFOLD
+[20:39:24] [INFO] DONE SCAFF.udatasmith -> /Game/Maps/LV_SCAFFOLD: 37 meshes, 11827 actors (asset: /Game/Datasmith/LV_SCAFFOLD)
+[20:39:25] [INFO] Created empty level /Game/Maps/LV_SITESETUP
+[20:39:32] [INFO] DONE SITE SETUP.udatasmith -> /Game/Maps/LV_SITESETUP: 21 meshes, 941 actors (asset: /Game/Datasmith/LV_SITESETUP)
+[20:39:33] [INFO] Created empty level /Game/Maps/LV_STRUC
+[20:39:36] [INFO] DONE STRUC.udatasmith -> /Game/Maps/LV_STRUC: 47 meshes, 93 actors (asset: /Game/Datasmith/LV_STRUC)
+[20:39:37] [INFO] Created empty level /Game/Maps/L_Main
+[20:39:37] [INFO]   + /Game/Maps/L_Light (Blueprint)
+[20:39:37] [INFO]   + /Game/Maps/LV_ARCH (Blueprint)
+[20:39:37] [INFO]   + /Game/Maps/LV_CONTEXT (Blueprint)
+[20:39:37] [INFO]   + /Game/Maps/LV_EXCA (Blueprint)
+[20:39:37] [INFO]   + /Game/Maps/LV_EXISTING (Blueprint)
+[20:39:37] [INFO]   + /Game/Maps/LV_EXISTING_LANDS (Blueprint)
+[20:39:38] [INFO]   + /Game/Maps/LV_EXTDM (Blueprint)
+[20:39:38] [INFO]   + /Game/Maps/LV_LANDSCAPE (Blueprint)
+[20:39:40] [INFO]   + /Game/Maps/LV_SCAFFOLD (Blueprint)
+[20:39:40] [INFO]   + /Game/Maps/LV_SITESETUP (Blueprint)
+[20:39:40] [INFO]   + /Game/Maps/LV_STRUC (Blueprint)
+[20:39:41] [INFO] Saved /Game/Maps/L_Main: added 11 sublevels, switched 0 to Blueprint, 0 need manual change
+[20:39:41] [INFO] Completed: 10 imported, 0 skipped, 11 new sublevels in /Game/Maps/L_Main
+[20:39:41] [INFO] Log: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\logs\step_01_import_datasmith_20261208_203839.log | Result: F:\Unreal Engine\CA2526_151026_14H\AI_MCP_UnrealEngine\output\step_01_import_datasmith_20261208_203839.json
